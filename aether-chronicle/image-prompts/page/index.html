@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>에테르 크로니클 이미지 1차</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* VOICE everyday working tool for a story creator: a war-room shot list, dense and calm
+   IDEA the command post's personnel roster: three faction columns with crest bands, every officer a file with numbered shot orders
+   PICTURE the roster itself, 23 classification tiles under faction crest bands, plus the 80-slot media budget bar
+   COLOUR white ground and near-black ink; empire crimson and gold, union navy and cyan, orbis teal and silver as flat crest bands
+   TYPE Black Han Sans for names and titles, Noto Sans KR for text, IBM Plex Mono for prompts
+   LAYOUT title and budget across the top, roster in three faction columns, filter row, then shot cards in two columns; stacks below 600px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121317);--ink:light-dark(#15171c,#eceef2);--mute:light-dark(#5b6170,#a2a8b6);--line:light-dark(#dfe2e8,#2a2d35);--card:light-dark(#f6f7f9,#1a1c22);--code:light-dark(#eef0f4,#0d0e11);
+--emp:#a3132b;--emp2:#b8892a;--uni:#1d2b4f;--uni2:#0b8fb3;--orb:#0f7a68;--orb2:#8a96a3;--fld:#4a5160;--fld2:#9aa1ae}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3.5vw,48px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;letter-spacing:-.01em;line-height:1.1;margin:0}
+h1{font-size:clamp(30px,4.6vw,48px);text-wrap:balance}
+h2{font-size:24px}
+h3{font-size:19px}
+.lead{color:var(--mute);margin:8px 0 0;max-width:70ch}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 40px;align-items:end}
+.budget{display:grid;gap:8px}
+.meter{display:flex;height:22px;border-radius:4px;overflow:hidden;background:var(--code);border:1px solid var(--line)}
+.meter i{display:block;height:100%}
+.meter .c{background:var(--ink)}.meter .s{background:var(--emp2)}
+.bnum{font-family:"Black Han Sans",sans-serif;font-size:34px;line-height:1}
+.bnum small{font-family:"Noto Sans KR",sans-serif;font-size:15px;color:var(--mute);margin-left:6px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.roster{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.fac{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--card)}
+.fac>header{padding:10px 12px;color:#fff;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.fac>header h2{font-size:19px}
+.fac>header span{font-size:13px;opacity:.85;white-space:nowrap}
+.fac .list{display:grid;gap:2px;padding:6px}
+.who{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 10px;min-height:44px;border-radius:4px;border-left:4px solid transparent}
+.who:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.who:focus-visible{outline:2px solid var(--uni2);outline-offset:1px}
+.who[aria-pressed=true]{background:var(--bg);border-left-color:var(--fc)}
+.who .nm{font-family:"Black Han Sans",sans-serif;font-size:17px}
+.who .ct{font-size:13px;color:var(--mute);white-space:nowrap}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-block:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px max(4vw,16px)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 520px}
+.chip{all:unset;cursor:pointer;font-size:14px;padding:7px 11px;min-height:30px;border:1px solid var(--line);border-radius:999px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible{outline:2px solid var(--uni2)}
+#q{font:16px "Noto Sans KR",sans-serif;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:min(260px,100%)}
+.btn{all:unset;cursor:pointer;font-size:14px;font-weight:500;padding:9px 14px;min-height:26px;border-radius:6px;background:var(--ink);color:var(--bg);white-space:nowrap;text-align:center}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:focus-visible{outline:2px solid var(--uni2);outline-offset:2px}
+.btn.done{background:var(--orb);color:#fff}
+.status{font-size:14px;color:var(--mute);margin:0 0 14px;scroll-margin-top:140px}
+.sheet{border:1px solid var(--line);border-left:6px solid var(--fc);border-radius:6px;padding:16px 18px;margin-bottom:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:10px 28px}
+.sheet p{margin:6px 0 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cut{border:1px solid var(--line);border-radius:6px;background:var(--card);display:flex;flex-direction:column}
+.cut>header{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:12px 14px 4px;border-top:4px solid var(--fc);border-radius:6px 6px 0 0}
+.cut .fn{font-family:"Black Han Sans",sans-serif;font-size:19px;overflow-wrap:anywhere}
+.cut .sz{font-size:13px;color:var(--mute);white-space:nowrap}
+.cut .ds{margin:0;padding:0 14px 8px;font-size:15px}
+.cut .row{display:flex;gap:8px;flex-wrap:wrap;padding:0 14px 12px;margin-top:auto}
+pre{margin:0 14px 10px;padding:10px 12px;background:var(--code);border-radius:4px;font:13px/1.5 "IBM Plex Mono",ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:9.2em;overflow:auto}
+details{margin:0 14px 10px}
+details summary{cursor:pointer;font-size:14px;color:var(--mute);padding:4px 0}
+details pre{margin:6px 0 0}
+.skip{border-style:dashed;background:transparent}
+.skip .ds{color:var(--mute)}
+.lbl{font-size:13px;color:var(--mute)}
+.empty{padding:40px 0;color:var(--mute)}
+.notes{columns:2 320px;column-gap:32px;font-size:15px}
+.notes li{break-inside:avoid;margin-bottom:6px}
+#copybox{position:fixed;inset:auto 16px 16px 16px;max-width:720px;margin:0 auto;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);display:none;z-index:9}
+#copybox textarea{width:100%;height:140px;font:13px "IBM Plex Mono",monospace;background:var(--code);color:var(--ink);border:1px solid var(--line);border-radius:4px}
+@media(max-width:1000px){.roster{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.sheet{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.top{grid-template-columns:minmax(0,1fr)}.roster{grid-template-columns:minmax(0,1fr)}.bar{position:static}.fac .list{grid-template-columns:repeat(2,minmax(0,1fr))}.chips{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.status{scroll-margin-top:8px}#q{flex:1 1 160px}}
+@media(prefers-reduced-motion:no-preference){.btn{transition:background .2s}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>에테르 크로니클 · 상황 이미지 1차</h1>
+      <p class="lead" id="lead">22인과 전장의 기본 표정 · 포즈 · 전투 컷 프롬프트를 불러오는 중입니다.</p>
+    </div>
+    <div class="budget" aria-label="크랙 미디어 분류 예산">
+      <div class="bnum" id="bnum">–<small>/ 80칸</small></div>
+      <div class="meter" id="meter"></div>
+      <div class="legend"><span><b style="background:var(--ink)"></b>분류(인물)</span><span><b style="background:var(--emp2)"></b>상황어</span><span><b style="background:var(--code);border:1px solid var(--line)"></b>다음 배치 몫</span></div>
+    </div>
+  </div>
+  <div class="roster" id="roster"></div>
+</div></section>
+
+<nav class="bar" aria-label="필터"><div class="wrap">
+  <div class="chips" id="chips"></div>
+  <input id="q" type="search" placeholder="태그·설명 검색" aria-label="태그나 설명으로 검색">
+  <button class="btn ghost" id="all" type="button">보이는 컷 전부 복사</button>
+</div></nav>
+
+<main class="band"><div class="wrap">
+  <p class="status" id="status"></p>
+  <div id="sheet"></div>
+  <div class="grid" id="grid"></div>
+</div></main>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+  <h2>쓰는 법</h2>
+  <ol class="notes">
+    <li>모델은 SDXL 애니 계열(Illustrious · NoobAI) 기준입니다. 품질 헤더와 공통 부정은 모든 컷에 이미 들어 있습니다. Pony 계열이면 앞머리의 품질 헤더만 그 모델 것으로 바꾸면 됩니다.</li>
+    <li>세로 컷은 832×1216, 가로 컷은 1216×832로 뽑고, 올리기 전에 긴 변을 1536px로 키웁니다.</li>
+    <li>파일 이름이 곧 크랙 미디어의 분류와 상황입니다. 이름 그대로 저장해 한 폴더에 모아 올리면 자동으로 나뉩니다.</li>
+    <li>같은 인물은 시드를 고정하고 컷마다 프롬프트만 바꾸면 얼굴이 덜 흔들립니다. 마음에 든 기본 컷이 나오면 그 컷을 IP-Adapter나 LoRA 학습의 기준 얼굴로 삼으세요.</li>
+    <li>원작 캐릭터 이름 태그는 하나도 쓰지 않았습니다. 외형은 설정 문서 묘사를 태그로 옮겼으니, 결과는 이 작품의 인물로 나옵니다.</li>
+    <li>생략한 칸(점선 카드)은 설정상 성립하지 않는 컷입니다. 비워 두면 그 상황에서는 이미지가 뜨지 않습니다.</li>
+  </ol>
+  <h2 style="margin-top:28px">검수 기록</h2>
+  <ul class="notes" id="review"></ul>
+</div></section>
+
+<div id="copybox" role="dialog" aria-label="직접 복사"><p class="lbl" style="margin:0 0 6px">브라우저가 자동 복사를 막았습니다. 아래 글을 전부 선택해 복사하세요.</p><textarea id="cbt" readonly></textarea><div style="text-align:right;margin-top:8px"><button class="btn ghost" id="cbx" type="button">닫기</button></div></div>
+
+<script>
+{
+const FC={"아스카론 제국":["var(--emp)","var(--emp2)"],"아크디아 연합":["var(--uni)","var(--uni2)"],"오르비스 자유연방":["var(--orb)","var(--orb2)"],"전장":["var(--fld)","var(--fld2)"]};
+const FACS=Object.keys(FC);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+let D=null,who="",sit="",q="";
+
+function copy(text,btn){
+  const done=()=>{if(!btn)return;const t=btn.textContent;btn.textContent="복사됨";btn.classList.add("done");setTimeout(()=>{btn.textContent=t;btn.classList.remove("done")},1400)};
+  const fallback=()=>{$("cbt").value=text;$("copybox").style.display="block";$("cbt").focus();$("cbt").select()};
+  try{navigator.clipboard.writeText(text).then(done,fallback)}catch(e){fallback()}
+}
+
+function roster(){
+  const counts={};for(const c of D.cuts)if(c.include)counts[c.name]=(counts[c.name]||0)+1;
+  $("roster").innerHTML=FACS.map(f=>{
+    const people=D.cast.filter(c=>c.faction===f);if(!people.length)return"";
+    const n=people.reduce((a,c)=>a+(counts[c.name]||0),0);
+    return `<section class="fac" style="--fc:${FC[f][0]}"><header style="background:${FC[f][0]};box-shadow:inset 0 -4px 0 ${FC[f][1]}"><h2>${esc(f)}</h2><span>${f==="전장"?"풍경":people.length+"명"} · ${n}컷</span></header><div class="list">${people.map(c=>`<button class="who" type="button" data-n="${esc(c.name)}" aria-pressed="${who===c.name}"><span class="nm">${esc(c.name)}</span><span class="ct">${counts[c.name]||0}컷</span></button>`).join("")}</div></section>`}).join("");
+}
+
+function chips(){
+  const list=["",...D.budget.situation_list];
+  $("chips").innerHTML=list.map(s=>`<button class="chip" type="button" data-s="${esc(s)}" aria-pressed="${sit===s}">${s?esc(s):"전체 상황"}</button>`).join("");
+}
+
+function visible(){
+  const k=q.trim().toLowerCase();
+  return D.cuts.filter(c=>(!who||c.name===who)&&(!sit||c.situation===sit)&&(!k||[c.name,c.situation,c.desc,c.positive,c.skip_reason].join(" ").toLowerCase().includes(k)));
+}
+
+function render(){
+  const cast=Object.fromEntries(D.cast.map(c=>[c.name,c]));
+  const v=visible(),made=v.filter(c=>c.include);
+  $("status").textContent=`${who||"전체 인물"} · ${sit||"전체 상황"}${q?` · “${q}”`:""} — 컷 ${made.length}장${v.length>made.length?`, 생략 ${v.length-made.length}칸`:""}`;
+  const c=who&&cast[who];
+  $("sheet").innerHTML=c?`<article class="sheet" style="--fc:${FC[c.faction]?.[0]||"var(--fld)"}"><div><h2>${esc(c.name)}</h2><p class="lbl">${esc(c.faction)}</p><p>${esc(c.design_note)}</p></div><div>${c.base?`<p class="lbl">고정 태그</p><pre style="margin:4px 0 8px">${esc([c.gender_tag,c.base].filter(Boolean).join(", "))}</pre>`:""}${c.outfits.map(o=>`<p class="lbl">의상 · ${esc(o.key)}</p><pre style="margin:4px 0 8px">${esc(o.tags)}</pre>`).join("")}</div></article>`:"";
+  if(!v.length){$("grid").innerHTML=`<p class="empty">조건에 맞는 컷이 없습니다. 필터를 풀어 보세요.</p>`;return}
+  $("grid").innerHTML=v.map((r,i)=>{
+    const fc=FC[r.faction]?.[0]||"var(--fld)";
+    if(!r.include)return `<article class="cut skip" style="--fc:${fc}"><header><span class="fn">${esc(r.name)}_${esc(r.situation)}</span><span class="sz">생략</span></header><p class="ds">${esc(r.skip_reason)}</p></article>`;
+    return `<article class="cut" style="--fc:${fc}"><header><span class="fn">${esc(r.file)}</span><span class="sz">${r.width}×${r.height}</span></header><p class="ds">${esc(r.desc)}</p><pre>${esc(r.positive)}</pre><details><summary>부정 프롬프트</summary><pre>${esc(r.negative)}</pre></details><div class="row"><button class="btn" type="button" data-c="p" data-i="${i}">긍정 복사</button><button class="btn ghost" type="button" data-c="n" data-i="${i}">부정 복사</button><button class="btn ghost" type="button" data-c="f" data-i="${i}">파일명</button></div></article>`}).join("");
+  $("grid").onclick=e=>{const b=e.target.closest("button[data-c]");if(!b)return;const r=v[+b.dataset.i];copy(b.dataset.c==="p"?r.positive:b.dataset.c==="n"?r.negative:r.file,b)};
+}
+
+function boot(){
+  const b=D.budget,cw=b.classes/b.cap*100,sw=b.situations/b.cap*100;
+  $("bnum").innerHTML=`${b.total}<small>/ 80칸 · 분류 ${b.classes} + 상황 ${b.situations}</small>`;
+  $("meter").innerHTML=`<i class="c" style="width:${cw}%"></i><i class="s" style="width:${sw}%"></i>`;
+  const made=D.cuts.filter(c=>c.include).length;
+  $("lead").textContent=`22인과 전장의 기본 표정 · 포즈 · 전투 컷 ${made}장. 인물을 고르면 고정 태그와 의상이 위에 뜨고, 컷마다 프롬프트를 바로 복사할 수 있습니다. 남은 ${b.cap-b.total}칸은 연애 · 포로 · 무대 컷 같은 다음 배치 몫입니다.`;
+  $("review").innerHTML=[...(D.cross_findings||[]).map(x=>`<li><b>교차 검토</b> ${esc(x)}</li>`),...(D.review_changes||[]).flatMap(g=>(g.changes||[]).map(x=>`<li><b>${esc(g.group||"검수")}</b> ${esc(x)}</li>`))].join("");
+  roster();chips();render();
+  $("roster").onclick=e=>{const t=e.target.closest(".who");if(!t)return;who=who===t.dataset.n?"":t.dataset.n;roster();render();$("status").scrollIntoView({block:"start"})};
+  $("chips").onclick=e=>{const t=e.target.closest(".chip");if(!t)return;sit=t.dataset.s;chips();render()};
+  $("q").oninput=e=>{q=e.target.value;render()};
+  $("all").onclick=e=>{const rows=visible().filter(c=>c.include).map(r=>[r.file,r.width+"x"+r.height,r.positive,r.negative].join("\t"));copy(["file\tsize\tpositive\tnegative",...rows].join("\n"),e.currentTarget)};
+  $("cbx").onclick=()=>{$("copybox").style.display="none"};
+}
+
+fetch("prompts.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{D=j;boot()}).catch(err=>{$("lead").textContent="프롬프트 파일을 불러오지 못했습니다 ("+err.message+"). 페이지를 새로 고쳐 주세요."});
+}
+</script>
+</body>
+</html>

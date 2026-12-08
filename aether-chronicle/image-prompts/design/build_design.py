@@ -24,6 +24,33 @@ SHOT_NEG = ("multiple views, reference sheet, turnaround, character sheet, text,
             "scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys")
 WEIGHT_RE = re.compile(r"\(([^():]+):[0-9.]+\)")
 
+# 12/08 PC 시험 22장(V1) 판정에 따른 인물별 손질. replace: 같은 자리에서 바꿈, add: 끝에 더함.
+FIXES = {
+    # 문서가 요구하는 것(땋아 올린 금발·푸른 리본·녹색 눈·푸른 예복·은빛 흉갑)은 남기고,
+    # 원작 기사왕과 겹치는 부차 요소(프렌치 브레이드·옆머리·쓸어 넘긴 앞머리·작은 체구)를 바꾼다.
+    "아서": dict(replace={"braided bun": "crown braid", "french braid": "braided updo", "sidelocks": "",
+                          "swept bangs": "parted bangs", "blue coat": "navy blue coat"},
+                 add_pos=["tall female", "sharp eyes"],
+                 add_neg=["french braid", "long sidelocks", "short stature", "round face", "childish face"]),
+    # 제복의 남색·시안이 배경으로 번져 파란 배경이 나왔다.
+    "타츠야": dict(add_neg=["blue background", "gradient background", "dark background"]),
+    # 설계 메모: 초록 빛은 제리에·우르키오라 몫. 슈트 줄의 청록이 초록 쪽으로 읽혀 은색으로 바꾼다.
+    "랜슬롯": dict(replace={"teal lines": "silver lines"}, add_neg=["green", "green trim", "teal"]),
+}
+
+
+def apply_fix(name, pos, neg):
+    f = FIXES.get(name)
+    if not f:
+        return pos, neg
+    rep = {norm(k): v for k, v in f.get("replace", {}).items()}
+    pt = [rep.get(norm(t), t) for t in tags(pos)]
+    pt = [t for t in pt if t]  # 빈 글로 바꾼 태그는 뺀다
+    # 더하는 외모 태그는 끝이 아니라 adult / mature 태그 바로 뒤에 둔다(앞쪽 태그가 더 세게 먹는다).
+    anchor = max([i for i, t in enumerate(pt) if norm(t) in ("adult", "mature female", "mature male")], default=0)
+    pt[anchor + 1:anchor + 1] = f.get("add_pos", [])
+    return join(", ".join(pt)), join(neg, ", ".join(f.get("add_neg", [])))
+
 
 def tags(s):
     return [t.strip() for t in (s or "").split(",") if t.strip()]
@@ -60,6 +87,7 @@ def main():
         # 인물 부정에 걸린 태그(예: 아글라이아의 looking at viewer)는 디자인 컷에서도 뺀다.
         pos = join(c["gender_tag"], c["base"], outfit["tags"], SHOT, drop=char_neg)
         neg = join(c["char_negative"], SHOT_NEG)
+        pos, neg = apply_fix(c["name"], pos, neg)
         chars.append(dict(index=ci + 1, name=c["name"], faction=c["faction"], outfit=outfit["key"],
                           design_note=c["design_note"], positive=pos, negative=neg))
         for k in range(1, PER_CHAR + 1):

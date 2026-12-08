@@ -1,0 +1,138 @@
+{
+  "about": "에테르 크로니클 디자인 버전(12/08). 사용자: \"하지만, 역시 다양성이 필요해. 여러가지 버전으로 뽑아봐.\" V1=원안(design_jobs.json 그대로). V2 머리만, V3 옷만, V4 체형·분위기, V5 머리+옷. 머리색·눈색·상징 소품은 남긴다. drop=긍정에서 뺄 태그(정확히 같은 글자), add=그 자리에 넣을 태그, neg_drop/neg_add=부정 글.",
+  "labels": {"V2": "머리 바꿈", "V3": "옷 바꿈", "V4": "체형·분위기 바꿈", "V5": "머리+옷 바꿈"},
+  "chars": {
+    "D01": {
+      "V2": {"drop": ["spiked hair", "hair slicked back", "forehead"], "add": ["messy hair", "bangs", "hair between eyes"], "neg_drop": ["bangs"]},
+      "V3": {"drop": ["gold armor", "gold breastplate", "ornate pauldrons", "gold vambraces", "faulds", "armor engravings"], "add": ["black high-collar coat", "gold embroidery", "gold chains", "white shirt", "black pants", "gold belt"], "neg_add": ["armor"]},
+      "V4": {"drop": ["toned male", "broad shoulders"], "add": ["slender", "bishounen", "elegant", "sharp features"]},
+      "V5": {"drop": ["spiked hair", "hair slicked back", "forehead", "gold armor", "gold breastplate", "ornate pauldrons", "gold vambraces", "faulds", "armor engravings", "crimson cape", "long cape"], "add": ["medium hair", "layered hair", "bangs", "white and gold robe", "golden ornaments", "gold collar", "red sash", "wide sleeves"], "neg_drop": ["bangs"], "neg_add": ["armor"]}
+    },
+    "D02": {
+      "V2": {"drop": ["medium hair", "side-swept bangs"], "add": ["long hair", "low ponytail", "hair over shoulder", "parted bangs"], "neg_drop": ["long hair", "ponytail"]},
+      "V3": {"drop": ["purple jacket", "aristocratic clothes", "white ascot", "white coat", "long coat", "open coat"], "add": ["white military dress uniform", "gold epaulettes", "purple sash", "gold aiguillette", "white cape"]},
+      "V4": {"drop": ["slender"], "add": ["broad shoulders", "toned male", "sharp jawline", "cold eyes"]},
+      "V5": {"drop": ["medium hair", "side-swept bangs", "purple jacket", "aristocratic clothes", "white ascot", "white coat", "long coat", "open coat", "high collar"], "add": ["short hair", "neat hair", "swept bangs", "dark purple tailcoat", "black waistcoat", "white shirt", "silver chain", "black pants"]}
+    },
+    "D03": {
+      "V2": {"drop": ["glasses", "black-framed eyewear", "rectangular eyewear", "bangs"], "add": ["hair slicked back", "forehead", "sidelocks"], "neg_add": ["glasses"]},
+      "V3": {"drop": ["white military uniform", "double-breasted", "gold aiguillette", "epaulettes", "gold buttons", "red collar", "black belt"], "add": ["white long coat", "high collar", "silver trim", "black suit", "black necktie"]},
+      "V4": {"drop": ["slim"], "add": ["broad shoulders", "gentle eyes", "calm expression"]},
+      "V5": {"drop": ["short hair", "bangs", "glasses", "black-framed eyewear", "rectangular eyewear", "white military uniform", "double-breasted", "gold aiguillette", "epaulettes", "gold buttons", "red collar", "black belt"], "add": ["medium hair", "hair slicked back", "white and black commander coat", "long coat", "silver trim", "black shirt", "black pants"], "neg_add": ["glasses"]}
+    },
+    "D04": {
+      "V2": {"drop": ["absurdly long hair", "floor-length hair", "straight hair"], "add": ["very long hair", "wavy hair", "half updo", "gold hair ornament"]},
+      "V3": {"drop": ["white robe", "white dress", "long dress", "wide sleeves", "dark purple coat", "coat on shoulders"], "add": ["white and gold mage robe", "layered robe", "dark purple cloak", "hood down", "gold embroidery"]},
+      "V4": {"drop": ["short"], "add": ["tall female", "mature face", "sharp eyes"]},
+      "V5": {"drop": ["absurdly long hair", "floor-length hair", "parted bangs", "white robe", "white dress", "long dress", "wide sleeves", "dark purple coat", "coat on shoulders"], "add": ["long hair", "hime cut", "blunt bangs", "dark purple dress", "long dress", "gold embroidery", "white mantle"]}
+    },
+    "D05": {
+      "V2": {"drop": ["long hair", "straight hair", "parted bangs"], "add": ["long hair", "high ponytail", "swept bangs"], "neg_drop": ["ponytail"]},
+      "V3": {"drop": ["military uniform", "dark red military jacket", "epaulettes", "aiguillette", "white pants", "black knee boots"], "add": ["crimson armor", "gold trim breastplate", "armored skirt", "armored boots"]},
+      "V4": {"drop": [], "add": ["athletic", "toned female", "broad shoulders", "intimidating"]},
+      "V5": {"drop": ["long hair", "straight hair", "parted bangs", "military uniform", "dark red military jacket", "epaulettes", "aiguillette", "white cape", "long cape", "white pants", "black knee boots"], "add": ["medium hair", "layered hair", "swept bangs", "crimson long coat", "black corset", "white shirt", "black pants", "thigh boots"]}
+    },
+    "D06": {
+      "V2": {"drop": ["double bun"], "add": ["wavy hair", "half updo", "hair ribbon"]},
+      "V3": {"drop": ["white and pink dress", "long dress", "layered dress", "frills", "juliet sleeves"], "add": ["white formal coat dress", "pink cape", "white armband", "long skirt"]},
+      "V4": {"drop": [], "add": ["tall female", "slender", "elegant"]},
+      "V5": {"drop": ["double bun", "sidelocks", "white and pink dress", "long dress", "layered dress", "frills", "juliet sleeves", "gold circlet"], "add": ["crown braid", "pale pink ball gown", "white lace", "pearl necklace", "flower hair ornament"]}
+    },
+    "D07": {
+      "V2": {"drop": ["short hair", "messy hair"], "add": ["medium hair", "wild hair", "swept back hair"]},
+      "V3": {"drop": ["ornate armor", "dark steel breastplate", "pauldrons", "greaves", "bracers"], "add": ["dark red military greatcoat", "gold buttons", "black pants", "leather boots"], "neg_add": ["armor"]},
+      "V4": {"drop": ["beard", "red beard", "mustache"], "add": ["clean-shaven", "handsome", "young adult"], "neg_add": ["beard"]},
+      "V5": {"drop": ["short hair", "messy hair", "ornate armor", "dark steel breastplate", "pauldrons", "greaves", "bracers", "dark red tunic"], "add": ["medium hair", "wild hair", "bronze breastplate", "lion emblem", "crimson tunic", "armored boots"]}
+    },
+    "D08": {
+      "V2": {"drop": ["short hair", "bob cut", "asymmetrical bangs"], "add": ["medium hair", "wavy hair", "hair behind ear"]},
+      "V3": {"drop": ["greek clothes", "draped clothes", "white shawl", "gold sandals"], "add": ["white tailored coat dress", "high collar", "long skirt", "gold heels"]},
+      "V4": {"drop": [], "add": ["mature face", "sharp features", "cold expression"]},
+      "V5": {"drop": ["short hair", "bob cut", "asymmetrical bangs", "white dress", "long dress", "greek clothes", "draped clothes", "white shawl", "gold sandals"], "add": ["medium hair", "hair over shoulder", "black and gold gown", "gold lace", "long gloves", "gold heels"]}
+    },
+    "D09": {
+      "V2": {"drop": ["short hair"], "add": ["medium hair", "messy hair", "hair between eyes"]},
+      "V3": {"drop": ["dark robe", "black robe", "long robe", "wide sleeves", "layered robe", "red sash"], "add": ["black noble coat", "red lining", "cravat", "black gloves"]},
+      "V4": {"drop": ["gaunt", "sunken cheeks", "bags under eyes", "bulging eyes", "constricted pupils", "thin"], "add": ["handsome", "slender", "sharp eyes"], "neg_drop": ["handsome", "bishounen"]},
+      "V5": {"drop": ["short hair", "gaunt", "sunken cheeks", "bags under eyes", "bulging eyes", "constricted pupils", "dark robe", "black robe", "long robe", "layered robe"], "add": ["medium hair", "hair slicked back", "handsome", "black cassock", "red stole"], "neg_drop": ["handsome"]}
+    },
+    "D10": {
+      "V2": {"drop": ["long hair", "hair over shoulder"], "add": ["medium hair", "low ponytail"]},
+      "V3": {"drop": ["white uniform", "white long coat", "navy trim", "cyan trim"], "add": ["navy double-breasted suit", "white cravat", "black long coat", "silver chain"]},
+      "V4": {"drop": ["slender"], "add": ["broad shoulders", "mature face", "warm eyes"]},
+      "V5": {"drop": ["long hair", "wavy hair", "hair over shoulder", "white uniform", "high collar", "white long coat", "navy trim", "cyan trim"], "add": ["medium hair", "curly hair", "charcoal long coat", "white shirt", "black vest", "chess piece brooch"]}
+    },
+    "D11": {
+      "V2": {"drop": ["short hair", "swept bangs"], "add": ["medium hair", "wavy hair", "messy hair"]},
+      "V3": {"drop": ["white uniform", "purple trim", "purple lining", "purple ascot", "angular shoulders"], "add": ["black suit", "purple necktie", "white long coat on shoulders"]},
+      "V4": {"drop": ["bishounen", "androgynous", "narrow shoulders", "long eyelashes", "delicate features"], "add": ["handsome", "masculine", "sharp jawline", "broad shoulders", "toned male"]},
+      "V5": {"drop": ["short hair", "swept bangs", "androgynous", "white uniform", "white long coat", "purple trim", "purple lining", "purple ascot"], "add": ["medium hair", "curly hair", "handsome", "white high-collar robe", "purple cape", "gold ornaments"]}
+    },
+    "D12": {
+      "V2": {"drop": ["straight hair"], "add": ["wavy hair", "half updo"]},
+      "V3": {"drop": ["witch hat", "wide brim", "black hat", "black and white dress", "long dress"], "add": ["white lab coat", "black turtleneck", "purple skirt", "long skirt"]},
+      "V4": {"drop": [], "add": ["smug", "confident", "sharp eyes"]},
+      "V5": {"drop": ["straight hair", "witch hat", "wide brim", "black hat", "black and white dress", "long dress", "white collar"], "add": ["wavy hair", "small purple top hat", "black and purple gothic dress", "layered skirt", "corset"]}
+    },
+    "D13": {
+      "V2": {"drop": ["bangs"], "add": ["hair slicked back", "forehead"]},
+      "V3": {"drop": ["military uniform", "black jacket", "high collar", "navy blue trim", "cyan piping", "rank insignia"], "add": ["black long coat", "open coat", "black turtleneck", "silver trim"]},
+      "V4": {"drop": ["toned male", "broad shoulders"], "add": ["slender", "bishounen", "calm eyes"]},
+      "V5": {"drop": ["bangs", "military uniform", "black jacket", "navy blue trim", "cyan piping", "rank insignia", "belt"], "add": ["undercut", "side part", "navy blue long coat", "silver buttons", "black shirt"]}
+    },
+    "D14": {
+      "V2": {"drop": ["straight hair"], "add": ["wavy hair", "half updo"]},
+      "V3": {"drop": ["military uniform", "white jacket", "blue trim", "blue skirt", "long skirt", "black pantyhose", "white boots"], "add": ["pale blue long dress", "white fur-trimmed cape", "silver embroidery", "white heels"]},
+      "V4": {"drop": [], "add": ["tall female", "sharp eyes", "cold expression"]},
+      "V5": {"drop": ["straight hair", "blunt bangs", "military uniform", "white jacket", "blue trim", "blue skirt", "long skirt", "black pantyhose", "white boots"], "add": ["wavy hair", "swept bangs", "white coat dress", "ice blue sash", "silver embroidery", "knee boots"]}
+    },
+    "D15": {
+      "V2": {"drop": ["peaked cap", "white headwear"], "add": ["messy hair"], "neg_add": ["hat"]},
+      "V3": {"drop": ["white long coat", "black trim", "white pants"], "add": ["black long coat", "white trim", "black pants"]},
+      "V4": {"drop": ["slender"], "add": ["tall", "broad shoulders", "sharp eyes"]},
+      "V5": {"drop": ["peaked cap", "white headwear", "military uniform", "white long coat", "black trim", "rank insignia"], "add": ["white high-collar long robe", "black sash", "green gem brooch"], "neg_add": ["hat"]}
+    },
+    "D16": {
+      "V2": {"drop": ["spiked hair", "messy hair"], "add": ["neat hair", "side part"]},
+      "V3": {"drop": ["military uniform", "red jacket", "white trim"], "add": ["red flight jacket", "black pilot suit"]},
+      "V4": {"drop": ["toned male"], "add": ["slender", "bishounen", "soft eyes"]},
+      "V5": {"drop": ["spiked hair", "messy hair", "military uniform", "red jacket", "white trim", "belt"], "add": ["medium hair", "wolf cut", "black long coat", "red lining", "red scarf"]}
+    },
+    "D17": {
+      "V2": {"drop": ["medium hair", "wavy hair", "voluminous hair"], "add": ["long hair", "straight hair", "low ponytail"], "neg_drop": ["straight hair"]},
+      "V3": {"drop": ["white military uniform", "white long coat", "black trim", "cyan piping"], "add": ["black long coat", "white inner suit", "cape"]},
+      "V4": {"drop": ["white mask", "mask covering forehead", "covered eyes"], "add": ["silver half mask", "mask covering one eye"]},
+      "V5": {"drop": ["medium hair", "voluminous hair", "white military uniform", "white long coat", "black trim", "cyan piping", "angular shoulders"], "add": ["short hair", "black and gold tailcoat", "white cravat"], "neg_drop": ["short hair"]}
+    },
+    "D18": {
+      "V2": {"drop": ["very long beard", "tied beard"], "add": ["long beard", "braided beard"]},
+      "V3": {"drop": ["grey robe", "ceremonial robe", "layered clothes"], "add": ["white long coat", "dark grey robe"]},
+      "V4": {"drop": ["muscular male", "large build"], "add": ["lean", "wiry", "very tall"], "neg_drop": ["slim"]},
+      "V5": {"drop": ["grey robe", "ceremonial robe", "cane", "wooden cane"], "add": ["crimson and grey robe", "gold embroidery", "wooden staff"]}
+    },
+    "D19": {
+      "V2": {"drop": ["single braid", "braid over shoulder", "long braid"], "add": ["loose hair", "hair over shoulder"]},
+      "V3": {"drop": ["white robe", "white coat", "wide sleeves"], "add": ["white doctor coat", "navy dress", "long skirt"]},
+      "V4": {"drop": ["tareme"], "add": ["tsurime", "cool expression"]},
+      "V5": {"drop": ["single braid", "braid over shoulder", "long braid", "white robe", "white coat", "wide sleeves"], "add": ["high ponytail", "sleeves tied back", "white kimono top", "navy hakama"]}
+    },
+    "D20": {
+      "V2": {"drop": ["braided bun", "french braid"], "add": ["long hair", "low ponytail"]},
+      "V3": {"drop": ["blue coat", "long coat", "coattails", "knight uniform", "silver breastplate", "silver gauntlets"], "add": ["white long coat", "blue trim", "silver pauldron", "black gloves"]},
+      "V4": {"drop": ["slender"], "add": ["tall female", "mature face", "sharp eyes"]},
+      "V5": {"drop": ["braided bun", "french braid", "blue coat", "long coat", "coattails", "knight uniform", "silver breastplate", "silver gauntlets", "silver trim"], "add": ["side braid", "navy military coat", "gold trim", "white cape", "silver chest plate"]}
+    },
+    "D21": {
+      "V2": {"drop": ["short hair", "neat hair", "parted bangs"], "add": ["medium hair", "wavy hair"]},
+      "V3": {"drop": ["silver armor", "silver breastplate", "silver pauldrons"], "add": ["navy knight coat", "silver chainmail", "white cape"]},
+      "V4": {"drop": ["muscular male", "large build"], "add": ["toned male", "young adult", "gentle smile"]},
+      "V5": {"drop": ["short hair", "neat hair", "parted bangs", "silver armor", "silver breastplate", "silver pauldrons", "navy surcoat"], "add": ["medium hair", "wavy hair", "white plate armor", "sun emblem", "red cape"]}
+    },
+    "D22": {
+      "V2": {"drop": ["short hair", "neat hair", "bangs"], "add": ["medium hair", "messy hair", "hair over one eye"]},
+      "V3": {"drop": ["white pilot suit", "armored bodysuit", "silver armor plates", "shoulder armor"], "add": ["white knight uniform", "silver trim"]},
+      "V4": {"drop": ["slim", "toned male"], "add": ["broad shoulders", "muscular male"]},
+      "V5": {"drop": ["short hair", "neat hair", "bangs", "white pilot suit", "armored bodysuit", "silver armor plates", "blue overcoat", "long coat", "open coat"], "add": ["medium hair", "swept bangs", "black pilot suit", "white long coat", "teal lining"]}
+    }
+  }
+}

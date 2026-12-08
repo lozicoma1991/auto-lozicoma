@@ -21,6 +21,21 @@ SHOT_BLIND = SHOT.replace("looking at viewer", "facing viewer")  # 아글라이�
 BLIND = {"아글라이아"}
 # 원작과 다르게 하려는 이유로만 들어간 부정 낱말은 뺀다(스킬 my-scale-risk, 버전 1과 같은 처리).
 SOURCE_ONLY_NEG = {"아서": {"ahoge"}}
+# 대조가 끝난 뒤 손으로 고친 곳. (칸, 옛 글, 새 글) — 옛 글이 없으면 멈춘다.
+# 렌: 붉은 재킷에 주름치마와 긴 양말은 교복으로 읽힐 수 있다(성인 외형은 크랙 틀).
+#     부정으로 막지 않고 긍정에서 바지로 바꿨다. 버전 1과 같은 붉은 재킷·검은 바지 윤곽이 된다.
+PATCHES = {
+    "렌": [
+        ("outfit", "black pleated skirt, black thighhighs, black knee boots", "black military pants, black knee boots"),
+        ("v9_v2", "black pleated skirt, black thighhighs, black knee boots", "black military pants, black knee boots"),
+        ("v9_v2", "over a black pleated skirt, black thighhighs and black knee boots", "over black military pants tucked into black knee boots"),
+        ("concept_ko", "아래는 검은 주름치마와 검은 긴 양말, 무릎 군화를 신는다", "아래는 검은 군복 바지와 무릎 군화를 신는다"),
+        ("appearance_ko", "붉은 제복(검은 주름치마와 긴 양말)", "붉은 제복(검은 군복 바지와 무릎 군화)"),
+        ("change", "하의: 검은 바지 → 검은 주름치마, 검은 긴 양말, 무릎 군화.",
+         "하의: 검은 군복 바지와 무릎 군화. 버전 1의 검은 바지를 그대로 이었다. 처음 설계는 주름치마와 긴 양말이었는데 붉은 재킷과 만나면 교복으로 읽힐 수 있어 바지로 바꿨다."),
+    ],
+}
+
 CHILD = {"petite", "loli", "shota", "child", "young", "teen", "teenage", "boy", "girl", "kid", "childish", "flat chest"}
 EXPOSE = {"nude", "underwear", "nipples", "bikini", "panties", "topless", "lingerie", "swimsuit"}
 BANNED = {"simple background", "masterpiece", "best quality"}
@@ -56,6 +71,17 @@ def main():
     src = json.loads(SRC.read_text(encoding="utf-8"))
     v1 = {c["name"]: c for c in json.loads(V1.read_text(encoding="utf-8"))["characters"]}
     designs = sorted(src["designs"], key=lambda d: d["nn"])
+    for d in designs:
+        for field, old, new in PATCHES.get(d["name"], []):
+            if isinstance(d[field], list):  # 목록 칸은 옛 글로 시작하는 항목을 통째로 바꾼다
+                hit = [i for i, x in enumerate(d[field]) if x.startswith(old)]
+                if not hit:
+                    sys.exit(f"손질할 글이 없음: {d['name']} {field}: {old}")
+                d[field][hit[0]] = new
+                continue
+            if old not in d[field]:
+                sys.exit(f"손질할 글이 없음: {d['name']} {field}: {old}")
+            d[field] = d[field].replace(old, new)
     errs, warns = [], []
 
     def err(d, msg):
@@ -136,8 +162,10 @@ def main():
             if sents and not sents[0].startswith(f"An adult {who}"):
                 err(d, f"{key} 첫 문장이 'An adult {who}'로 시작하지 않음: {sents[0][:40]}")
             body = " ".join(sents)
-            m = FACE_HAND.search(body)
-            if m and not (m.group(1) == "mouth" and "mouth closed" in body) and not (m.group(1) == "lips" and "red lips" in body):
+            # 얼굴 생김새를 말하는 구절(다문 입, 붉은 입술, 팬 뺨)은 손 자리가 아니므로 지우고 본다
+            hands = re.sub(r"closed[- ]mouth|mouth closed|closed mouth|red lips|sunken cheeks", "", body)
+            m = FACE_HAND.search(hands)
+            if m:
                 warn(d, f"{key} 문장에 손·얼굴 근처 낱말: {m.group(1)}")
             if re.search(r"[가-힣]", d[key]):
                 err(d, f"{key}에 한글")
@@ -207,7 +235,12 @@ def main():
     v1title = {}
     for c in chars:
         nm.append(f"| {c['index']:02d} | {c['name']} | {c['swap_title']} {c['swap_name']} | {note.get(c['name'], '').replace('|', '/')} |")
-    nm += ["", "## 2. 변환표", "", (src.get("story_table_ko") or "(없음)").strip(), "", "## 3. 인물별 메모", ""]
+    # 변환표 글은 제목 줄을 떼고, 그 안의 제목을 한 단계 내려 이 문서의 2절 아래에 넣는다
+    table = [l for l in (src.get("story_table_ko") or "(없음)").strip().split("\n")]
+    if table and table[0].startswith("# "):
+        table = table[1:]
+    table = [("#" + l if l.startswith("#") else l) for l in table]
+    nm += ["", "## 2. 변환표", "", "\n".join(table).strip(), "", "## 3. 인물별 메모", ""]
     for c in chars:
         nm += [f"### {c['index']:02d} {c['name']} → {c['swap_name']}", ""] + [f"- {l.strip()}" for l in c["story_notes_ko"].split("\n") if l.strip()] + [""]
     if src.get("name_issues"):

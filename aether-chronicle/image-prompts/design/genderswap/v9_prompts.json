@@ -1,0 +1,337 @@
+{
+ "about": "DeltaMix V9 형식 한 줄 글(safe, 태그 . 영어 문장 둘). v1은 버전 1 원안 22인, v2는 버전 2 주 디자인 22인. 인물 부정은 처음부터 넣지 않는다(negative 빈 칸). negative_reserve는 어긋났을 때 하나씩 꺼내 쓰는 예비다. 공통 부정은 PC 것을 쓴다.",
+ "v1": [
+  {
+   "index": 1,
+   "name": "아우렐리우스",
+   "prompt": "safe, 1boy, adult, mature male, male focus, tall, toned male, broad shoulders, blonde hair, short hair, spiked hair, hair slicked back, forehead, red eyes, tsurime, thin eyebrows, handsome, gold earrings, dangle earrings, gold armor, gold breastplate, ornate pauldrons, gold vambraces, faulds, armor engravings, red gemstones, crimson cape, long cape, gold trim, cape clasp, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man with short blonde hair spiked up and slicked back from his bare forehead, upturned red eyes and a tall, broad-shouldered build stands facing the viewer with a handsome, haughty face against a white background, arms relaxed at his sides, mouth closed. Long gold dangle earrings hang above an engraved gold breastplate and ornate pauldrons set with red gemstones, a gold-trimmed crimson cape falls long from its clasp behind gold vambraces and faulds, and soft even light catches the gold plate against the white background.",
+   "negative": "",
+   "negative_reserve": "long hair, ponytail, bangs, beard, facial hair, glasses, blue eyes, slit pupils, dark skin, old man, chibi, helmet"
+  },
+  {
+   "index": 2,
+   "name": "슈나이젤",
+   "prompt": "safe, 1boy, adult, mature male, male focus, tall, slender, blonde hair, medium hair, straight hair, side-swept bangs, purple eyes, light purple eyes, long eyelashes, thin eyebrows, handsome, elegant, purple jacket, aristocratic clothes, gold trim, gold embroidery, gold buttons, white ascot, brooch, white coat, long coat, high collar, open coat, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man, tall and slender, with medium-length straight blonde hair, side-swept bangs and light purple eyes, stands facing the viewer against a white background with a calm closed-mouth smile, arms relaxed at his sides. He wears an open white long coat whose high collar frames a white ascot pinned with a brooch, a purple aristocratic jacket with gold trim, gold embroidery and gold buttons, and white gloves, soft even light catching the gold embroidery against the white background.",
+   "negative": "",
+   "negative_reserve": "spiked hair, hair slicked back, long hair, ponytail, red eyes, earrings, armor, beard, facial hair, glasses, muscular"
+  },
+  {
+   "index": 3,
+   "name": "아이젠",
+   "prompt": "safe, 1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man with short wavy brown hair, bangs falling over his forehead, calm brown eyes behind black rectangular glasses and a tall slim build stands facing the viewer in front of a plain white background, arms relaxed at his sides, with a gentle closed-mouth smile. He wears a white double-breasted military uniform with a red collar, epaulettes, a gold aiguillette and gold buttons, a black belt at the waist and white gloves, soft even light catching the gold aiguillette and buttons against the white background.",
+   "negative": "",
+   "negative_reserve": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes"
+  },
+  {
+   "index": 4,
+   "name": "제리에",
+   "prompt": "safe, 1girl, adult, mature female, short, elf, pointy ears, long pointy ears, platinum blonde hair, absurdly long hair, floor-length hair, straight hair, parted bangs, sidelocks, yellow eyes, slender, pale skin, white robe, white dress, long dress, long sleeves, wide sleeves, high collar, dark purple coat, coat on shoulders, gold trim, gold clasp, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult woman, a short, slender, pale-skinned elf with long pointed ears, floor-length straight platinum blonde hair and golden yellow eyes, stands facing the viewer in front of a plain white background, her arms relaxed at her sides. A dark purple coat with gold trim rests on her shoulders, fastened by a gold clasp, over a high-collared white robe dress with long wide sleeves that falls to her feet, soft even light catching the gold trim against the white background.",
+   "negative": "",
+   "negative_reserve": "petite, flat chest, chibi, round face, large breasts, short hair, braid, twin braids, twintails, ponytail, red eyes, blue eyes, glasses, human ears, wand, upskirt"
+  },
+  {
+   "index": 5,
+   "name": "코넬리아",
+   "prompt": "safe, 1girl, mature female, adult, tall female, long hair, straight hair, magenta hair, parted bangs, sidelocks, purple eyes, tsurime, long eyelashes, eyeliner, fair skin, military uniform, dark red military jacket, gold trim, gold buttons, high collar, epaulettes, aiguillette, white cape, long cape, white gloves, white pants, black knee boots, belt, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult woman with long, straight magenta hair, sharp upturned purple eyes and a tall, upright build stands facing the viewer in front of a plain white background, arms relaxed at her sides, mouth closed. She wears a dark red high-collared military jacket with gold trim, gold buttons, epaulettes and an aiguillette, a long white cape falling behind her shoulders, white gloves, a belt, white pants and black knee boots, soft even light catching the gold trim against the white background.",
+   "negative": "",
+   "negative_reserve": "short hair, ponytail, twintails, hair bun, double bun, blonde hair, light pink hair, blue eyes, green eyes, tareme"
+  },
+  {
+   "index": 6,
+   "name": "유페미아",
+   "prompt": "safe, 1girl, adult, mature female, long hair, light pink hair, double bun, sidelocks, swept bangs, light purple eyes, tareme, long eyelashes, fair skin, princess, white and pink dress, long dress, layered dress, gold trim, frills, juliet sleeves, pink ribbon, brooch, gold circlet, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult woman with waist-length light pink hair rolled into two round buns at the sides, gentle drooping light purple eyes and fair skin stands facing the viewer in front of a plain white background, arms relaxed at her sides. She wears a gold circlet, a long layered white and pink princess dress with gold trim, frills and puffed juliet sleeves, a pink ribbon and a brooch at the chest, and white gloves, soft even light catching the gold trim against the white background.",
+   "negative": "",
+   "negative_reserve": "short hair, ponytail, twintails, drill hair, magenta hair, blonde hair, tsurime, armor, military uniform, holding weapon, sword, gun"
+  },
+  {
+   "index": 7,
+   "name": "레오니다스",
+   "prompt": "safe, 1boy, male focus, mature male, tall male, muscular male, broad shoulders, thick neck, red hair, short hair, messy hair, beard, red beard, mustache, thick eyebrows, brown eyes, tan, ornate armor, dark steel breastplate, gold trim, pauldrons, red cape, fur-trimmed cape, fur collar, bracers, leather belt, dark red tunic, greaves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man of towering, muscular build, with short messy red hair, a full red beard and bold brown eyes under thick eyebrows in a tanned face, stands facing the viewer before a white background, broad shoulders squared and arms relaxed at his sides. A fur-trimmed red cape with a fur collar hangs over an ornate dark steel breastplate and gold-edged pauldrons, a dark red tunic is belted in leather with bracers on his forearms and greaves on his shins, soft even light catching the gold trim against the white background.",
+   "negative": "",
+   "negative_reserve": "long hair, ponytail, blonde hair, black hair, bishounen, slender, helmet, chariot, horse"
+  },
+  {
+   "index": 8,
+   "name": "아글라이아",
+   "prompt": "safe, 1girl, adult, mature female, tall female, slender, blonde hair, short hair, bob cut, asymmetrical bangs, aqua eyes, empty eyes, blind, long eyelashes, golden thread wrapped around fingers, string around finger, white dress, long dress, greek clothes, draped clothes, gold trim, gold ornaments, gold brooch, gold belt, gold bracelets, white shawl, gold sandals, solo, full body, standing, arms at sides, closed mouth, white background, even lighting . An adult woman, tall and slender, with a short bright blonde bob, asymmetrical bangs and unfocused, sightless aqua eyes, stands upright facing straight ahead before a white background with her arms relaxed at her sides and her mouth closed. A white shawl lies over her long draped white Greek dress, pinned with a gold brooch and bound by a gold belt, with gold bracelets, fine golden thread wound around her fingers and gold sandals below, soft even light catching the gold trim and ornaments against the white background.",
+   "negative": "",
+   "negative_reserve": "looking at viewer, eye contact, blindfold, eyepatch, glasses, glowing eyes, sparkling eyes, long hair, ponytail, braid, red eyes, heterochromia, petite, cleavage, bare shoulders, side slit, upskirt"
+  },
+  {
+   "index": 9,
+   "name": "바론",
+   "prompt": "safe, 1boy, male focus, adult, mature male, pale skin, gaunt, sunken cheeks, bags under eyes, bulging eyes, red eyes, constricted pupils, short hair, black hair, thin, long fingers, dark robe, black robe, long robe, wide sleeves, red embroidery, high collar, layered robe, red sash, rings, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man with short black hair, bulging round red eyes with constricted pupils and a gaunt, pale face with sunken cheeks stands facing the viewer in front of a plain white background, his thin arms relaxed at his sides. He wears a long layered black robe with a high collar and wide sleeves trimmed in red embroidery, a red sash tied at the waist and rings on his long fingers, soft even light catching the red embroidery against the white background.",
+   "negative": "",
+   "negative_reserve": "bishounen, handsome, long hair, blonde hair, muscular, armor, gore, corpse, tentacle grab, restrained"
+  },
+  {
+   "index": 10,
+   "name": "길버트",
+   "prompt": "safe, 1boy, male focus, mature male, adult, tall, slender, black hair, long hair, wavy hair, hair over shoulder, parted bangs, narrow eyes, grey eyes, pale skin, handsome, white uniform, high collar, white long coat, navy trim, cyan trim, silver buttons, long sleeves, black pants, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man, tall and slender, with wavy black hair falling past his shoulders, narrow grey eyes and a soft closed-mouth smile, stands upright facing the viewer against a white background with his arms relaxed at his sides. He wears a white dress uniform with a high standing collar under a white long coat edged in navy and cyan trim, with long sleeves and black pants below, soft even light catching the silver buttons against the plain white background.",
+   "negative": "",
+   "negative_reserve": "1girl, female, breasts, short hair, straight hair, facial hair, facial mark, hat, glasses, armor, weapon, gold trim, blonde hair"
+  },
+  {
+   "index": 11,
+   "name": "리본즈",
+   "prompt": "safe, 1boy, adult, male focus, bishounen, androgynous, slender, narrow shoulders, short hair, light green hair, swept bangs, pale skin, long eyelashes, delicate features, white uniform, white long coat, high collar, purple trim, purple lining, purple ascot, white gloves, silver insignia, long sleeves, angular shoulders, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man with short light green hair swept across his brow, calm violet eyes and a slender, androgynous build stands facing the viewer against a white background, arms relaxed at his sides, mouth closed in a composed, superior look. He wears a white high-collared uniform with a purple ascot and a silver insignia on the chest, under a white long coat with angular shoulders, purple trim and purple lining, and white gloves, soft even light catching the silver insignia against the white background.",
+   "negative": "",
+   "negative_reserve": "long hair, female, breasts, 1girl, muscular, facial hair, glasses, heterochromia"
+  },
+  {
+   "index": 12,
+   "name": "헤르타",
+   "prompt": "safe, 1girl, mature female, adult, tall, slender, long hair, straight hair, light brown hair, gradient hair, colored tips, purple hair tips, sidelocks, purple eyes, long eyelashes, pale skin, witch hat, wide brim, black hat, black and white dress, long dress, purple accents, white collar, long sleeves, black gloves, purple gem, faint circuit pattern, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult woman with long straight light brown hair fading to purple at the tips, calm purple eyes and a tall slender figure stands facing forward against a white background, arms relaxed at her sides. She wears a wide-brimmed black witch hat and a long black and white dress with a white collar, long sleeves and purple accents, with black gloves, soft even light catching the purple gem at her collar and the faint circuit pattern along the hem against the white background.",
+   "negative": "",
+   "negative_reserve": "doll joints, short hair, petite, glasses, red eyes, blonde hair"
+  },
+  {
+   "index": 13,
+   "name": "타츠야",
+   "prompt": "safe, 1boy, male focus, adult, handsome, short hair, black hair, bangs, dark blue eyes, tsurime, toned male, broad shoulders, tall, military uniform, black jacket, high collar, navy blue trim, cyan piping, long sleeves, black gloves, black pants, belt, rank insignia, black boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man with short neat black hair, cold unreadable dark blue eyes and a tall, toned, broad-shouldered build stands facing forward in front of a plain white background, looking at the viewer with his arms relaxed at his sides. His black military uniform jacket has a high collar, navy blue trim and thin cyan piping, worn with a rank insignia, black gloves, a belt, black trousers and black boots, soft even light catching the cyan piping along the collar against the white background.",
+   "negative": "",
+   "negative_reserve": "long hair, medium hair, blonde hair, glasses, facial mark, beard, hat, glowing eyes, laughing, grin, rifle, blue background, gradient background, dark background"
+  },
+  {
+   "index": 14,
+   "name": "미유키",
+   "prompt": "safe, 1girl, adult, mature female, black hair, long hair, straight hair, blunt bangs, sidelocks, light blue eyes, long eyelashes, snowflake hair ornament, slender, pale skin, military uniform, white jacket, high collar, blue trim, long sleeves, white gloves, silver bracelet, blue skirt, long skirt, black pantyhose, white boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult woman with waist-length straight black hair and blunt bangs, clear cool light blue eyes with long lashes and a slender, upright figure stands facing the viewer against a plain white background, arms relaxed at her sides. A snowflake ornament rests in her hair above a high-collared white military jacket with blue trim and long sleeves, white gloves with a silver bracelet at one wrist, a long blue skirt, black pantyhose and white boots, soft even light catching the silver bracelet against the white background.",
+   "negative": "",
+   "negative_reserve": "short hair, ponytail, braid, twintails, hair bun, brown hair, blonde hair, petite, flat chest, cleavage, miniskirt, revealing clothes, glasses"
+  },
+  {
+   "index": 15,
+   "name": "우르키오라",
+   "prompt": "safe, 1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man, slender and pale, with medium-length black hair falling between green eyes and a thin green line running down below each eye, stands upright facing the viewer in front of a white background, arms relaxed at his sides. A white peaked cap sits level above a high-collared white long coat with black trim and rank insignia, closed by a black belt, with white gloves, white pants and black boots, soft even light catching the smooth coat cloth against the white background.",
+   "negative": "",
+   "negative_reserve": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings"
+  },
+  {
+   "index": 16,
+   "name": "렌",
+   "prompt": "safe, 1boy, male focus, adult, handsome, short hair, spiked hair, messy hair, dark blue hair, red eyes, thick eyebrows, tsurime, toned male, military uniform, red jacket, high collar, white trim, long sleeves, black pants, belt, black boots, black bracelet, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man in his early twenties with spiky, messy dark blue hair, sharp red eyes under thick eyebrows and a lean toned build stands facing the viewer head-on against a plain white background, arms relaxed at his sides and mouth closed. He wears a red military uniform jacket with a high collar and white trim, long sleeves ending at a black bracelet on his wrist, a belt over black pants and black boots, soft even light catching the white trim of the red jacket against the white background.",
+   "negative": "",
+   "negative_reserve": "long hair, ponytail, blonde hair, blue eyes, green eyes, glasses, beard, mask"
+  },
+  {
+   "index": 17,
+   "name": "크루제",
+   "prompt": "safe, 1boy, male focus, adult, mature male, tall, blonde hair, medium hair, wavy hair, voluminous hair, white mask, mask covering forehead, covered eyes, pale skin, sharp jawline, white military uniform, white long coat, high collar, angular shoulders, black trim, gold trim, cyan piping, black gloves, white pants, black boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man, tall and pale with a sharp jawline, with voluminous wavy blonde hair to his shoulders and a white mask covering his forehead and eyes, stands facing the viewer straight on against a white background, arms relaxed at his sides, a faint smile on his closed mouth. He wears a high-collared white military long coat with angular shoulders, black and gold trim and cyan piping, with black gloves, white pants and black boots, soft even light catching the gold trim against the white background.",
+   "negative": "",
+   "negative_reserve": "unmasked, black mask, mouth mask, short hair, straight hair, helmet, glasses, epaulettes, aiguillette"
+  },
+  {
+   "index": 18,
+   "name": "겐류사이",
+   "prompt": "safe, 1boy, old man, elderly, mature male, bald, very long beard, white beard, tied beard, white mustache, long eyebrows, white eyebrows, thick eyebrows, cross scar, scar on forehead, wrinkled skin, black eyes, tall, muscular male, broad shoulders, large build, grey robe, ceremonial robe, layered clothes, long sleeves, wide sleeves, dark teal sash, teal embroidery, ancient pattern, silver clasp, cane, wooden cane, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man of great age, bald, with a long tied white beard, long white eyebrows, black eyes and a cross scar on his forehead, stands tall and broad-shouldered facing the viewer against a white background, arms relaxed at his sides. He wears a layered grey ceremonial robe with wide sleeves, a dark teal sash and a silver clasp, teal embroidery in an ancient pattern along the hems, and rests a wooden cane at his side, soft even light catching the silver clasp against the white background.",
+   "negative": "",
+   "negative_reserve": "1girl, female, young male, long hair, short hair, ponytail, topknot, black beard, black kimono, hat, glasses, eyepatch, slim"
+  },
+  {
+   "index": 19,
+   "name": "시즈카",
+   "prompt": "safe, 1girl, adult, mature female, black hair, very long hair, swept bangs, sidelocks, blue eyes, tareme, long eyelashes, pale skin, slender, elegant, single braid, braid over shoulder, long braid, white robe, white coat, long sleeves, wide sleeves, navy sash, teal trim, silver brooch, armband, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult woman with very long black hair in a single braid falling over her shoulder and down her chest, gentle drooping blue eyes and a slender, elegant figure stands facing the viewer against a plain white background, arms relaxed at her sides. She wears a white coat edged in teal trim, with a silver brooch at the chest and an armband on one sleeve, over a white robe with long wide sleeves tied with a navy sash, soft even light catching the silver brooch against the white background.",
+   "negative": "",
+   "negative_reserve": "short hair, twin braids, multiple braids, blunt bangs, hair ornament, glasses, cleavage, revealing clothes, red eyes, petite, nurse cap, black kimono"
+  },
+  {
+   "index": 20,
+   "name": "아서",
+   "prompt": "safe, 1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult woman with blonde hair braided up into a bun at the back and tied with a blue ribbon, calm green eyes and a slender, toned build stands facing the viewer against a plain white background, arms relaxed at her sides. She wears a silver breastplate and silver gauntlets over a high-collared blue long coat with coattails, a knight uniform edged with silver trim and teal engraving, above white trousers and knee boots, soft even light catching the polished silver against the white background.",
+   "negative": "",
+   "negative_reserve": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage"
+  },
+  {
+   "index": 21,
+   "name": "가웨인",
+   "prompt": "safe, 1boy, adult, blonde hair, short hair, neat hair, parted bangs, blue eyes, kind eyes, gentle face, handsome, tall, broad shoulders, muscular male, large build, silver armor, silver breastplate, silver pauldrons, navy surcoat, teal trim, white gloves, sheathed sword, sword at hip, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man with short, neatly parted blonde hair, kind blue eyes and a tall, broad-shouldered, heavily built frame stands facing the viewer straight on against a white background, arms relaxed at his sides, his gentle face calm with the mouth closed. He wears heavy silver armor with a silver breastplate and wide silver pauldrons over a navy surcoat edged in teal trim, white gloves and a long sheathed sword hanging at his hip, soft even light catching the polished silver plates against the white background.",
+   "negative": "",
+   "negative_reserve": "1girl, long hair, slicked back hair, red eyes, gold armor, golden armor, beard, mask, earrings, slim"
+  },
+  {
+   "index": 22,
+   "name": "랜슬롯",
+   "prompt": "safe, 1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting . An adult man with short, neatly trimmed dark purple hair, straight brows over steady grey eyes and a tall, slim, toned build stands upright facing the viewer in front of a white background, arms relaxed at his sides and mouth closed. A long blue overcoat with a high collar hangs open over his shoulder armor and white armored pilot suit, silver armor plates and thin silver lines running down the bodysuit to his white gloves, with soft even light catching the silver plates against the plain white background.",
+   "negative": "",
+   "negative_reserve": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, green, green trim, teal"
+  }
+ ],
+ "v2": [
+  {
+   "index": 1,
+   "name": "아우렐리우스",
+   "swap_name": "아우렐리아",
+   "prompt": "safe, 1girl, adult, mature female, tall, toned, narrow waist, large breasts, blonde hair, long hair, hair slicked back, forehead, red eyes, tsurime, thin eyebrows, long eyelashes, red lips, gold earrings, dangle earrings, gold armor, full armor, gold breastplate, ornate pauldrons, gold vambraces, faulds, gold greaves, armored boots, armor engravings, red gemstones, crimson cape, long cape, gold trim, cape clasp, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman with long blonde hair slicked back from her bare forehead and falling behind her shoulders, upturned red eyes and a tall, toned figure stands facing the viewer with a haughty gaze against a white background, arms relaxed at her sides, red lips closed. Long gold dangle earrings hang above an engraved gold breastplate and ornate pauldrons set with red gemstones, a gold-trimmed crimson cape falls long from its clasp behind gold vambraces, faulds, greaves and armored boots, and soft even light catches the gold plate against the white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, bangs, ponytail, braid, blue eyes, slit pupils, glasses, dark skin, silver armor, helmet, dress, chibi"
+  },
+  {
+   "index": 2,
+   "name": "슈나이젤",
+   "swap_name": "슈나이젤",
+   "prompt": "safe, 1girl, adult, mature female, tall, slender, narrow waist, medium breasts, blonde hair, long hair, straight hair, low ponytail, sidelocks, side-swept bangs, purple eyes, light purple eyes, long eyelashes, thin eyebrows, elegant, purple jacket, aristocratic clothes, gold trim, gold embroidery, gold buttons, white ascot, brooch, purple long skirt, white coat, long coat, high collar, open coat, white gloves, white high heels, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman with long straight blonde hair tied in a low ponytail, side-swept bangs, light purple eyes and a tall slender figure stands facing the front against a white background, arms relaxed at her sides. She wears a gold-embroidered purple jacket with gold buttons, a white ascot with a brooch and a purple long skirt under an open white high-collared long coat, with white gloves and white high heels, soft even light catching the gold embroidery against the plain white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, short hair, wavy hair, hair slicked back, high ponytail, red eyes, earrings, mask, glasses, armor, bare shoulders, cleavage, miniskirt"
+  },
+  {
+   "index": 3,
+   "name": "아이젠",
+   "swap_name": "아이젠",
+   "prompt": "safe, 1girl, adult, mature female, tall, slim, medium breasts, brown hair, long hair, wavy hair, brown eyes, tareme, long eyelashes, thin eyebrows, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, single hair bun, white military uniform, double-breasted, gold aiguillette, epaulettes, red collar, black belt, white gloves, white pencil skirt, black pantyhose, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman with long wavy brown hair pinned up in a low bun, bangs over her forehead, gentle drooping brown eyes behind black rectangular glasses and a tall slim figure stands facing the viewer against a white background, arms relaxed at her sides, with a kind closed-mouth smile. She wears a fitted white double-breasted military uniform with a red collar, epaulettes and a gold aiguillette, a black belt, white gloves, a white knee-length pencil skirt and black pantyhose, soft even light catching the gold aiguillette against the white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, blonde hair, black hair, red eyes, twintails, ponytail, round eyewear, sunglasses, mask, haori, kimono, japanese clothes, miniskirt"
+  },
+  {
+   "index": 4,
+   "name": "제리에",
+   "swap_name": "제리에",
+   "prompt": "safe, 1boy, adult, mature male, male focus, short, slender, elf, platinum blonde hair, absurdly long hair, floor-length hair, straight hair, parted bangs, sidelocks, yellow eyes, tsurime, pale skin, sharp jawline, pointy ears, long pointy ears, white robe, long robe, high collar, long sleeves, wide sleeves, white pants, black boots, dark purple coat, coat on shoulders, gold trim, gold clasp, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult man, a short, slender, pale-skinned elf with long pointed ears, floor-length straight platinum blonde hair, upturned yellow eyes and a sharp jawline, stands facing the viewer in front of a plain white background, his arms relaxed at his sides. A dark purple coat with gold trim hangs from his shoulders, held by a gold clasp, over a long high-collared white robe with long wide sleeves, and white pants and black boots show below the hem of the robe, soft even light catching the gold trim against the white background.",
+   "negative": "",
+   "negative_reserve": "1girl, female, breasts, facial hair, muscular, child, chibi, round face, short hair, braid, ponytail, blue eyes, green eyes, hat, staff, dress"
+  },
+  {
+   "index": 5,
+   "name": "코넬리아",
+   "swap_name": "코넬리우스",
+   "prompt": "safe, 1boy, adult, mature male, male focus, tall male, broad shoulders, magenta hair, long hair, straight hair, parted bangs, sidelocks, purple eyes, tsurime, fair skin, military uniform, dark red military jacket, double-breasted, gold trim, gold buttons, high collar, gold epaulettes, gold aiguillette, white cape, long cape, white gloves, white pants, black knee boots, black belt, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult man with long, straight magenta hair, sharp upturned purple eyes and a tall, broad-shouldered build stands facing the viewer in front of a plain white background, arms relaxed at his sides, mouth closed. He wears a dark red double-breasted military jacket with a high collar, gold trim, gold buttons, gold epaulettes and a gold aiguillette, a long white cape hanging from his shoulders, white gloves, a black belt, white pants and black knee boots, soft even light catching the gold buttons against the white background.",
+   "negative": "",
+   "negative_reserve": "1girl, female, breasts, beard, facial hair, short hair, ponytail, hair bun, braid, blonde hair, light pink hair, blue eyes, green eyes, tareme, skirt, dress"
+  },
+  {
+   "index": 6,
+   "name": "유페미아",
+   "swap_name": "유페미우스",
+   "prompt": "safe, 1boy, adult, mature male, male focus, tall male, slender, broad shoulders, light pink hair, long hair, wavy hair, low ponytail, hair over shoulder, sidelocks, swept bangs, light purple eyes, tareme, fair skin, hair ribbon, pink ribbon, prince, white and pink coat, long coat, gold trim, pink vest, white jabot, brooch, pink shoulder sash, gold circlet, white gloves, white pants, white knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult man with long wavy light pink hair in a low ponytail tied with a pink ribbon and draped over one shoulder, gentle drooping light purple eyes and a tall slender build stands facing the viewer in front of a white background, arms relaxed at his sides. He wears a gold circlet, a white and pink long coat over a pink vest, a white jabot with a brooch, a pink sash across his chest, white gloves, white pants and white knee boots, soft light catching the gold trim against the white background.",
+   "negative": "",
+   "negative_reserve": "1girl, female, breasts, double bun, braid, straight hair, magenta hair, blonde hair, tsurime, dress, skirt, armor, military uniform, epaulettes, holding weapon, sword"
+  },
+  {
+   "index": 7,
+   "name": "레오니다스",
+   "swap_name": "레오나",
+   "prompt": "safe, 1girl, adult, mature female, tall female, muscular female, broad shoulders, toned, large breasts, red hair, medium hair, messy hair, spiked hair, side braid, hair between eyes, brown eyes, tan, thick eyebrows, ornate armor, dark steel breastplate, gold trim, pauldrons, red cape, fur-trimmed cape, fur collar, bracers, leather belt, dark red tunic, sleeveless, greaves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman of towering, muscular build, with messy shoulder-length red hair, a thin side braid and bold brown eyes in a tanned face, stands facing the viewer before a white background, broad shoulders squared and arms relaxed at her sides. A fur-trimmed red cape with a fur collar hangs over an ornate dark steel breastplate and gold-edged pauldrons, a sleeveless dark red tunic belted in leather bares her upper arms above the bracers and ends above the greaves, soft even light catching the gold trim against the white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, mustache, long hair, ponytail, blonde hair, black hair, pink hair, slender, helmet, dress, cleavage, midriff, chariot"
+  },
+  {
+   "index": 8,
+   "name": "아글라이아",
+   "swap_name": "아글라오스",
+   "prompt": "safe, 1boy, adult, mature male, male focus, tall male, slender, broad shoulders, blonde hair, short hair, straight hair, asymmetrical bangs, aqua eyes, empty eyes, blind, long eyelashes, golden thread wrapped around fingers, string around finger, white robe, long robe, short sleeves, greek clothes, draped clothes, white toga, gold trim, gold ornaments, gold brooch, gold belt, gold bracelets, gold sandals, solo, full body, standing, facing viewer, arms at sides, closed mouth, white background . An adult man, tall and slender with broad shoulders, short straight bright blonde hair, asymmetrical bangs and unfocused, sightless aqua eyes, stands upright facing straight ahead before a white background with his arms relaxed at his sides and his mouth closed. A white toga crosses from one shoulder over his ankle-length, short-sleeved, draped white Greek robe, held by a gold brooch and a gold belt, with gold bracelets, fine golden thread wound around his fingers and gold sandals below, soft even light catching the gold trim and ornaments against the white background.",
+   "negative": "",
+   "negative_reserve": "1girl, female, breasts, looking at viewer, eye contact, blindfold, eyepatch, glasses, glowing eyes, long hair, ponytail, pointy ears, hair slicked back, facial hair, muscular male, topless male"
+  },
+  {
+   "index": 9,
+   "name": "바론",
+   "swap_name": "바로네스",
+   "prompt": "safe, 1girl, adult, mature female, tall, thin, narrow waist, small breasts, long fingers, black hair, short hair, bob cut, messy hair, asymmetrical bangs, red eyes, bulging eyes, wide-eyed, constricted pupils, pale skin, gaunt, sunken cheeks, bags under eyes, red lips, black robe, long robe, layered robe, high collar, wide sleeves, red embroidery, red sash, chain, grimoire, multiple rings, red nails, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman with a messy black bob and uneven bangs, round unblinking red eyes and a gaunt, pale face with sunken cheeks stands facing the front against a white background, arms relaxed at her sides. She wears a layered black long robe with a high collar and wide sleeves edged in red embroidery, a red sash drawn tight at her narrow waist with a large grimoire hanging from it on a chain, several rings and red nails on her hands, soft even light catching the red embroidery against the white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, long hair, blonde hair, green eyes, armor, military uniform, witch hat, hood, nun, gore, corpse, tentacle grab, restrained"
+  },
+  {
+   "index": 10,
+   "name": "길버트",
+   "swap_name": "길베르타",
+   "prompt": "safe, 1girl, adult, mature female, tall, slender, medium breasts, black hair, long hair, wavy hair, hair over shoulder, parted bangs, grey eyes, narrow eyes, long eyelashes, pale skin, silver earrings, white uniform, white long coat, high collar, navy trim, cyan trim, silver buttons, cyan brooch, navy shoulder sash, long sleeves, navy belt, black long skirt, black high heels, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman with long wavy black hair falling over one shoulder, narrow grey eyes and a tall, slender build stands facing the front against a white background, arms relaxed at her sides, with a soft closed-mouth smile. She wears silver earrings, a white high-collared long coat with navy and cyan trim, silver buttons and a cyan brooch at the collar, a navy shoulder sash across the chest, a navy belt, a black skirt falling to the ankles and black high heels, soft even light catching the silver buttons against the white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, short hair, straight hair, blunt bangs, hat, facial mark, green eyes, glasses, armor, weapon, gold trim, blonde hair, cleavage"
+  },
+  {
+   "index": 11,
+   "name": "리본즈",
+   "swap_name": "리본즈",
+   "prompt": "safe, 1girl, adult, mature female, androgynous, slender, narrow waist, small breasts, long legs, light green hair, short hair, inverted bob, swept bangs, tsurime, long eyelashes, eyeliner, pale skin, delicate features, white uniform, white long coat, open coat, high collar, purple trim, purple lining, purple ascot, white gloves, silver insignia, long sleeves, angular shoulders, white pencil skirt, purple pantyhose, white high heels, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman with a side-swept light green inverted bob, upturned violet eyes and a slender, androgynous figure stands facing the viewer against a white background, arms relaxed at her sides, mouth closed in a composed, superior look. She wears a white high-collared uniform with a purple ascot and a silver insignia, under an open white long coat with angular shoulders, purple trim and purple lining, then white gloves, a white pencil skirt, purple pantyhose and white high heels, soft even light catching the silver insignia against the white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, long hair, ponytail, black hair, green eyes, hat, mask, glasses, heterochromia, muscular, large breasts, cleavage, pants"
+  },
+  {
+   "index": 12,
+   "name": "헤르타",
+   "swap_name": "헤르츠",
+   "prompt": "safe, 1boy, adult, mature male, male focus, tall, slender, broad shoulders, light brown hair, gradient hair, colored tips, purple hair tips, long hair, straight hair, sidelocks, hair between eyes, purple eyes, tsurime, long eyelashes, pale skin, witch hat, wide brim, black hat, black and white long coat, open coat, purple lining, white collared shirt, purple necktie, purple gem brooch, black waistcoat, black gloves, black trousers, black boots, faint circuit pattern, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult man with long straight light brown hair fading to purple at the tips, sharp purple eyes and a tall slender broad-shouldered frame stands facing forward against a white background, arms relaxed at his sides. He wears a wide-brimmed black witch hat, a white collared shirt with a purple necktie and a purple gem brooch, a black waistcoat under an open black and white long coat with purple lining, black gloves, black trousers and black boots, soft even light catching the faint circuit pattern on the coat against the white background.",
+   "negative": "",
+   "negative_reserve": "1girl, female, breasts, doll joints, short hair, black hair, blonde hair, blunt bangs, red eyes, glasses, beard, facial hair, old man, dress, skirt, military uniform"
+  },
+  {
+   "index": 13,
+   "name": "타츠야",
+   "swap_name": "타츠키",
+   "prompt": "safe, 1girl, adult, mature female, tall female, toned, long legs, medium breasts, narrow waist, black hair, short hair, bob cut, straight hair, hair between eyes, dark blue eyes, tsurime, long eyelashes, military uniform, black jacket, cropped jacket, high collar, navy blue trim, cyan piping, rank insignia, black gloves, black belt, black high-waist pants, thigh holster, holstered, silver handgun, black knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman with a straight black bob cut at the jawline, cool dark blue eyes and a tall, long-legged build stands facing the front against a white background, arms relaxed at her sides, her face calm and unreadable. She wears a short-waisted black military jacket with a high collar, navy trim, cyan piping and rank insignia, black gloves, a black belt over high-waisted black trousers, a silver pistol holstered on each thigh and black knee boots, soft even light catching the silver pistols against the white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, wavy hair, spiked hair, blunt bangs, hair ornament, glasses, facial mark, hat, white coat, dress, midriff, grin, rifle"
+  },
+  {
+   "index": 14,
+   "name": "미유키",
+   "swap_name": "유키야",
+   "prompt": "safe, 1boy, adult, mature male, male focus, tall, slender, broad shoulders, black hair, long hair, straight hair, blunt bangs, sidelocks, light blue eyes, long eyelashes, pale skin, snowflake hair ornament, military uniform, white jacket, high collar, blue trim, long sleeves, white gloves, silver bracelet, blue belt, blue pants, white boots, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult man with waist-length straight black hair and blunt bangs, clear cool light blue eyes with long lashes and a tall, slender, broad-shouldered build stands facing the viewer against a plain white background, arms relaxed at his sides. A snowflake ornament rests in his hair above a high-collared white military jacket with blue trim, a blue belt at the waist, white gloves with a silver bracelet at one wrist, blue pants and white knee boots, soft even light catching the silver bracelet against the white background.",
+   "negative": "",
+   "negative_reserve": "1girl, female, breasts, lipstick, beard, facial hair, muscular, short hair, ponytail, braid, wavy hair, brown hair, blonde hair, skirt, hat, cape"
+  },
+  {
+   "index": 15,
+   "name": "우르키오라",
+   "swap_name": "우르키오라",
+   "prompt": "safe, 1girl, adult, mature female, slender, medium breasts, narrow waist, black hair, medium hair, straight hair, blunt ends, hair between eyes, green eyes, long eyelashes, pale skin, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pencil skirt, black pantyhose, black knee boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman with shoulder-length straight black hair with blunt ends, a lock falling between her green eyes, green vertical lines below each eye and a slender figure stands facing the front against a white background, arms relaxed at her sides. She wears a white peaked cap, a white high-collared military long coat with black trim and rank insignia, a black belt, white gloves, a white pencil skirt, black pantyhose and black knee boots, soft even light catching the white fabric of the coat against the plain white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, long hair, wavy hair, bob cut, mask, helmet, horns, wings, tears, grin, epaulettes, cleavage, tan"
+  },
+  {
+   "index": 16,
+   "name": "렌",
+   "swap_name": "렌아스카",
+   "prompt": "safe, 1girl, adult, mature female, toned, medium breasts, dark blue hair, short hair, spiked hair, messy hair, flipped hair, sidelocks, hair between eyes, red eyes, tsurime, thick eyebrows, v-shaped eyebrows, military uniform, red jacket, high collar, white trim, long sleeves, black belt, black military pants, black knee boots, black bracelet, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman with short, spiky dark blue hair flipping outward at the ends, sharp defiant red eyes under thick slanted eyebrows and a toned figure stands facing the viewer head-on against a plain white background, arms relaxed at her sides and mouth closed. She wears a red military uniform jacket with a high collar and white trim, cinched by a black belt, long sleeves ending at a black bracelet, over black military pants tucked into black knee boots, soft even light catching the white trim against the white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, long hair, black hair, red hair, purple hair, blonde hair, blue eyes, green eyes, glasses, hat, white jacket, dress, school uniform"
+  },
+  {
+   "index": 17,
+   "name": "크루제",
+   "swap_name": "크루제",
+   "prompt": "safe, 1girl, adult, mature female, tall, slender, medium breasts, narrow waist, blonde hair, medium hair, wavy hair, voluminous hair, covered eyes, pale skin, red lips, white mask, mask covering forehead, white military uniform, white long coat, high collar, angular shoulders, black trim, gold trim, cyan piping, black belt, black gloves, white pants, black knee boots, high heel boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman, tall, slender and pale, with voluminous wavy blonde hair to her shoulders and a white mask covering her forehead and eyes, stands facing the viewer straight on against a white background, arms relaxed at her sides, closed red lips in a faint smile. She wears a high-collared white military long coat with angular shoulders, black and gold trim and cyan piping, belted in black at the waist, with black gloves, white pants and high-heeled black knee boots, soft even light catching the gold trim against the white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, unmasked, black mask, mouth mask, short hair, straight hair, hat, helmet, glasses, epaulettes, aiguillette, skirt, dress"
+  },
+  {
+   "index": 18,
+   "name": "겐류사이",
+   "swap_name": "겐류사이",
+   "prompt": "safe, 1girl, adult, mature female, old woman, elderly, tall female, muscular female, broad shoulders, white hair, very long hair, hair pulled back, low-tied long hair, multi-tied hair, hair over shoulder, forehead, black eyes, narrowed eyes, long eyebrows, white eyebrows, wrinkled skin, cross scar, scar on forehead, grey robe, ceremonial robe, layered clothes, long sleeves, wide sleeves, dark teal sash, obi, teal embroidery, ancient pattern, silver clasp, cane, wooden cane, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman, elderly and broad-shouldered, with white hair swept back into a very long multi-tied tail over one shoulder, long white eyebrows, narrowed black eyes and a cross scar on her forehead, stands tall facing the viewer against a white background, arms relaxed at her sides. A grey ceremonial robe with wide sleeves is cinched by a broad dark teal sash and a silver clasp, teal embroidery in an ancient pattern along the hem, a wooden cane at her side, soft light catching the silver against the white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, mustache, bald, short hair, black hair, braid, bangs, black kimono, hat, glasses, eyepatch, slim, aged down"
+  },
+  {
+   "index": 19,
+   "name": "시즈카",
+   "swap_name": "시즈마",
+   "prompt": "safe, 1boy, adult, mature male, male focus, tall male, slender, broad shoulders, black hair, very long hair, swept bangs, sidelocks, blue eyes, tareme, long eyelashes, pale skin, elegant, single braid, long braid, braid over shoulder, white robe, white haori, long sleeves, wide sleeves, teal trim, silver brooch, armband, navy sash, white hakama, white tabi, zouri, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult man, tall, slender and broad-shouldered, with very long black hair in a single braid falling over his shoulder and down his chest and gentle drooping blue eyes, stands facing the viewer against a white background, arms relaxed at his sides. He wears an open white haori edged in teal trim, with a silver brooch at the chest and an armband on one sleeve, over a wide-sleeved white robe tied with a navy sash, white hakama, white tabi and zouri, soft even light catching the silver brooch against the white background.",
+   "negative": "",
+   "negative_reserve": "1girl, female, breasts, facial hair, muscular, short hair, twin braids, multiple braids, blunt bangs, hair ornament, glasses, red eyes, bare pectorals, black kimono, lab coat"
+  },
+  {
+   "index": 20,
+   "name": "아서",
+   "swap_name": "아서",
+   "prompt": "safe, 1boy, adult, mature male, male focus, slender, toned, blonde hair, medium hair, low ponytail, braided ponytail, sidelocks, swept bangs, green eyes, fair skin, hair ribbon, blue ribbon, blue long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, black belt, white trousers, black knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult man with blonde hair drawn back into a low braided ponytail tied with a blue ribbon, steady green eyes and a slender, toned build stands facing the viewer against a plain white background, arms relaxed at his sides. He wears a silver breastplate and silver gauntlets over a high-collared blue long coat with coattails, a knight uniform edged with silver trim and teal engraving and cinched by a black belt, above white trousers and black knee boots, soft even light catching the polished silver against the white background.",
+   "negative": "",
+   "negative_reserve": "1girl, female, breasts, otoko no ko, facial hair, short hair, very long hair, hair bun, hair down, blue eyes, red eyes, dress, skirt, crown, full armor"
+  },
+  {
+   "index": 21,
+   "name": "가웨인",
+   "swap_name": "가웨인",
+   "prompt": "safe, 1girl, adult, mature female, tall female, broad shoulders, toned, large breasts, blonde hair, long hair, high ponytail, neat hair, parted bangs, sidelocks, blue eyes, tareme, kind eyes, long eyelashes, gentle face, silver armor, silver breastplate, large pauldrons, gorget, navy surcoat, teal trim, gold sun emblem, leather belt, silver faulds, white gloves, silver greaves, armored boots, sheathed sword, sword at hip, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman with long blonde hair tied in a high ponytail, gentle downturned blue eyes and a tall, broad-shouldered build stands facing the front against a white background, arms relaxed at her sides, with a warm closed-mouth smile. She wears silver armor with large pauldrons and a gorget over a navy surcoat with teal trim, a gold sun emblem on the breastplate, a leather belt, silver faulds, white gloves, silver greaves and armored boots, a sheathed longsword at her hip, soft even light catching the silver plate against the white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, hair slicked back, wavy hair, braid, hair ribbon, red eyes, green eyes, gold armor, mask, earrings, armored dress, helmet, cleavage"
+  },
+  {
+   "index": 22,
+   "name": "랜슬롯",
+   "swap_name": "랜슬롯",
+   "prompt": "safe, 1girl, adult, mature female, tall female, slim, toned, narrow waist, medium breasts, dark purple hair, short hair, neat hair, bangs, sidelocks, grey eyes, straight eyebrows, long eyelashes, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, silver armored boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background . An adult woman with short, neat dark purple hair and sidelocks, straight brows over steady grey eyes and a tall, slim, toned figure stands upright facing the viewer in front of a white background, arms relaxed at her sides. A long blue overcoat with a high collar hangs open over her shoulder armor and a white armored pilot suit fitted to her narrow waist, silver armor plates and thin silver lines running down past her white gloves to silver armored boots, soft even light catching the silver plates against the plain white background.",
+   "negative": "",
+   "negative_reserve": "1boy, male, beard, facial hair, long hair, black hair, blue hair, blonde hair, brown hair, red eyes, braid, hair bun, helmet, skirt, dress, cape"
+  }
+ ]
+}

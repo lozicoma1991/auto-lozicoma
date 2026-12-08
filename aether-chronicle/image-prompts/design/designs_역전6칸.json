@@ -1,0 +1,1390 @@
+{
+ "characters": [
+  {
+   "index": 1,
+   "name": "아우렐리우스",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, adult, mature male, male focus",
+   "exposure_rule": "전 연령 세이프: 노출·성적 태그 없음, 목·어깨를 덮는 옷, 제국 여성 원안 기준으로 부정에 cleavage(필요하면 bare shoulders)를 둔다.",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "황금 갑주 여제",
+     "concept_ko": "올백 단발 금발·붉은 눈·금 귀걸이를 지킨 채 황금 갑주를 갑주 드레스 재단으로 옮기고 진홍 망토를 둘렀다.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, beautiful, blonde hair, short hair, hair slicked back, forehead, red eyes, tsurime, long eyelashes, thin eyebrows, gold earrings, dangle earrings, ornate gold armor, polished gold breastplate, ornate pauldrons, gold armored gloves, armored dress, gold faulds, red gemstones, engraved armor, crimson cape, long cape, gold cape clasp, gold trim, armored boots",
+     "sentence": "An adult woman with slicked-back short blonde hair and red eyes stands in polished gold plate armor over a long armored skirt, gold dangle earrings at her ears and a crimson cape clasped at both shoulders.",
+     "negative": "1boy, male focus, beard, long hair, ponytail, bangs, blue eyes, helmet, cleavage, bare shoulders"
+    },
+    {
+     "slot": 2,
+     "label_ko": "가죽 재킷 사복",
+     "concept_ko": "모티브의 유명한 평상 차림(내린 금발, 검은 가죽 재킷, 흰 브이넥, 금 사슬)을 여성 재단으로 옮겼다.",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, beautiful, slender, blonde hair, medium hair, messy bangs, hair down, red eyes, tsurime, long eyelashes, red eyeliner, gold earrings, hoop earrings, black leather jacket, cropped jacket, popped collar, white v-neck top, layered gold necklaces, gold chain necklace, gold bracelets, gold rings, black leather pants, gold belt buckle, black ankle boots",
+     "sentence": "An adult woman with loose blonde hair and bangs over her red eyes stands in a white v-neck top under a cropped black leather jacket, layered gold chains at her throat and gold bracelets stacked on both wrists.",
+     "negative": "1boy, male focus, beard, armor, cape, hair slicked back, blue eyes, skirt, cleavage"
+    },
+    {
+     "slot": 3,
+     "label_ko": "백금 궁정 드레스",
+     "concept_ko": "왕관을 얹은 땋은 올림머리에 흰 비단 볼가운, 금 자수 브로케이드 몸판과 진홍 띠, 털 장식 흰 망토.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, tall female, blonde hair, very long hair, braided updo, hair ornament, gold crown, red eyes, tsurime, long eyelashes, white silk gown, ball gown, gold embroidery, brocade bodice, high collar, long sleeves, crimson sash, gold epaulettes, jeweled brooch, ruby necklace, red gemstones, white fur-trimmed mantle, long train, white gloves, gold rings",
+     "sentence": "An adult woman with long blonde hair braided into a crowned updo stands in a white silk ball gown with a gold-embroidered brocade bodice, a crimson sash across her chest and a long fur-trimmed white mantle at her back.",
+     "negative": "1boy, male focus, beard, short hair, armor, pants, black clothes, blue eyes, cleavage, bare shoulders"
+    },
+    {
+     "slot": 4,
+     "label_ko": "흑철 진홍 전투복",
+     "concept_ko": "높이 묶은 금발 포니테일에 금 세공 흑철 흉갑과 진홍 전투 롱코트, 허리에 칼집 찬 검.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, tall female, athletic female, blonde hair, long hair, high ponytail, sidelocks, red eyes, tsurime, gold earrings, black steel breastplate, gold filigree, crimson battle coat, long coat, coattails, high collar, black armored gloves, gold-trimmed pauldron, single pauldron, black thigh boots, sword at hip, ornate scabbard, red gemstones, gold chain",
+     "sentence": "An adult woman with a high blonde ponytail stands in a black steel breastplate traced with gold filigree over a crimson long battle coat, black armored gloves on her hands and a sheathed sword in an ornate scabbard at her hip.",
+     "negative": "1boy, male focus, beard, short hair, helmet, cape, skirt, blue eyes, white clothes, cleavage"
+    },
+    {
+     "slot": 5,
+     "label_ko": "바로크 셔츠 사복",
+     "concept_ko": "비대칭 금발 단발에 금 바로크 무늬 진홍 비단 셔츠, 흰 와이드 바지, 금 장신구를 겹겹이.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, slender, blonde hair, short hair, asymmetrical bob, hair behind ear, red eyes, tsurime, eyeliner, red lips, red nails, ear cuff, multiple earrings, ear piercing, gold choker, layered necklaces, pearl necklace, crimson silk shirt, baroque print, oversized shirt, gold chain belt, white wide-leg trousers, stacked bangles, gold rings, sunglasses on head, gold strappy heels, quilted shoulder bag",
+     "sentence": "An adult woman with a short asymmetrical blonde bob tucked behind one ear stands in an oversized crimson silk shirt with a gold baroque print, white wide-leg trousers, a gold chain belt, and stacked gold bangles and necklaces.",
+     "negative": "1boy, male focus, beard, armor, cape, long hair, jacket, skirt, blue eyes, cleavage"
+    },
+    {
+     "slot": 6,
+     "label_ko": "황금 기체 조종사",
+     "concept_ko": "붉은 브릿지 금발 반묶음에 기계 왕관, 금 장갑판을 댄 흰 조종복과 한쪽 팔의 거대 기계 팔갑.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, tall female, blonde hair, red streaks, streaked hair, long hair, half updo, red eyes, tsurime, gold headgear, mechanical crown, white pilot suit, gold armor plates, mechanical arm guard, oversized arm guard, red crystal core, cropped jacket, tall gold collar, hip cape, crimson lining, gold circuit pattern, thigh armor, high heel boots, gold earrings",
+     "sentence": "An adult woman with long blonde hair streaked red in a half updo under a gold mechanical crown stands in a white pilot suit plated with gold, an oversized mechanical arm guard on her right arm and a crimson-lined hip cape.",
+     "negative": "1boy, male focus, beard, short hair, dress, long coat, helmet, blue eyes, cleavage, bare shoulders"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": "슈나이젤",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, adult, mature male, male focus",
+   "exposure_rule": "전 연령 세이프: 노출·성적 태그 없음, 목·어깨를 덮는 옷, 제국 여성 원안 기준으로 부정에 cleavage(필요하면 bare shoulders)를 둔다.",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "보라 재킷 귀부인",
+     "concept_ko": "옆으로 넘긴 긴 직모 금발에 금 자수 보라 재킷과 긴 치마, 흰 아스콧과 브로치, 열린 흰 하이칼라 롱코트.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, elegant, tall female, slender, blonde hair, long hair, straight hair, side-swept bangs, lavender eyes, long eyelashes, thin eyebrows, purple tailored jacket, fitted jacket, gold embroidery, gold buttons, white ascot, jeweled brooch, white long coat, high collar, open coat, long purple skirt, white gloves, gold trim, white heeled boots",
+     "sentence": "An adult woman with long straight blonde hair swept to one side stands in a gold-embroidered purple tailored jacket and long purple skirt, a white ascot pinned with a jeweled brooch, under an open high-collared white long coat.",
+     "negative": "1boy, male focus, beard, ponytail, red eyes, earrings, armor, glasses, short hair, cleavage"
+    },
+    {
+     "slot": 2,
+     "label_ko": "흰 코트드레스 재상",
+     "concept_ko": "모티브의 흰 하이칼라 예복과 보라 안감·금 장식을 어깨 길이 웨이브 금발의 코트드레스로 옮겼다.",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, beautiful, elegant, slender, blonde hair, medium hair, wavy hair, side part, lavender eyes, long eyelashes, white coat dress, double-breasted, high collar, purple lining, lavender cravat, gold aiguillette, gold buttons, gold epaulettes, purple sash, chess piece brooch, white gloves, white tights, white heeled boots, gold embroidery, flared coat",
+     "sentence": "An adult woman with shoulder-length wavy blonde hair parted to the side stands in a white double-breasted coat dress lined in purple, a lavender cravat at her collar, a purple sash across her chest and gold aiguillettes on one shoulder.",
+     "negative": "1boy, male focus, beard, long hair, straight hair, red eyes, armor, pants, glasses, cleavage"
+    },
+    {
+     "slot": 3,
+     "label_ko": "자수정 벨벳 예복",
+     "concept_ko": "티아라 아래 낮은 쪽머리, 금 레이스를 단 몸에 맞는 보라 벨벳 가운, 자수정 목걸이와 흰 비단 망토.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, elegant, tall female, blonde hair, long hair, low chignon, pearl hairpins, gold tiara, lavender eyes, long eyelashes, purple velvet gown, fitted gown, high neckline, long sleeves, gold embroidery, gold lace, amethyst necklace, drop earrings, white silk cape, long cape, gold cape clasp, purple gemstones, white gloves, gold sash",
+     "sentence": "An adult woman with blonde hair gathered into a low chignon under a gold tiara stands in a fitted purple velvet gown with gold lace, an amethyst necklace at her throat and a long white silk cape at her shoulders.",
+     "negative": "1boy, male focus, beard, short hair, bangs, armor, pants, coat, red eyes, cleavage, bare shoulders"
+    },
+    {
+     "slot": 4,
+     "label_ko": "은 흉갑 지휘관",
+     "concept_ko": "옆으로 땋은 금발에 광택 은 흉갑과 갈라진 자락의 보라 지휘 코트, 흰 바지와 강철 정강이받이, 허리의 레이피어.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, slender, blonde hair, long hair, side braid, lavender eyes, long eyelashes, thin eyebrows, silver breastplate, polished steel, purple command coat, long coat, split coattails, gold epaulettes, gold aiguillette, silver vambraces, white gloves, white trousers, steel greaves, rapier at hip, gold hilt, purple gemstones, gold trim, military insignia",
+     "sentence": "An adult woman with long blonde hair in a side braid stands in a polished silver breastplate over a purple command coat with split coattails, white trousers tucked into steel greaves and a gold-hilted rapier at her hip.",
+     "negative": "1boy, male focus, beard, short hair, helmet, skirt, cape, red eyes, muscular, cleavage"
+    },
+    {
+     "slot": 5,
+     "label_ko": "트위드 진주 사복",
+     "concept_ko": "비단 스카프로 묶은 낮은 포니테일, 크림 리본 블라우스와 짧은 라벤더 트위드 재킷, 페이즐리 주름 치마, 진주와 금 목걸이 겹침.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, elegant, slender, blonde hair, long hair, low ponytail, silk scarf in hair, lavender eyes, long eyelashes, pink lips, pearl earrings, layered gold necklaces, pearl necklace, cream silk blouse, bow blouse, lavender tweed jacket, cropped jacket, gold buttons, paisley pleated skirt, midi skirt, gold wristwatch, pearl bracelet, stacked rings, leather handbag, beige loafers",
+     "sentence": "An adult woman with a low blonde ponytail tied with a silk scarf stands in a cream silk bow blouse under a cropped lavender tweed jacket, a paisley pleated midi skirt, pearls and layered gold necklaces at her collar.",
+     "negative": "1boy, male focus, beard, armor, long coat, cape, short hair, red eyes, cleavage"
+    },
+    {
+     "slot": 6,
+     "label_ko": "흑금 전략가",
+     "concept_ko": "매끈한 백금발 단발과 금 모노클, 금 회로 룬을 새긴 각진 검은 그레이트코트와 라벤더 속옷, 한쪽 반망토와 체스 말 펜던트.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, tall female, slender, platinum blonde hair, sleek bob, sidelocks, lavender eyes, long eyelashes, monocle, gold monocle chain, black greatcoat, structured shoulders, high collar, gold rune embroidery, lavender inner suit, gold circuit pattern, asymmetrical half cape, chess piece pendant, black gloves, black leather belt, amethyst cufflinks, black thigh-high boots, gold mechanical bracers",
+     "sentence": "An adult woman with a sleek platinum blonde bob and a gold monocle stands in a black structured greatcoat traced with gold circuit runes over a lavender inner suit, an asymmetrical half cape on one shoulder and a chess-piece pendant at her chest.",
+     "negative": "1boy, male focus, beard, long hair, ponytail, white clothes, skirt, red eyes, cleavage"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": "아이젠",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, adult, mature male, male focus",
+   "exposure_rule": "전 연령 세이프: 노출·성적 태그 없음, 목·어깨를 덮는 옷, 제국 여성 원안 기준으로 부정에 cleavage(필요하면 bare shoulders)를 둔다.",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "안경 쓴 흰 참모",
+     "concept_ko": "앞머리 내린 어깨 길이 갈색 웨이브와 검은 사각 안경, 붉은 깃 흰 더블 군복 재킷과 흰 펜슬 치마.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, tall female, slender, brown hair, medium hair, wavy hair, bangs, brown eyes, gentle eyes, black-framed eyewear, rectangular eyewear, white military uniform, fitted jacket, double-breasted, red collar, gold aiguillette, epaulettes, gold buttons, black belt, white pencil skirt, white gloves, black knee boots, thin eyebrows",
+     "sentence": "An adult woman with wavy shoulder-length brown hair, soft bangs and black rectangular glasses stands in a fitted white double-breasted military jacket with a red collar and gold aiguillette, a black belt and a white pencil skirt.",
+     "negative": "1boy, male focus, beard, black hair, blonde hair, long hair, ponytail, red eyes, armor, cleavage"
+    },
+    {
+     "slot": 2,
+     "label_ko": "올백 흰 하오리",
+     "concept_ko": "모티브의 본색 차림(안경 없이 쓸어 넘긴 갈색 머리에 한 가닥, 흰 하이칼라 겉옷, 검은 띠, 흰 하카마, 허리의 칼)을 여성으로 옮겼다.",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, beautiful, tall female, slender, brown hair, long hair, hair slicked back, single hair strand, forehead, brown eyes, narrow eyes, long eyelashes, white long coat, high collar, white kimono, wide sleeves, black inner kimono, black obi, white hakama, katana at hip, black scabbard, gold tsuba, white tabi, sandals",
+     "sentence": "An adult woman with long brown hair slicked back except one loose strand over her forehead stands in a white kimono and white hakama under a high-collared white long coat, a black obi at her waist and a katana at her hip.",
+     "negative": "1boy, male focus, beard, glasses, bangs, military uniform, armor, red eyes, blonde hair, cleavage"
+    },
+    {
+     "slot": 3,
+     "label_ko": "진홍 벨벳 예복",
+     "concept_ko": "옆 컬을 늘어뜨린 갈색 올림머리, 금 브로케이드 몸판과 흰 레이스 자보의 진홍 벨벳 가운, 은 초승달 브로치로 여민 흰 망토.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, elegant, tall female, brown hair, wavy hair, elegant updo, loose side curls, silver hair ornament, brown eyes, long eyelashes, crimson velvet gown, gold brocade, structured bodice, high collar, long sleeves, white lace cuffs, white lace jabot, gold epaulettes, white silk mantle, silver crescent brooch, pearl drop earrings, white gloves, long train, gold trim",
+     "sentence": "An adult woman with wavy brown hair pinned into an updo with loose side curls stands in a crimson velvet gown with a gold brocade bodice and white lace jabot, a white silk mantle at her shoulders fastened by a silver crescent brooch.",
+     "negative": "1boy, male focus, beard, short hair, glasses, military uniform, pants, black hair, red eyes, cleavage, bare shoulders"
+    },
+    {
+     "slot": 4,
+     "label_ko": "달무늬 은 갑주",
+     "concept_ko": "짧은 갈색 웨이브 단발에 달 무늬를 새긴 은 흉갑과 은 견갑, 검은 하이칼라 군용 그레이트코트, 은 칼집의 장검.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, athletic female, brown hair, short hair, wavy bob, swept bangs, brown eyes, narrow eyes, long eyelashes, silver half armor, polished silver breastplate, engraved moon pattern, black military greatcoat, high collar, silver pauldrons, black leather gloves, silver vambraces, black trousers, silver greaves, longsword at hip, silver scabbard, silver chain, red collar trim",
+     "sentence": "An adult woman with a short wavy brown bob stands in a polished silver breastplate engraved with moon patterns over a black high-collared military greatcoat, silver greaves over black trousers and a longsword in a silver scabbard at her hip.",
+     "negative": "1boy, male focus, beard, glasses, long hair, skirt, helmet, white clothes, red eyes, cleavage"
+    },
+    {
+     "slot": 5,
+     "label_ko": "초콜릿 코트 사복",
+     "concept_ko": "반묶음 긴 갈색 웨이브와 가는 금테 안경, 아이보리 골지 터틀넥과 글렌체크 와이드 바지, 긴 초콜릿색 울 코트, 은 장신구 겹침.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, slender, brown hair, long hair, wavy hair, half updo, hair clip, brown eyes, thin gold-rimmed eyewear, red lips, silver ear cuffs, multiple earrings, layered silver necklaces, crescent moon pendant, ivory turtleneck, ribbed sweater, chocolate brown long coat, wool coat, glen check trousers, wide-leg trousers, silver chain belt, stacked silver rings, silver bangles, leather crossbody bag, black ankle boots",
+     "sentence": "An adult woman with long wavy brown hair half pinned up and thin gold-rimmed glasses stands in an ivory ribbed turtleneck and glen check wide-leg trousers under a long chocolate brown wool coat, layered silver necklaces and a crescent pendant at her chest.",
+     "negative": "1boy, male focus, beard, military uniform, armor, skirt, black hair, red eyes, cleavage"
+    },
+    {
+     "slot": 6,
+     "label_ko": "거울 조각 월광복",
+     "concept_ko": "은빛으로 물드는 아주 긴 히메컷 갈색 머리와 초승달 머리장식, 거울 조각을 댄 겹 흰 하이칼라 로브와 은 사슬.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, tall female, brown hair, silver gradient hair, very long hair, hime cut, brown eyes, long eyelashes, crescent moon headpiece, silver circlet, white high-collared robe, layered robe, mirror shard armor, polished mirror plates, mirror pauldrons, sheer silver sleeves, silver chain ornaments, black inner dress, silver filigree, cracked mirror pattern, floor-length skirt, long silver earrings, mechanical bracer",
+     "sentence": "An adult woman with very long brown hair fading to silver in a hime cut under a crescent moon headpiece stands in a layered white high-collared robe plated with polished mirror shards, sheer silver sleeves and silver chains over a black inner dress.",
+     "negative": "1boy, male focus, beard, glasses, short hair, military uniform, pants, red eyes, cleavage, bare shoulders"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": "제리에",
+   "gender_prefix": "1boy, adult, mature male, male focus",
+   "original_gender_prefix": "1girl, adult, mature female",
+   "exposure_rule": "전 연령 세이프: 노출·성적 태그 없음, 제국 남성 원안처럼 목까지 여민 옷, 맨가슴 없음(부정에 bare chest).",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "백의 고대 마도사",
+     "concept_ko": "엘프 귀와 아주 긴 백금발 직모를 지키고 넓은 소매 흰 비단 로브에 짙은 보라 코트를 어깨에 걸쳐 금 걸쇠로 여몄다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, elf, pointy ears, long pointy ears, handsome, slender, platinum blonde hair, very long hair, straight hair, parted bangs, sidelocks, yellow eyes, pale skin, long eyelashes, white silk robe, long robe, wide sleeves, high collar, dark purple coat, coat on shoulders, gold trim, gold clasp, gold embroidery, white boots",
+     "sentence": "An adult man with long pointed elf ears and very long straight platinum blonde hair stands in a high-collared white silk robe with wide sleeves, a dark purple coat draped over his shoulders and fastened with a gold clasp.",
+     "negative": "1girl, breasts, female, short hair, braid, red eyes, blue eyes, glasses, beard, bare chest"
+    },
+    {
+     "slot": 2,
+     "label_ko": "땋은머리 대마법사",
+     "concept_ko": "모티브의 바닥까지 닿는 백금발과 옆 땋은 가닥, 금 기하 무늬 흰 마도 로브와 두건 달린 올리브 케이프를 남성으로 옮겼다.",
+     "source_like": true,
+     "tags": "1boy, adult, mature male, male focus, elf, pointy ears, long pointy ears, handsome, slender, platinum blonde hair, absurdly long hair, twin side braids, middle part, golden eyes, pale skin, long eyelashes, white mage robe, long sleeves, gold geometric pattern, olive green capelet, hooded capelet, gold chain clasp, brown leather belt, gold tassels, white boots, gold earrings",
+     "sentence": "An adult man with long pointed elf ears and absurdly long platinum blonde hair with thin twin side braids stands in a white mage robe patterned with gold geometry under a hooded olive green capelet held by a gold chain.",
+     "negative": "1girl, breasts, female, short hair, purple coat, red eyes, glasses, beard, bare chest"
+    },
+    {
+     "slot": 3,
+     "label_ko": "보라 연미복 궁정",
+     "concept_ko": "금 커프로 낮게 묶은 백금발, 흰 조끼 위 보라 벨벳 연미복, 보석 직위 사슬과 긴 벨벳 망토.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, elf, pointy ears, long pointy ears, handsome, slender, platinum blonde hair, long hair, low ponytail, gold hair cuff, swept bangs, yellow eyes, pale skin, purple velvet tailcoat, gold brocade, tall collar, white silk cravat, jeweled chain of office, gold epaulettes, purple gemstones, white waistcoat, purple velvet mantle, long train, white gloves, white trousers, gold buckled shoes",
+     "sentence": "An adult man with long pointed elf ears and platinum blonde hair tied in a low ponytail with a gold cuff stands in a purple velvet tailcoat over a white waistcoat, a jeweled gold chain of office across his chest and a velvet mantle.",
+     "negative": "1girl, breasts, female, robe, short hair, red eyes, glasses, armor, beard, bare chest"
+    },
+    {
+     "slot": 4,
+     "label_ko": "비취 전투 마도사",
+     "concept_ko": "어깨로 넘긴 외가닥 땋은 백금발, 금 각인 흰 흉갑과 비취색 전투 롱코트, 허리띠에 사슬로 단 마도서.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, elf, pointy ears, long pointy ears, handsome, slender, platinum blonde hair, long hair, single braid, braid over shoulder, yellow eyes, pale skin, jade green battle coat, long coat, side slits, polished white breastplate, gold engraving, gold pauldrons, jade gemstones, white vambraces, black gloves, white trousers, armored boots, grimoire on chain, leather belt",
+     "sentence": "An adult man with long pointed elf ears and a single platinum blonde braid over his shoulder stands in a polished white breastplate engraved in gold over a jade green long battle coat, a grimoire chained to his leather belt.",
+     "negative": "1girl, breasts, female, robe, short hair, helmet, red eyes, purple clothes, beard, bare chest"
+    },
+    {
+     "slot": 5,
+     "label_ko": "카디건 엘프 사복",
+     "concept_ko": "반묶음 번을 한 어깨 길이 백금발, 금 커프를 단 엘프 귀, 검은 터틀넥 위 크림 꽈배기 카디건과 무늬 비단 스카프, 금 장신구 겹침.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, elf, pointy ears, long pointy ears, handsome, slender, platinum blonde hair, medium hair, half updo, hair bun, yellow eyes, pale skin, gold ear cuffs, multiple ear piercings, layered gold necklaces, jade pendant, black turtleneck, cream cable-knit cardigan, oversized cardigan, patterned silk scarf, black wide-leg trousers, gold chain bracelet, stacked rings, black leather loafers, leather tote bag",
+     "sentence": "An adult man with long pointed elf ears lined with gold cuffs and shoulder-length platinum blonde hair in a half bun stands in an oversized cream cable-knit cardigan over a black turtleneck, a patterned silk scarf and layered gold necklaces.",
+     "negative": "1girl, breasts, female, robe, very long hair, glasses, red eyes, beard, bare chest"
+    },
+    {
+     "slot": 6,
+     "label_ko": "천구의 기계 현자",
+     "concept_ko": "한쪽을 민 비대칭 백금발과 금 서클릿, 비취 안감 검은 하이칼라 롱코트, 등에 진 금 천구의 장치와 책 모양 기계 팔 장치.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, elf, pointy ears, long pointy ears, handsome, slender, platinum blonde hair, asymmetrical hair, side undercut, long side bangs, hair over one eye, yellow eyes, pale skin, gold circlet, black high-collared longcoat, jade green lining, jade circuit pattern, gold astrolabe backpiece, brass astrolabe rings, mechanical harness, book-shaped arm device, gold page plates, jade drop earrings, black leather gloves, black slim trousers, tall black boots, gold buckles",
+     "sentence": "An adult man with long pointed elf ears and asymmetrical platinum blonde hair shaved on one side stands in a black high-collared longcoat lined in jade, a gold astrolabe harness on his back and a book-shaped mechanical device strapped to his left arm.",
+     "negative": "1girl, breasts, female, robe, very long hair, red eyes, white clothes, beard, bare chest"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": "코넬리아",
+   "gender_prefix": "1boy, adult, mature male, male focus",
+   "original_gender_prefix": "1girl, mature female, adult",
+   "exposure_rule": "전 연령 세이프: 노출·성적 태그 없음, 제국 남성 원안처럼 목까지 여민 옷, 맨가슴 없음(부정에 bare chest).",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "진홍 군복 장군",
+     "concept_ko": "올라간 눈매와 자홍 직모를 지켜 낮게 묶고, 짙은 붉은 하이칼라 군복에 금 견장·장식끈, 흰 바지와 검은 장화, 긴 흰 망토.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, tall male, broad shoulders, magenta hair, long hair, straight hair, low ponytail, parted bangs, sidelocks, purple eyes, tsurime, sharp eyes, fair skin, dark red military jacket, military uniform, gold trim, gold buttons, high collar, gold epaulettes, gold aiguillette, white cape, long cape, white gloves, white pants, black knee boots, black belt",
+     "sentence": "An adult man with long straight magenta hair tied in a low ponytail stands in a dark red high-collared military jacket with gold epaulettes and aiguillette, white trousers tucked into black knee boots and a long white cape.",
+     "negative": "1girl, breasts, female, blonde hair, light pink hair, blue eyes, tareme, short hair, beard, bare chest"
+    },
+    {
+     "slot": 2,
+     "label_ko": "높은 깃 망토 총독",
+     "concept_ko": "모티브의 상징인 풀어 내린 긴 자홍 머리, 보라 군복, 머리 뒤로 높이 솟은 깃의 흰 망토를 남성으로 옮겼다.",
+     "source_like": true,
+     "tags": "1boy, adult, mature male, male focus, handsome, tall male, magenta hair, very long hair, hair down, straight hair, long sidelocks, purple eyes, tsurime, eyeliner, purple military uniform, fitted jacket, gold shoulder ornaments, white cloak, flared high collar, purple cloak lining, gold chain, long sleeves, white gloves, white pants, white knee boots, gold belt",
+     "sentence": "An adult man with very long straight magenta hair worn loose stands in a fitted purple military uniform with gold shoulder ornaments under a white cloak with a tall flared collar behind his head, white trousers and white knee boots.",
+     "negative": "1girl, breasts, female, ponytail, red clothes, blonde hair, blue eyes, tareme, beard, bare chest"
+    },
+    {
+     "slot": 3,
+     "label_ko": "펠리스 예장 황자",
+     "concept_ko": "짧게 쓸어 넘긴 자홍 머리, 금 꼰 끈을 가로지른 진홍 예장 군복과 보라 비단 띠, 훈장, 한쪽 어깨에 건 털 장식 흰 펠리스.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, tall male, broad shoulders, magenta hair, short hair, swept back hair, purple eyes, tsurime, long eyelashes, crimson dress uniform, gold braided cords, white pelisse, pelisse over one shoulder, fur trim, purple silk sash, jeweled medals, gold order star, gold epaulettes, high collar, white gloves, white breeches, black riding boots, ceremonial sword at hip, gold sword knot",
+     "sentence": "An adult man with short magenta hair swept back stands in a crimson dress uniform crossed with gold braided cords and a purple silk sash, jeweled medals on his chest and a fur-trimmed white pelisse slung over one shoulder.",
+     "negative": "1girl, breasts, female, long hair, ponytail, armor, blonde hair, beard, bare chest"
+    },
+    {
+     "slot": 4,
+     "label_ko": "흑철 기사 갑주",
+     "concept_ko": "높이 묶은 자홍 포니테일, 진홍 칠과 금 테를 두른 흑철 판금 갑주, 견갑의 가문 문장, 진홍 타바드와 허리의 장검.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, tall male, muscular male, magenta hair, long hair, high ponytail, messy bangs, purple eyes, tsurime, black steel plate armor, crimson enamel, gold trim, engraved breastplate, crimson pauldrons, family crest, armored gloves, crimson tabard, steel faulds, steel greaves, longsword at hip, crimson scabbard, short red cape",
+     "sentence": "An adult man with long magenta hair in a high ponytail stands in black steel plate armor enameled crimson and trimmed in gold, a family crest on each pauldron, a crimson tabard over steel faulds and a longsword at his hip.",
+     "negative": "1girl, breasts, female, helmet, military uniform, blonde hair, blue eyes, tareme, beard, bare chest"
+    },
+    {
+     "slot": 5,
+     "label_ko": "벨벳 블레이저 사복",
+     "concept_ko": "귀 뒤로 넘긴 층진 자홍 머리, 단추 잠근 검은 새틴 셔츠 위 짙은 보라 벨벳 블레이저, 페이즐리 스카프와 은 사슬·이어커프·반지 겹침.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, tall male, magenta hair, medium hair, layered hair, hair behind ears, purple eyes, tsurime, eyeliner, silver ear cuffs, multiple ear piercings, layered silver chains, onyx pendant, deep purple velvet blazer, black satin shirt, buttoned shirt, paisley silk scarf, silver chain belt, black slim trousers, silver rings, stacked rings, chain bracelet, black chelsea boots, leather watch",
+     "sentence": "An adult man with layered magenta hair tucked behind his ears stands in a deep purple velvet blazer over a buttoned black satin shirt, a paisley silk scarf at his neck, layered silver chains, ear cuffs and stacked silver rings.",
+     "negative": "1girl, breasts, female, military uniform, cape, armor, blonde hair, long hair, beard, bare chest"
+    },
+    {
+     "slot": 6,
+     "label_ko": "진홍 기사기 조종사",
+     "concept_ko": "흰 속머리 위로 땋아 넘긴 자홍 머리와 머리에 올린 진홍 바이저, 진홍 판과 금 룬의 흰 조종 갑주, 등의 칼날 모양 기계 지느러미.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, tall male, magenta hair, white inner hair, two-tone hair, long hair, braided ponytail, purple eyes, tsurime, crimson visor on head, mechanical headgear, white pilot armor, crimson armor plates, gold rune engravings, mechanical back fins, blade-shaped fins, high collar, white armored gloves, gold family crest, hip armor, armored boots, crimson half cape",
+     "sentence": "An adult man with long magenta hair braided back over white inner hair and a crimson visor on his head stands in sleek white pilot armor with crimson plates and gold runes, blade-shaped mechanical fins on his back.",
+     "negative": "1girl, breasts, female, military uniform, jacket, blonde hair, blue eyes, tareme, beard, bare chest"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": "유페미아",
+   "gender_prefix": "1boy, adult, mature male, male focus",
+   "original_gender_prefix": "1girl, adult, mature female",
+   "exposure_rule": "전 연령 세이프: 노출·성적 태그 없음, 제국 남성 원안처럼 목까지 여민 옷, 맨가슴 없음(부정에 bare chest).",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "분홍 연미 왕자",
+     "concept_ko": "연분홍 머리를 작은 반묶음 번으로, 처진 눈매와 금 서클릿을 지키고 드레스를 겹 자락 흰 왕자 코트·주름 자보·분홍 리본으로 옮겼다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, gentle face, slender, pale pink hair, medium hair, half updo, small hair bun, sidelocks, swept bangs, lavender eyes, tareme, long eyelashes, fair skin, white princely coat, pink accents, layered coattails, gold trim, frilled jabot, juliet sleeves, pink ribbon, jeweled brooch, gold circlet, white gloves, white trousers, white boots",
+     "sentence": "An adult man with medium pale pink hair in a small half bun under a gold circlet stands in a white and pink princely coat with layered coattails, a frilled jabot tied with a pink ribbon and a jeweled brooch.",
+     "negative": "1girl, breasts, female, dress, magenta hair, blonde hair, tsurime, armor, sword, beard, bare chest"
+    },
+    {
+     "slot": 2,
+     "label_ko": "쌍올림 흰 성의",
+     "concept_ko": "모티브의 상징인 쌍올림머리와 긴 연분홍 머리, 흰 바탕에 분홍 테와 큰 리본을 남성용 발목 길이 예식 로브로 옮겼다.",
+     "source_like": true,
+     "tags": "1boy, adult, mature male, male focus, handsome, gentle face, slender, pale pink hair, very long hair, double bun, swept bangs, lavender eyes, tareme, long eyelashes, white ceremonial robe, ankle-length robe, pink trim, layered sleeves, wide sleeves, gold buttons, large pink bow, pink jeweled hairpins, white mantle, pink mantle lining, gold chain clasp, white gloves",
+     "sentence": "An adult man with very long pale pink hair gathered into two buns at the crown stands in an ankle-length white ceremonial robe with layered wide sleeves and pink trim, a large pink bow at his collar and a pink-lined white mantle.",
+     "negative": "1girl, breasts, female, dress, short hair, magenta hair, tsurime, armor, sword, beard, bare chest"
+    },
+    {
+     "slot": 3,
+     "label_ko": "백금 대관 예복",
+     "concept_ko": "단정한 연분홍 짧은 머리에 금관, 분홍 비단 띠를 가로지른 금 브로케이드 흰 예장, 보석 훈장, 수놓은 자락의 흰 벨벳 망토.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, gentle face, tall male, pale pink hair, short hair, neat hair, side-swept bangs, lavender eyes, tareme, long eyelashes, white dress uniform, gold brocade, gold epaulettes, pink silk sash, jeweled order star, pearl buttons, high collar, gold crown, white velvet mantle, gold embroidered train, pink rose boutonniere, white gloves, white trousers, gold-trimmed boots",
+     "sentence": "An adult man with short neat pale pink hair under a gold crown stands in a white dress uniform of gold brocade crossed by a pink silk sash, a jeweled order star on his chest and a white velvet mantle with an embroidered train.",
+     "negative": "1girl, breasts, female, long hair, hair bun, dress, armor, sword, tsurime, beard, bare chest"
+    },
+    {
+     "slot": 4,
+     "label_ko": "은 흉갑 결계사",
+     "concept_ko": "낮게 묶은 연분홍 머리, 로즈골드 테의 은 흉갑과 분홍 안감 흰 전투 롱코트, 왼팔의 흰 완장, 무기 없이 은 장갑만.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, gentle face, slender, pale pink hair, medium hair, low ponytail, sidelocks, lavender eyes, tareme, long eyelashes, polished silver breastplate, rose gold trim, silver pauldrons, white battle coat, long coat, pink lining, white armband, gold rune engravings, silver armored gloves, white trousers, silver greaves, pink gemstone brooch",
+     "sentence": "An adult man with medium pale pink hair in a low ponytail stands in a polished silver breastplate with rose gold trim over a long pink-lined white battle coat, a white armband on his left sleeve and silver armored gloves on both hands.",
+     "negative": "1girl, breasts, female, sword, holding weapon, gun, helmet, hair bun, tsurime, beard, bare chest"
+    },
+    {
+     "slot": 5,
+     "label_ko": "꽃무늬 셔츠 사복",
+     "concept_ko": "핀을 꽂은 폭신한 연분홍 단발과 커튼 앞머리, 크림 니트 조끼 아래 세이지 꽃무늬 셔츠, 흰 와이드 바지, 진주·금 목걸이와 팔찌 겹침.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, gentle face, slender, pale pink hair, short hair, fluffy hair, curtain bangs, pink hairpin, lavender eyes, tareme, long eyelashes, pearl earrings, layered necklaces, pearl necklace, gold chain necklace, sage green shirt, floral print shirt, cream knit vest, white wide-leg trousers, gold bracelets, beaded bracelets, stacked rings, white sneakers, canvas tote bag",
+     "sentence": "An adult man with short fluffy pale pink hair and curtain bangs held by a pink hairpin stands in a sage green floral shirt under a cream knit vest, white wide-leg trousers, pearl earrings and layered pearl and gold necklaces.",
+     "negative": "1girl, breasts, female, dress, armor, long hair, military uniform, tsurime, beard, bare chest"
+    },
+    {
+     "slot": 6,
+     "label_ko": "장미석 결계 기사",
+     "concept_ko": "흰빛으로 물드는 긴 연분홍 머리를 한쪽 어깨로, 깎은 장미석 판을 댄 흰 하이칼라 바디슈트, 등에 단 큰 금 룬 고리, 겹친 분홍 시폰 망토.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, gentle face, tall male, pale pink hair, white gradient hair, long hair, hair over shoulder, lavender eyes, tareme, long eyelashes, rose quartz armor, faceted crystal plates, crystal shoulder plates, gold rune ring backpiece, white high-collared bodysuit, layered sheer capes, pink chiffon, gold filigree, gold rune bracers, crystal earrings, white armored boots, pink gemstones",
+     "sentence": "An adult man with long pale pink hair fading to white over one shoulder stands in a white high-collared bodysuit plated with faceted rose quartz armor, a large gold rune ring mounted on his back and layered sheer pink capes.",
+     "negative": "1girl, breasts, female, dress, sword, holding weapon, short hair, hair bun, tsurime, beard, bare chest"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "name": "레오니다스",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, male focus, mature male",
+   "exposure_rule": "세이프. 제국 여성 원안(아글라이아·제리에) 수준: 가슴골·치마 속·드러내는 옷 없음, 부정에 cleavage(치마 칸은 upskirt)",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "원안 여장군",
+     "concept_ko": "붉은 머리·검은 강철 금장 갑주·털 붉은 망토를 그대로 둔 큰 키의 여장군",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, muscular female, broad shoulders, beautiful, red hair, medium hair, messy hair, layered hair, brown eyes, sharp eyebrows, tan, red lips, ornate armor, polished dark steel breastplate, gold trim, gold filigree, large pauldrons, red fur-trimmed cape, fur collar, dark red tunic, leather belt, steel bracers, steel greaves, armored skirt, gold engravings, ruby brooch",
+     "sentence": "An adult woman with tousled shoulder-length red hair stands in a dark red tunic under a polished dark steel breastplate edged in gold filigree, a red fur-trimmed cape fastened by a ruby brooch across broad pauldrons.",
+     "negative": "1boy, male focus, beard, long hair, blonde hair, black hair, slender, helmet, cleavage, upskirt"
+    },
+    {
+     "slot": 2,
+     "label_ko": "청동 방패 여전사",
+     "concept_ko": "모티브의 청동 흉갑·진홍 망토·둥근 방패를 높이 묶은 붉은 장발 여전사로",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, tall female, muscular female, beautiful, tan, long hair, red hair, high ponytail, swept bangs, brown eyes, bronze breastplate, sculpted cuirass, crimson cloak, long cloak, cloak over one shoulder, bronze shoulder clasp, leather pteruges, red tunic, bronze greaves, bronze bracers, laced sandals, round bronze shield, shield on back, gold laurel circlet, crimson sash",
+     "sentence": "An adult woman with a long red high ponytail stands in a short red tunic beneath a sculpted bronze cuirass, a crimson cloak pinned at one shoulder, leather pteruges over bronze greaves and a round shield on her back.",
+     "negative": "1boy, male focus, beard, helmet, short hair, blonde hair, cleavage, upskirt, revealing clothes, dark steel"
+    },
+    {
+     "slot": 3,
+     "label_ko": "황실 보라 예복",
+     "concept_ko": "왕관 땋은머리에 황실 보라 벨벳 군례 드레스와 흰 비단 망토",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, toned female, beautiful, red hair, braided updo, crown braid, brown eyes, red lips, gold earrings, royal purple velvet gown, military dress, long skirt, gold brocade bodice, high collar, gold epaulettes, gold aiguillette, gold buttons, white silk mantle, long mantle, gold embroidered hem, crimson sash, medal, jeweled brooch, white gloves, gold tiara",
+     "sentence": "An adult woman with red hair wound into a crown braid stands in a royal purple velvet military gown with a gold brocade bodice, gold epaulettes and a crimson sash, a long white silk mantle falling behind.",
+     "negative": "1boy, male focus, beard, loose hair, short hair, blonde hair, armor, cleavage, bare shoulders, upskirt"
+    },
+    {
+     "slot": 4,
+     "label_ko": "진홍 전신갑주",
+     "concept_ko": "아주 짧은 붉은 머리에 망토 없는 진홍 옻칠 전신갑주와 등에 멘 미늘창",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, muscular female, broad shoulders, beautiful, red hair, very short hair, swept bangs, brown eyes, sharp eyebrows, full plate armor, crimson lacquered plate, gold engraved edges, layered pauldrons, gorget, plated vambraces, tassets, armored boots, chainmail skirt, black under-tunic, halberd on back, gold rune engravings, gold belt buckle, polished steel rivets",
+     "sentence": "An adult woman with cropped red hair stands in full crimson lacquered plate armor, gold engraved edges tracing layered pauldrons, gorget and tassets over a chainmail skirt, a long halberd strapped upright across her back.",
+     "negative": "1boy, male focus, beard, long hair, cape, helmet, cleavage, upskirt, bronze"
+    },
+    {
+     "slot": 5,
+     "label_ko": "가죽 재킷 거리룩",
+     "concept_ko": "반묶음 붉은 웨이브 장발에 징 박은 오버핏 가죽 재킷과 금 사슬 겹겹",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, toned female, beautiful, red hair, long hair, wavy hair, half updo, brown eyes, eyeliner, red lipstick, gold hoop earrings, ear cuff, layered necklaces, gold chain choker, oversized black leather jacket, studded shoulders, crimson silk high-neck top, high-waist black cargo pants, chain belt, gold rings, stacked bracelets, red nails, black combat boots, paisley silk scarf",
+     "sentence": "An adult woman with long wavy red hair in a half updo stands in an oversized studded black leather jacket over a crimson silk high-neck top, gold chains layered at her throat and a chain belt on black cargo pants.",
+     "negative": "1boy, male focus, beard, armor, cape, skirt, cleavage, short hair, blonde hair"
+    },
+    {
+     "slot": 6,
+     "label_ko": "기사기 파일럿 갑주",
+     "concept_ko": "금 줄 섞인 외가닥 땋은머리에 기사형 기체 장갑을 두른 흰 파일럿 슈트",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, muscular female, beautiful, red hair, streaked hair, gold streaks, long braid, single braid, brown eyes, gold eyeliner, white pilot suit, gold armored plating, crimson accents, mechanical arm guards, oversized mechanical pauldron, asymmetrical armor, white tabard, heraldic crest, etched rune lines, gold headset, gold neck ring, thigh armor, armored heels, cables, polished ceramic plates",
+     "sentence": "An adult woman with a single long red braid streaked with gold stands in a white pilot suit armored with polished ceramic and gold plates, one oversized mechanical pauldron and a white heraldic tabard over crimson-lined thigh armor.",
+     "negative": "1boy, male focus, beard, short hair, cape, fur, helmet, cleavage, revealing clothes"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "name": "아글라이아",
+   "gender_prefix": "1boy, adult, mature male, male focus",
+   "original_gender_prefix": "1girl, adult, mature female",
+   "exposure_rule": "세이프. 제국 남성 원안 수준: 맨가슴·맨어깨 없음, 그리스풍 드레이프도 가슴을 덮고 부정에 bare chest",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "원안 남성판 금실",
+     "concept_ko": "금발 단발·청록 빈 눈·흰 드레이프 예복과 손끝 금실을 그대로 둔 맹인 귀공자",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, tall male, slim, handsome, blonde hair, short hair, asymmetrical bangs, aqua eyes, empty eyes, blind, long eyelashes, golden thread on fingers, string around finger, white tunic, long tunic, greek clothes, white himation, draped clothes, gold trim, gold meander border, gold brooch, gold belt, gold bracelets, gold sandals",
+     "sentence": "An adult man with short blonde hair and asymmetrical bangs stands in a long white tunic under a draped white himation pinned by a gold brooch, gold threads wound around his fingers above gold bracelets.",
+     "negative": "1girl, breasts, female, bare chest, long hair, ponytail, glasses, blindfold, red eyes, armor"
+    },
+    {
+     "slot": 2,
+     "label_ko": "금장 겹옷 귀공자",
+     "concept_ko": "모티브의 긴 금발·금 머리장식·흰 금 겹옷과 비치는 금 소매를 남성 재단으로",
+     "source_like": true,
+     "tags": "1boy, adult, mature male, male focus, tall male, handsome, long hair, blonde hair, low ponytail, gold hair cuffs, side bangs, blue eyes, long eyelashes, gold hair ornament, white and gold robe, layered robe, gold waist cincher, sheer gold sleeves, gold armlets, gold tassels, gold chains, gold strings between fingers, white silk sash, gold embroidery, high slit robe, white trousers, gold-laced boots",
+     "sentence": "An adult man with long blonde hair gathered low in gold cuffs stands in a layered white and gold robe cinched by a gold waist piece, sheer gold sleeves and gold tassels hanging over white trousers.",
+     "negative": "1girl, breasts, female, bare chest, short hair, blindfold, glasses, armor, dark skin, black hair"
+    },
+    {
+     "slot": 3,
+     "label_ko": "백금 연미 군례복",
+     "concept_ko": "넘긴 금발에 흰 더블 연미 군례복과 황실 보라 벨벳 망토",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, tall male, handsome, blonde hair, short hair, side part, swept back hair, aqua eyes, empty eyes, white military tailcoat, double-breasted, gold epaulettes, gold aiguillette, gold brocade lapels, royal purple velvet cape, long cape, gold cape chain, jeweled order star, purple sash, white gloves, white breeches, black riding boots, gold spurs",
+     "sentence": "An adult man with short swept-back blonde hair stands in a white double-breasted military tailcoat with gold brocade lapels, gold epaulettes and a purple sash, a royal purple velvet cape chained across his shoulders.",
+     "negative": "1girl, breasts, female, bare chest, long hair, bangs, glasses, armor, greek clothes, black hair, beard"
+    },
+    {
+     "slot": 4,
+     "label_ko": "금비늘 갑주",
+     "concept_ko": "반묶음 금발에 검은 하이넥 바디슈트 위 금비늘 갑주, 허리에 금실 실패와 가는 금검",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, tall male, toned male, handsome, blonde hair, medium hair, half updo, aqua eyes, empty eyes, polished gold scale armor, gold breastplate, layered tassets, black bodysuit, high collar, gold vambraces, gold thread spools, spools on belt, thin gold sword, sword at hip, black cloak, short cloak, gold greaves, armored boots, gold filament bracers",
+     "sentence": "An adult man with blonde hair tied half up stands in polished gold scale armor over a high-collared black bodysuit, gold thread spools hanging from his belt beside a thin gold sword and a short black cloak.",
+     "negative": "1girl, breasts, female, bare chest, white robe, helmet, glasses, short hair, red eyes"
+    },
+    {
+     "slot": 5,
+     "label_ko": "카멜 코트 맹인 신사",
+     "concept_ko": "언더컷 금발·동그란 선글라스에 카멜 캐시미어 코트와 금 목걸이 겹겹",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, tall male, slim, handsome, blonde hair, short hair, undercut, aqua eyes, round sunglasses, gold ear cuffs, gold earrings, layered gold necklaces, gold rings, ivory knit turtleneck, camel cashmere long coat, wide-leg cream trousers, gold chain bracelet, beaded bracelet, silk scarf, greek key pattern, leather loafers, gold watch",
+     "sentence": "An adult man with short undercut blonde hair and round sunglasses stands in a camel cashmere long coat over an ivory knit turtleneck, layered gold necklaces, a greek key silk scarf and wide cream trousers.",
+     "negative": "1girl, breasts, female, bare chest, armor, robe, cape, long hair, tank top, shorts"
+    },
+    {
+     "slot": 6,
+     "label_ko": "금실 망토 가면사",
+     "concept_ko": "바닥까지 닿는 백금발에 금 격자 눈가리개, 금실로 짠 비치는 망토를 끄는 흰 바디슈트",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, tall male, slim, handsome, platinum blonde hair, very long hair, straight hair, gold hair threads, gold lattice mask, eye mask, white bodysuit, high collar, gold thread embroidery, woven gold cape, sheer cape, long train, aqua gemstones, gold spindle on back, gold armored fingertips, gold collar plate, white thigh boots, gold shin plates, asymmetrical sleeves",
+     "sentence": "An adult man with very long platinum blonde hair and a gold lattice mask over his eyes stands in a white bodysuit stitched with gold thread, a sheer woven gold cape trailing behind and a gold spindle on his back.",
+     "negative": "1girl, breasts, female, bare chest, short hair, helmet, sunglasses, black clothes, dark skin"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "name": "바론",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, male focus, adult, mature male",
+   "exposure_rule": "세이프. 제국 여성 원안(아글라이아·제리에) 수준: 가슴골·치마 속·드러내는 옷 없음, 부정에 cleavage(치마 칸은 upskirt)",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "원안 여성판 마도서",
+     "concept_ko": "창백한 피부·둥근 붉은 눈·검은 단발에 붉은 자수 검은 겹로브와 사슬로 맨 큰 마도서",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, slender, beautiful, pale skin, black hair, short hair, bob cut, red eyes, round eyes, small pupils, long eyelashes, dark red lips, black robe, long robe, layered robe, wide sleeves, high collar, red embroidery, red sash, silver rings, black nails, large grimoire, book chained to belt, black velvet trim, garnet pendant",
+     "sentence": "An adult woman with a short black bob and round red eyes stands in a long layered black robe with wide sleeves and red embroidery, a red sash at her waist and a large grimoire chained to her belt.",
+     "negative": "1boy, male focus, beard, long hair, blonde hair, armor, cleavage, upskirt, tentacles, tan"
+    },
+    {
+     "slot": 2,
+     "label_ko": "보라 깃 흑마도사",
+     "concept_ko": "모티브의 넓게 선 깃·짙은 보라 로브·금 장식·가죽 마도서를 넘긴 흑발 여성으로",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, tall female, slender, beautiful, pale skin, black hair, long hair, slicked back hair, low ponytail, golden eyes, wide eyes, dark lipstick, deep violet robe, stiff high collar, flared collar, gold ornaments, gold chain trim, dark blue cloak, long cloak, layered skirts, gold rings, jeweled cuffs, leather-bound spellbook, book at hip, violet gemstone",
+     "sentence": "An adult woman with long black hair slicked back into a low ponytail stands in a deep violet robe crowned by a stiff flared collar, gold chain trim over layered skirts and a leather-bound spellbook at her hip.",
+     "negative": "1boy, male focus, beard, short hair, red eyes, cleavage, upskirt, armor, white clothes"
+    },
+    {
+     "slot": 3,
+     "label_ko": "진홍 궁정 드레스",
+     "concept_ko": "검은 레이스 베일 아래 낮은 쪽머리, 흰 비단 볼가운에 진홍 브로케이드와 금 견장",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, slender, beautiful, pale skin, black hair, hair bun, chignon, sidelocks, red eyes, crimson lipstick, gold drop earrings, white silk court gown, ball gown, crimson brocade bodice, gold epaulettes, gold aiguillette, high collar, crimson velvet cape, gold clasps, gold embroidery, long gloves, black lace veil, ruby rings, jeweled hairpin",
+     "sentence": "An adult woman with black hair pinned in a low chignon under a black lace veil stands in a white silk ball gown with a crimson brocade bodice, gold epaulettes and a crimson velvet cape.",
+     "negative": "1boy, male focus, beard, short hair, loose hair, armor, robe, cleavage, bare shoulders, upskirt, tentacles"
+    },
+    {
+     "slot": 4,
+     "label_ko": "흑강 갑주 술사",
+     "concept_ko": "히메컷 흑발에 핏빛 안감 장갑 코트와 흑강 갑주, 허리에 사슬 마도서와 단검",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, slender, beautiful, pale skin, black hair, medium hair, hime cut, red eyes, sharp eyes, blackened steel armor, steel corset, armored long coat, deep crimson lining, plated shoulder, steel vambraces, red rune etching, chained grimoire, grimoire at hip, sheathed dagger, thigh boots, black leggings, iron chain belt, garnet clasps",
+     "sentence": "An adult woman with medium black hair in a hime cut stands in a long armored coat lined in deep crimson, worn open over blackened steel armor, a chained grimoire at one hip and a sheathed dagger at the other.",
+     "negative": "1boy, male focus, beard, ponytail, blonde hair, robe, cleavage, revealing clothes, wide sleeves"
+    },
+    {
+     "slot": 5,
+     "label_ko": "고딕 거리룩",
+     "concept_ko": "속 붉은 투톤 흑발에 버건디 오버핏 블레이저·검은 레이스 블라우스·은 사슬 겹겹",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, slender, beautiful, pale skin, black hair, red inner hair, shoulder-length hair, red eyes, smoky eyeshadow, dark red lipstick, silver ear piercings, silver chain choker, layered silver necklaces, black lace blouse, oversized burgundy blazer, burgundy plaid long skirt, corset belt, silver rings, studded bracelets, black nails, platform boots, small grimoire pendant, black lace gloves, silver brooch",
+     "sentence": "An adult woman with shoulder-length black hair hiding red underlayers stands in an oversized burgundy blazer over a black lace blouse and corset belt, layered silver chains at her throat above a burgundy plaid long skirt.",
+     "negative": "1boy, male focus, beard, robe, armor, blonde hair, cleavage, miniskirt, upskirt"
+    },
+    {
+     "slot": 6,
+     "label_ko": "살아있는 마도서 옷",
+     "concept_ko": "끝이 붉은 백발 장발에 양피지 겹 드레스, 등에 거대한 금 걸쇠 마도서를 맨 가죽 하네스",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, slender, beautiful, pale skin, white hair, very long hair, red hair tips, red eyes, red eyeliner, parchment layered dress, script pattern, red ink trim, black leather harness, giant grimoire on back, gold book clasps, black detached collar, long trailing sleeves, high-low skirt, black thigh-high stockings, black heeled boots, ruby forehead jewel, gold ear chains, page fringe",
+     "sentence": "An adult woman with very long white hair tipped in red stands in a layered parchment dress with long trailing sleeves, a black leather harness strapping a giant gold-clasped grimoire to her back above a high-low skirt.",
+     "negative": "1boy, male focus, beard, short hair, black hair, robe, armor, cleavage, upskirt, tentacles"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": "길버트",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, male focus, mature male, adult",
+   "exposure_rule": "세이프. 연합 여성 원안(미유키) 수준: 가슴골·짧은 치마·드러내는 옷 없음, 부정에 cleavage·miniskirt",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "원안 여성판 의장",
+     "concept_ko": "반묶음 흑발 웨이브·회색 눈에 남색·시안 테 흰 하이칼라 롱코트와 체스 말 브로치",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, slender, beautiful, black hair, long hair, wavy hair, half updo, parted bangs, narrow eyes, grey eyes, pale skin, white uniform, high collar, white long coat, tailored coat, navy trim, cyan piping, silver buttons, long sleeves, slim black trousers, black heeled boots, chess piece brooch, silver cufflinks, pearl earrings",
+     "sentence": "An adult woman with long wavy black hair in a half updo stands in a tailored white long coat with a high collar, navy trim and cyan piping, silver buttons down the front over slim black trousers.",
+     "negative": "1boy, male focus, beard, short hair, straight hair, glasses, hat, gold, cleavage, miniskirt"
+    },
+    {
+     "slot": 2,
+     "label_ko": "흰 장포 의장",
+     "concept_ko": "모티브의 풀어 내린 긴 흑발 웨이브와 검은 판을 댄 발목 길이 흰 의장 장포를 여성으로",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, tall female, slender, beautiful, pale skin, black hair, very long hair, wavy hair, loose hair, hair over shoulder, amber eyes, long eyelashes, white robe coat, ankle-length coat, wide black panels, black inner dress, mandarin collar, dark grey sash, silver emblem, long sleeves, black gloves, white heeled boots, black chess knight pin, silver chain",
+     "sentence": "An adult woman with very long loose wavy black hair over one shoulder stands in an ankle-length white robe coat with wide black panels, a black inner dress with a mandarin collar and a dark grey sash.",
+     "negative": "1boy, male focus, beard, short hair, gold trim, cyan, armor, cleavage, miniskirt, hat"
+    },
+    {
+     "slot": 3,
+     "label_ko": "남색 연합 정복",
+     "concept_ko": "낮게 틀어 올린 흑발에 각진 남색 의례 정복, 한쪽 어깨 흰 반망토와 긴 남색 치마",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, slender, beautiful, black hair, wavy hair, low bun, side-swept bangs, grey eyes, navy dress uniform, angular shoulders, stiff high collar, cyan piping, silver aiguillette, silver epaulettes, service medals, white half cape, cape over one shoulder, black leather belt, long navy skirt, white gloves, black boots, chess queen insignia, silver hexagon pins",
+     "sentence": "An adult woman with wavy black hair pinned in a low bun stands in a navy dress uniform with angular shoulders and cyan piping, a white half cape over one shoulder and a long navy skirt.",
+     "negative": "1boy, male focus, beard, loose hair, gold trim, red clothes, glasses, cleavage, miniskirt"
+    },
+    {
+     "slot": 4,
+     "label_ko": "지휘관 파일럿복",
+     "concept_ko": "높이 묶은 흑발에 시안 솔기 검은 파일럿 슈트와 각진 흰 장갑 크롭 재킷, 허벅지 권총",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, toned female, beautiful, black hair, high ponytail, wavy hair, grey eyes, black pilot suit, fitted bodysuit, cyan seam lines, armored chest plate, white armored jacket, cropped jacket, angular shoulder guards, tactical belt, holstered pistol, thigh holster, armored gloves, armored boots, collar seal, rank insignia, headset, knee guards",
+     "sentence": "An adult woman with wavy black hair in a high ponytail stands in a fitted black pilot suit traced with cyan seams, a cropped white armored jacket with angular shoulder guards and a pistol holstered on her thigh.",
+     "negative": "1boy, male focus, beard, loose hair, long coat, skirt, cleavage, gold trim, helmet"
+    },
+    {
+     "slot": 5,
+     "label_ko": "체크 코트 거리룩",
+     "concept_ko": "웨이브 흑발 단발에 흑백 체크 롱코트·검은 터틀넥·진주와 은 체스 장식 겹겹",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, slender, beautiful, black hair, wavy hair, bob cut, grey eyes, red lipstick, pearl drop earrings, layered pearl necklaces, chess piece charms, black turtleneck, black-white checkered coat, long coat, wide-leg white trousers, silver chain belt, stacked silver rings, silver bangles, leather gloves, pointed heels, shoulder bag, silk hair band",
+     "sentence": "An adult woman with a wavy black bob stands in a long black and white checkered coat over a black turtleneck, layered pearls and silver chess charms around her neck above wide-leg white trousers.",
+     "negative": "1boy, male focus, beard, long hair, uniform, armor, cleavage, miniskirt, gold"
+    },
+    {
+     "slot": 6,
+     "label_ko": "체스 여왕 장갑",
+     "concept_ko": "흑백으로 갈린 생머리·오드아이에 룩 모양 견갑과 체크 망토를 끄는 흰 바디슈트",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, slender, beautiful, split-color hair, black and white hair, long hair, straight hair, heterochromia, grey eyes, cyan eyes, white bodysuit, checkered cape, long train, rook-shaped pauldrons, sculpted shoulders, silver crown headset, mechanical crown, black corset armor, cyan circuit inlay, chess pieces on belt, black thigh boots, silver tassets, silver chain trim",
+     "sentence": "An adult woman with long straight hair split black and white stands in a white bodysuit under black corset armor inlaid with cyan circuits, rook-shaped pauldrons anchoring a checkered cape with a long train.",
+     "negative": "1boy, male focus, beard, wavy hair, long coat, glasses, cleavage, miniskirt, gold"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": "리본즈",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, adult, male focus",
+   "exposure_rule": "세이프. 연합 여성 원안(미유키) 수준: 가슴골·짧은 치마·드러내는 옷 없음, 부정에 cleavage·miniskirt",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "원안 여성판 장의",
+     "concept_ko": "중성적인 연녹색 단발에 보라 안감·보라 애스콧의 각진 흰 롱코트",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, slender, androgynous, beautiful, light green hair, short hair, swept bangs, purple eyes, long eyelashes, pale skin, white uniform, white long coat, tailored coat, high collar, angular shoulders, purple trim, purple lining, purple ascot, white gloves, silver insignia, long sleeves, white trousers, white boots, amethyst tie pin",
+     "sentence": "An adult woman with short light green hair and swept bangs stands in a tailored white long coat with a high collar and angular shoulders, purple lining, a purple ascot and silver insignia.",
+     "negative": "1boy, male focus, beard, long hair, muscular, glasses, heterochromia, cleavage, miniskirt, black clothes"
+    },
+    {
+     "slot": 2,
+     "label_ko": "아이보리 연미복",
+     "concept_ko": "모티브의 곱슬기 있는 연녹색 중발과 아이보리 연미복·회색 조끼·라벤더 크라바트를 여성으로",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, slender, beautiful, light green hair, wavy hair, medium hair, curly bangs, purple eyes, pale skin, long eyelashes, ivory tailcoat, long coattails, grey waistcoat, lavender cravat, upright collar, gold cufflinks, slim grey trousers, white leather gloves, silver brooch, grey ankle boots, pearl buttons, narrow waist, pocket watch chain",
+     "sentence": "An adult woman with wavy medium-length light green hair stands in an ivory tailcoat with long coattails over a grey waistcoat, a lavender cravat at her upright collar and slim grey trousers.",
+     "negative": "1boy, male focus, beard, short hair, straight hair, trench coat, cleavage, miniskirt, black clothes, glasses"
+    },
+    {
+     "slot": 3,
+     "label_ko": "연합 최고 의례복",
+     "concept_ko": "한쪽만 긴 비대칭 연녹색 단발에 각진 망토 깃의 바닥 길이 흰 의례 코트와 은 육각 휘장",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, slender, beautiful, pale skin, light green hair, asymmetrical hair, short hair, single sidelock, purple eyes, white ceremonial uniform, floor-length coat, angular cape collar, navy panels, cyan piping, silver hexagon insignia, silver aiguillette, navy sash, high-waist belt, white gloves, silver circlet, hexagonal earrings, white heels, silver chain",
+     "sentence": "An adult woman with asymmetrical short light green hair and one long sidelock stands in a floor-length white ceremonial coat with an angular cape collar, navy panels, cyan piping and silver hexagon insignia.",
+     "negative": "1boy, male focus, beard, wavy hair, purple clothes, gold trim, cleavage, miniskirt, armor"
+    },
+    {
+     "slot": 4,
+     "label_ko": "금 육각 파일럿복",
+     "concept_ko": "넘긴 연녹색 단발에 금 육각판을 마디마디 댄 흰 파일럿 슈트와 전술 하네스",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, slender, toned female, beautiful, pale skin, light green hair, short hair, hair slicked back, purple eyes, white pilot suit, gold accents, segmented armor, gold chest plate, high neck seal, armored forearms, gold hexagon plates, black underlayer, tactical harness, sidearm holster, armored knee pads, white armored boots, gold collar ring, angular hip guards, gold earpiece",
+     "sentence": "An adult woman with short light green hair slicked back stands in a white pilot suit with segmented gold hexagon plates over the chest, forearms and hips, a tactical harness and a holstered sidearm.",
+     "negative": "1boy, male focus, beard, long hair, coat, cape, helmet, cleavage, purple clothes"
+    },
+    {
+     "slot": 5,
+     "label_ko": "라일락 니트 룩",
+     "concept_ko": "가운데 가르마 연녹색 생머리 장발에 라일락 오버핏 니트·오간자 겹치마·은 사슬 겹겹",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, slender, beautiful, pale skin, light green hair, long hair, straight hair, center part, purple eyes, silver eyeliner, multiple ear piercings, silver ear cuffs, layered chain necklaces, lilac oversized knit sweater, white pleated long skirt, sheer organza overskirt, silver chain belt, stacked silver rings, pearl hair clips, holographic shoulder bag, white platform sneakers, lace socks, silver anklet, star pattern",
+     "sentence": "An adult woman with long straight light green hair parted in the center stands in a lilac oversized knit sweater over a white pleated long skirt and sheer organza overskirt, silver chains layered at her neck and waist.",
+     "negative": "1boy, male focus, beard, short hair, uniform, coat, cleavage, miniskirt, black clothes"
+    },
+    {
+     "slot": 6,
+     "label_ko": "금빛 고리 군주",
+     "concept_ko": "끝이 금빛으로 물드는 연녹색 장발·금 눈에 등에 기계 후광 고리를 단 흰 금 바디슈트",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, tall female, slender, beautiful, pale skin, light green hair, very long hair, gradient hair, gold hair tips, gold eyes, white and gold bodysuit, large mechanical ring, back-mounted ring, gold collar frame, long panel skirt, split panels, gold circuit inlay, data cables, white armored sleeves, gold fingertip caps, gold forehead plate, crystal earrings, white heeled greaves, gold waist ring",
+     "sentence": "An adult woman with very long light green hair fading to gold tips stands in a white and gold bodysuit inlaid with gold circuits, a large gold mechanical ring mounted upright on her back and long split panel skirts.",
+     "negative": "1boy, male focus, beard, short hair, purple eyes, wings, coat, cleavage, miniskirt, head halo"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": "헤르타",
+   "gender_prefix": "1boy, adult, mature male, male focus",
+   "original_gender_prefix": "1girl, mature female, adult",
+   "exposure_rule": "세이프. 연합 남성 원안 수준: 맨가슴·드러내는 옷 없음, 부정에 bare chest",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "원안 남성판 마법사",
+     "concept_ko": "끝이 보라인 회갈색 중발에 챙 넓은 검은 마녀 모자와 흑백 프록코트",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, tall male, slender, handsome, light brown hair, medium hair, straight hair, purple hair tips, gradient hair, sidelocks, purple eyes, long eyelashes, pale skin, black witch hat, wide brim, black-white frock coat, long coat, purple accents, white collar, long sleeves, black gloves, purple gem brooch, faint circuit pattern, black trousers",
+     "sentence": "An adult man with medium straight light brown hair tipped in purple stands under a wide-brimmed black witch hat in a long black and white frock coat with a white collar, purple accents and a purple gem brooch.",
+     "negative": "1girl, breasts, female, short hair, glasses, red eyes, blonde hair, beard, bare chest, doll joints"
+    },
+    {
+     "slot": 2,
+     "label_ko": "뾰족 모자 열쇠 장포",
+     "concept_ko": "모티브의 보라 리본 마녀 모자·흑백 장포·커다란 열쇠 지팡이를 긴 머리 남성으로",
+     "source_like": true,
+     "tags": "1boy, adult, mature male, male focus, tall male, slender, handsome, light brown hair, very long hair, loose hair, purple hair tips, purple eyes, pointed witch hat, purple hat ribbon, hat chains, black and white robe, flowing cape, purple lining, layered sleeves, white cravat, purple gemstones, giant key staff, staff on back, black leather gloves, silver rings, black boots",
+     "sentence": "An adult man with very long loose light brown hair tipped in purple stands under a pointed black witch hat banded with purple ribbon, a black and white robe with a flowing cape and a giant key staff on his back.",
+     "negative": "1girl, breasts, female, bare chest, short hair, glasses, red eyes, armor, doll joints"
+    },
+    {
+     "slot": 3,
+     "label_ko": "남색 학자 정복",
+     "concept_ko": "보라 한 줄 넘긴 단발에 각진 하이칼라 남색 의례 정복과 흰 반망토",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, tall male, slender, handsome, pale skin, light brown hair, short hair, swept back hair, purple streak, purple eyes, navy dress uniform, angular high collar, white half cape, cyan piping, silver hexagon buttons, silver aiguillette, medal bar, purple cravat pin, white gloves, black belt, navy trousers, black knee boots, academic sash",
+     "sentence": "An adult man with short swept-back light brown hair and one purple streak stands in a navy dress uniform with an angular high collar, cyan piping and silver hexagon buttons, a white half cape on one shoulder.",
+     "negative": "1girl, breasts, female, bare chest, hat, long hair, gold trim, glasses, beard, red eyes"
+    },
+    {
+     "slot": 4,
+     "label_ko": "육각 장갑 전투복",
+     "concept_ko": "높이 묶은 장발에 보라 육각판 검은 장갑 코트, 팔뚝 방패 발생기와 등에 멘 열쇠 지팡이",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, tall male, toned male, handsome, pale skin, light brown hair, long hair, high ponytail, purple hair tips, purple eyes, black armored coat, violet armor plates, hexagonal plating, forearm shield emitter, high collar, armored gloves, tactical belt, key staff harness, black combat trousers, armored boots, silver circuit lines, shoulder armor, plated vest",
+     "sentence": "An adult man with long light brown hair in a high ponytail stands in a black armored coat set with violet hexagonal plates, a shield emitter on one forearm and a key staff harnessed across his back.",
+     "negative": "1girl, breasts, female, bare chest, hat, cape, short hair, glasses, robe"
+    },
+    {
+     "slot": 5,
+     "label_ko": "카디건 학자 룩",
+     "concept_ko": "속 보라 투톤 단발·가는 원형 안경에 회색 롱 카디건·아가일 조끼·은 목걸이 겹겹",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, tall male, slender, handsome, light brown hair, short hair, curtain bangs, purple inner hair, purple eyes, thin round glasses, silver ear cuffs, multiple earrings, layered silver necklaces, lavender silk shirt, grey wool long cardigan, argyle vest, wide-leg charcoal trousers, silver rings, beaded bracelets, leather watch, purple gem pendant, black loafers, patterned socks",
+     "sentence": "An adult man with short light brown hair, curtain bangs and thin round glasses stands in a grey wool long cardigan over an argyle vest and lavender silk shirt, layered silver necklaces above wide charcoal trousers.",
+     "negative": "1girl, breasts, female, hat, robe, armor, long hair, beard, bare chest"
+    },
+    {
+     "slot": 6,
+     "label_ko": "궤도 천문 마법사",
+     "concept_ko": "보라로 물드는 은발 땋은머리에 황동 궤도 고리를 두른 기계 마녀 모자와 성도 자수 흰 천문 코트",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, tall male, slender, handsome, pale skin, silver hair, violet gradient hair, long hair, braided hair, violet eyes, mechanical witch hat, orbital rings hat, antenna ornaments, white astronomer coat, hexagonal panel cape, star chart pattern, violet lining, brass astrolabe on belt, gold armillary brooch, white gloves, gold rings, white tall boots, layered coattails",
+     "sentence": "An adult man with a long silver braid fading to violet stands under a mechanical witch hat ringed with brass orbits, in a white astronomer coat embroidered with star charts and a hexagonal panel cape lined violet.",
+     "negative": "1girl, breasts, female, bare chest, brown hair, black clothes, short hair, glasses, armor"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": "타츠야",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, male focus, adult",
+   "exposure_rule": "연합 여성 원안(미유키) 수준: 가슴골·짧은 치마·드러낸 차림 없이 몸선만 읽히게, 부정에 cleavage, 세이프",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "흑남색 제복 여장교",
+     "concept_ko": "검은 단발에 흑·남색 하이칼라 제복과 롱코트를 여성 재단으로 옮긴 원안 판",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, black hair, bob cut, blunt bangs, dark blue eyes, tsurime, slender, tall, pale skin, polished silver earrings, black military uniform, fitted black jacket, high collar, navy blue trim, cyan piping, silver buttons, rank insignia, black wool long coat, tailored black trousers, black leather gloves, black belt, silver buckle, black heeled boots, narrow waist",
+     "sentence": "An adult woman with a sleek black bob and dark blue eyes stands in a fitted black high-collared uniform jacket with navy trim and cyan piping, under a black wool long coat, with polished silver buttons and earrings.",
+     "negative": "1boy, male focus, beard, cleavage, long hair, blonde hair, skirt, glasses, white jacket, red eyes"
+    },
+    {
+     "slot": 2,
+     "label_ko": "흑색 전술복 쌍권총",
+     "concept_ko": "모티브의 검은 전술 슈트와 은색 권총형 장치 두 정을 높은 포니테일 여성으로 옮김",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, beautiful, black hair, long hair, high ponytail, sidelocks, dark blue eyes, tsurime, athletic, tall, black bodysuit, matte black tactical suit, high neck, armored shoulder plates, black cropped jacket, silver zipper, black utility belt, thigh holsters, twin silver handguns, silver engraved grips, black armored gloves, black knee boots, black choker, silver ear cuff, narrow waist",
+     "sentence": "An adult woman with a long black high ponytail stands in a matte black high-necked tactical bodysuit under a cropped black jacket, twin silver handguns with engraved grips holstered at both thighs.",
+     "negative": "1boy, male focus, beard, cleavage, short hair, white clothes, helmet, rifle, skirt, blonde hair"
+    },
+    {
+     "slot": 3,
+     "label_ko": "백은 연합 예복",
+     "concept_ko": "낮은 쪽머리에 흰 비단 예복 상의·발목 긴 치마·흰 망토, 남색 띠와 은 장식의 최고 예장",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, black hair, low chignon, hair up, silver hair pin, dark blue eyes, tsurime, slender, tall, white ceremonial uniform, white silk tunic, high collar, silver embroidery, navy blue sash, silver aiguillette, cyan crystal brooch, white satin cape, navy lining, white long skirt, ankle-length skirt, white silk gloves, silver medals, sapphire earrings, white heeled boots",
+     "sentence": "An adult woman with black hair in a low chignon stands in a white silk high-collared ceremonial tunic with silver embroidery, a navy sash and silver aiguillette, a short white satin cape, and an ankle-length white skirt.",
+     "negative": "1boy, male focus, beard, cleavage, revealing clothes, black clothes, gold trim, epaulettes, loose hair"
+    },
+    {
+     "slot": 4,
+     "label_ko": "남색 파일럿 갑주",
+     "concept_ko": "픽시컷에 남색 파일럿 슈트와 은빛 강철 흉갑·어깨갑, 허리에 은 권총 한 정",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, black hair, short hair, pixie cut, swept bangs, dark blue eyes, tsurime, athletic, tall, navy pilot suit, form-fitting suit, polished steel chest plate, silver armor plates, angular pauldrons, cyan line accents, armored gauntlets, armored greaves, black underlayer, silver holster, silver handgun, headset, silver ear cuff, navy flight belt, high neck",
+     "sentence": "An adult woman with a short black pixie cut stands in a navy form-fitting pilot suit under polished steel chest and shoulder plates traced with cyan lines, a silver handgun holstered at her hip.",
+     "negative": "1boy, male focus, beard, cleavage, long hair, helmet, cape, skirt, gold accents, rifle"
+    },
+    {
+     "slot": 5,
+     "label_ko": "은줄 웨이브 가죽룩",
+     "concept_ko": "은빛 줄이 든 긴 웨이브 흑발에 징 박힌 가죽 재킷·코발트 니트·체크 와이드 바지와 겹친 은 장신구",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, black hair, streaked hair, silver streaks, long hair, wavy hair, dark blue eyes, tsurime, slender, oversized leather jacket, black leather jacket, silver studs, cobalt turtleneck sweater, ribbed knit, plaid wide-leg trousers, grey plaid, chain belt, silver chain necklaces, layered necklaces, choker, hoop earrings, ear piercings, silver rings, cuff bracelets, black nail polish, eyeliner, platform boots, crossbody bag",
+     "sentence": "An adult woman with long wavy black hair streaked silver stands in a studded black leather jacket over a cobalt ribbed turtleneck, grey plaid wide-leg trousers, layered silver chains, hoop earrings and stacked rings.",
+     "negative": "1boy, male focus, beard, cleavage, midriff, miniskirt, uniform, blonde hair, hat, glasses"
+    },
+    {
+     "slot": 6,
+     "label_ko": "육각 은판 분해의 여제",
+     "concept_ko": "은발 옆땋기에 거울처럼 닦은 육각 은판 비대칭 코트와 쌍총신 어깨 장치를 단 분해술 여제",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, silver hair, two-tone hair, black inner hair, very long hair, side braid, dark blue eyes, tsurime, tall, asymmetrical coat, mirror-polished panels, hexagonal plating, silver plated coat, single long sleeve, black velvet bodice, high neck, mechanical shoulder rig, twin pistol barrels, cyan circuit lines, silver filigree, long train, black sheer gloves, silver tiara, diamond earrings, black tailored trousers, black thigh boots",
+     "sentence": "An adult woman with very long silver hair in a side braid stands in a black velvet high-necked bodice and black tailored trousers tucked into black thigh boots under an asymmetrical coat of mirror-polished hexagonal silver plates, a mechanical shoulder rig carrying twin pistol barrels.",
+     "negative": "1boy, male focus, beard, cleavage, short hair, blonde hair, gold trim, wings, military uniform, bare legs, leotard"
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": "미유키",
+   "gender_prefix": "1boy, adult, mature male, male focus",
+   "original_gender_prefix": "1girl, adult, mature female",
+   "exposure_rule": "연합 남성 원안(타츠야·렌) 수준: 목까지 여민 차림, 맨가슴·복근 노출 없음, 부정에 bare chest, 세이프",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "백청 장교복 미남",
+     "concept_ko": "긴 흑발·일자 앞머리·눈꽃 장식을 그대로, 흰 장교복과 빙청 프록코트·푸른 바지의 남성 재단",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, black hair, long hair, straight hair, blunt bangs, sidelocks, light blue eyes, long eyelashes, snowflake hair ornament, tall, broad shoulders, pale skin, white military uniform, white officer jacket, high collar, blue trim, ice blue frock coat, long coattails, silver buttons, white gloves, silver bracelet, blue trousers, white boots",
+     "sentence": "An adult man with long straight black hair, blunt bangs and a snowflake hair ornament stands in a white high-collared officer jacket with blue trim under an ice blue frock coat, a silver bracelet on one wrist.",
+     "negative": "1girl, breasts, female, short hair, ponytail, brown hair, skirt, bare chest, glasses, gold trim"
+    },
+    {
+     "slot": 2,
+     "label_ko": "백록 학원 블레이저",
+     "concept_ko": "모티브의 흰 학원 제복과 진초록 테·여덟 꽃잎 문장을, 리본 묶은 낮은 포니테일 남성으로",
+     "source_like": true,
+     "tags": "1boy, adult, mature male, male focus, handsome, black hair, long hair, low ponytail, hair ribbon, blunt bangs, light blue eyes, long eyelashes, slender, tall, white blazer, tailored blazer, dark green trim, double-breasted blazer, eight-petal flower emblem, embroidered emblem, dark green necktie, white dress shirt, dark green trousers, brown oxford shoes, silver bracelet, silver cufflinks",
+     "sentence": "An adult man with long black hair in a low ribboned ponytail stands in a white double-breasted tailored blazer trimmed dark green, an embroidered eight-petal flower emblem on the chest, dark green tie and trousers.",
+     "negative": "1girl, breasts, female, short hair, blonde hair, skirt, military uniform, cape, glasses, teen"
+    },
+    {
+     "slot": 3,
+     "label_ko": "남색 서리 연미복",
+     "concept_ko": "반묶음에 눈꽃 은관, 은 서리 자수 남색 벨벳 연미복과 빙청 띠·흰 비단 망토의 연합 예장",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, black hair, long hair, half updo, silver circlet, snowflake motif, light blue eyes, long eyelashes, tall, broad shoulders, navy ceremonial uniform, navy velvet tailcoat, silver embroidery, frost pattern, high collar, ice blue sash, silver aiguillette, diamond brooch, white silk cape, fur-trimmed cape, white silk gloves, navy trousers, polished black boots",
+     "sentence": "An adult man with long black hair in a half updo under a silver snowflake circlet stands in a navy velvet tailcoat embroidered with silver frost patterns, an ice blue sash and diamond brooch, beneath a fur-trimmed white silk cape.",
+     "negative": "1girl, breasts, female, short hair, brown hair, gold trim, epaulettes, bare chest, glasses"
+    },
+    {
+     "slot": 4,
+     "label_ko": "서리강철 기사 갑주",
+     "concept_ko": "어깨 길이 층진 흑발에 흰 파일럿 슈트와 빙청 법랑 서리강철 갑주, 짧은 흰 망토와 꽂은 레이피어",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, black hair, shoulder-length hair, layered hair, light blue eyes, sharp eyes, tall, muscular build, white armor, frosted steel plates, ice blue enamel, polished steel breastplate, angular pauldrons, armored gauntlets, armored greaves, white pilot suit, high collar, short white cape, silver bracelet, sheathed rapier, silver scabbard, crystal inlays",
+     "sentence": "An adult man with shoulder-length layered black hair stands in a white high-collared pilot suit under frosted steel armor plates enameled ice blue with crystal inlays, a short white cape, and a sheathed rapier at his hip.",
+     "negative": "1girl, breasts, female, helmet, long hair, gold accents, red accents, bare chest, rifle"
+    },
+    {
+     "slot": 5,
+     "label_ko": "속빙청 흑발 코트룩",
+     "concept_ko": "안쪽만 빙청으로 물든 긴 흑발에 회색 오버코트·크림 꽈배기 니트와 겹친 은 사슬·눈꽃 펜던트",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, black hair, colored inner hair, light blue inner hair, long hair, loose hair, light blue eyes, tall, pale grey overcoat, oversized wool coat, cream turtleneck, cable-knit sweater, black slacks, silver chain necklace, layered necklaces, snowflake pendant, ear cuffs, multiple earrings, silver rings, stacked bracelets, silver watch, leather belt, black chelsea boots, tinted glasses",
+     "sentence": "An adult man with long loose black hair showing light blue underneath stands in an oversized pale grey wool overcoat over a cream cable-knit turtleneck and black slacks, layered silver chains, a snowflake pendant and stacked rings.",
+     "negative": "1girl, breasts, female, short hair, uniform, bare chest, hat, blonde hair, skirt"
+    },
+    {
+     "slot": 6,
+     "label_ko": "백발 빙정 군주",
+     "concept_ko": "은사슬 엮은 긴 백발에 흰 비단 겹옷·빙청 속옷, 투명 수정 어깨갑과 육각 격자 기계 건틀릿의 얼음 군주",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, white hair, very long hair, straight hair, blunt bangs, light blue eyes, long eyelashes, tall, broad shoulders, layered robes, white brocade robe, wide sleeves, ice blue under-robe, silver frost embroidery, translucent crystal pauldrons, hexagonal lattice, mechanical gauntlet, silver bracelet, cyan circuit lines, long trailing mantle, sapphire tassels, silver hair chains, snowflake earrings, high collar",
+     "sentence": "An adult man with very long straight white hair threaded with silver chains stands in layered robes, an ice blue under-robe beneath wide-sleeved white brocade, translucent crystal pauldrons, and a mechanical gauntlet of hexagonal silver lattice.",
+     "negative": "1girl, breasts, female, black hair, short hair, bare chest, gold trim, wings, crown"
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": "우르키오라",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, male focus, adult",
+   "exposure_rule": "연합 여성 원안(미유키) 수준: 가슴골·짧은 치마·드러낸 차림 없이 몸선만 읽히게, 부정에 cleavage, 세이프",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "백색 제모 지휘관",
+     "concept_ko": "어깨 길이 흑발·녹색 눈 아래 세로선에 흰 제모와 허리 잡은 흰 롱코트 지휘관복의 여성 재단",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, pale skin, black hair, shoulder-length hair, straight hair, hair between eyes, green eyes, green facial markings, vertical lines below eyes, thin eyebrows, slender, white peaked cap, black cap band, white military uniform, white long coat, fitted waist, high collar, black trim, silver buttons, white gloves, black belt, white trousers, black knee boots, rank insignia",
+     "sentence": "An adult woman with shoulder-length straight black hair, green eyes and thin green lines beneath them stands in a white peaked cap and a fitted white high-collared long coat with black trim, black belt and white gloves.",
+     "negative": "1boy, male focus, beard, cleavage, long hair, blonde hair, wings, smile, tan, helmet"
+    },
+    {
+     "slot": 2,
+     "label_ko": "흰 코트 하카마",
+     "concept_ko": "모티브의 흰 하이칼라 롱코트·검은 띠·흰 하카마와 머리 한쪽의 뿔 달린 뼈 투구 조각, 검은 입술",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, beautiful, pale skin, black hair, long hair, messy hair, choppy bangs, green eyes, green facial markings, vertical lines below eyes, black lipstick, slender, bone helmet fragment, single horn, white high-collared coat, white long coat, flared coat hem, black sash, black inner lining, white hakama, wide hakama, white tabi socks, black flat shoes, emerald earrings",
+     "sentence": "An adult woman with long messy black hair, green tear-line markings and black lips stands in a white high-collared long coat with flared hem over wide white hakama tied with a black sash, a horned bone helmet fragment on one side of her head.",
+     "negative": "1boy, male focus, beard, cleavage, wings, peaked cap, miniskirt, blonde hair, short hair"
+    },
+    {
+     "slot": 3,
+     "label_ko": "칠흑 벨벳 예장",
+     "concept_ko": "높이 틀어 올린 흑발에 칠흑 벨벳 하이칼라 예복 드레스와 흰 비단 망토, 에메랄드 단추·은 자수",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, pale skin, black hair, long hair, sleek high bun, hair stick, green eyes, green facial markings, vertical lines below eyes, slender, tall, black ceremonial uniform, black velvet gown, high collar, floor-length skirt, white silk mantle, silver embroidery, emerald brooch, emerald buttons, silver aiguillette, white sash, black lace gloves, emerald drop earrings, white piping",
+     "sentence": "An adult woman with black hair in a sleek high bun stands in a black velvet high-collared ceremonial gown with emerald buttons and a white sash, a white silk mantle embroidered in silver over her shoulders.",
+     "negative": "1boy, male focus, beard, cleavage, bare shoulders, gold trim, red accents, wings, peaked cap"
+    },
+    {
+     "slot": 4,
+     "label_ko": "흑요 갑주 창기병",
+     "concept_ko": "비대칭 단발에 검은 파일럿 슈트와 에메랄드 테 칠흑 갑주, 흰 허리 휘장과 등에 멘 은 창",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, pale skin, black hair, short hair, asymmetrical bangs, green eyes, green facial markings, vertical lines below eyes, slender, tall, black pilot suit, high neck, jet black armor, polished obsidian plates, emerald trim, angular pauldrons, armored gauntlets, armored boots, black armored tassets, white tabard, lance on back, silver lance shaft, emerald gem inlays, black choker",
+     "sentence": "An adult woman with short asymmetrical black hair stands in a black high-necked pilot suit under polished jet black armor trimmed emerald, a white tabard falling from the waist, and a silver lance strapped across her back.",
+     "negative": "1boy, male focus, beard, cleavage, wings, helmet, long hair, cape, gold trim"
+    },
+    {
+     "slot": 5,
+     "label_ko": "에메랄드 항공점퍼",
+     "concept_ko": "끝이 초록으로 물든 긴 흑발에 자수 놓은 에메랄드 공단 항공점퍼·검은 플리츠 롱스커트와 겹친 은 사슬",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, pale skin, black hair, long hair, green hair tips, gradient hair, green eyes, green facial markings, vertical lines below eyes, slender, emerald satin bomber jacket, embroidered jacket, black mock neck top, black pleated long skirt, layered chains, silver necklaces, choker, emerald pendant, ear piercings, hoop earrings, silver rings, black nail polish, chain belt, black platform boots, shoulder bag",
+     "sentence": "An adult woman with long black hair fading to green tips stands in an embroidered emerald satin bomber jacket over a black mock-neck top and pleated long skirt, layered silver chains, an emerald pendant and hoop earrings.",
+     "negative": "1boy, male focus, beard, cleavage, midriff, miniskirt, uniform, wings, blonde hair, hat"
+    },
+    {
+     "slot": 6,
+     "label_ko": "백발 기계 상복 여왕",
+     "concept_ko": "긴 백발 히메컷에 검은 레이스 베일·에메랄드 관, 마디진 금속 코르셋과 에메랄드 안감 비대칭 벨벳 코트",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, pale skin, white hair, very long hair, hime cut, green eyes, green facial markings, vertical lines below eyes, black lipstick, tall, black lace veil, emerald tiara, mechanical collar, segmented metal corset, black velvet coat, asymmetrical hem, emerald satin lining, emerald circuit embroidery, black lace sleeves, long black gloves, emerald rings, silver chains, floor-length black skirt, black heeled boots",
+     "sentence": "An adult woman with very long white hime-cut hair under a black lace veil and emerald tiara stands in a segmented black metal corset over a black velvet coat with asymmetrical hem and emerald satin lining, and a floor-length black skirt.",
+     "negative": "1boy, male focus, beard, cleavage, wings, black hair, short hair, military uniform, bare shoulders, bare legs, lingerie"
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": "렌",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, male focus, adult",
+   "exposure_rule": "연합 여성 원안(미유키) 수준: 가슴골·짧은 치마·드러낸 차림 없이 몸선만 읽히게, 부정에 cleavage, 세이프",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "진홍 에이스 제복",
+     "concept_ko": "흐트러진 검푸른 단발·붉은 눈에 흰 테 붉은 하이칼라 제복을 허리 잡은 여성 재단으로, 검은 바지와 팔찌",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, dark blue hair, short hair, messy hair, choppy layers, red eyes, tsurime, defined eyebrows, athletic, slender waist, red military uniform, fitted red jacket, flared jacket hem, high collar, white trim, silver buttons, rank insignia, black belt, black trousers, black boots, black bracelet, silver earring, slim fit",
+     "sentence": "An adult woman with short messy dark blue hair and red eyes stands in a fitted red high-collared uniform jacket with white trim and a flared hem, black belt, black trousers and boots, a black bracelet on her wrist.",
+     "negative": "1boy, male focus, beard, cleavage, long hair, blonde hair, blue eyes, skirt, white jacket, glasses"
+    },
+    {
+     "slot": 2,
+     "label_ko": "붉은 엘리트 장의",
+     "concept_ko": "모티브의 붉은 엘리트 군복을 검은 깃·갈라진 긴 자락 재킷과 무릎 붉은 치마로, 뻗친 중단발",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, beautiful, black hair, dark blue tint, medium hair, spiked hair, red eyes, tsurime, athletic, crimson military jacket, long flared jacket, split coattails, black collar, dark red trim, gold collar badge, crimson belt, white undershirt, knee-length red skirt, black pantyhose, black ankle boots, black fingerless gloves, red gem earrings, slim waist, high collar",
+     "sentence": "An adult woman with spiky medium black hair tinted dark blue stands in a long crimson military jacket with a high black collar and split flared coattails over a knee-length red skirt, black pantyhose and ankle boots.",
+     "negative": "1boy, male focus, beard, cleavage, miniskirt, long hair, blonde hair, blue eyes, white jacket, helmet"
+    },
+    {
+     "slot": 3,
+     "label_ko": "백색 연미 예장",
+     "concept_ko": "한쪽 어깨로 넘긴 긴 검푸른 머리에 남색 깃 흰 비단 연미복·남색 롱스커트, 진홍 띠와 루비 브로치",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, dark blue hair, long hair, side-swept hair, hair over shoulder, red eyes, tsurime, tall, white ceremonial uniform, white silk tailcoat, long train, high collar, navy blue lapels, silver embroidery, cyan piping, crimson sash, ruby brooch, silver aiguillette, silver medals, white silk gloves, navy long skirt, white heeled boots, ruby earrings",
+     "sentence": "An adult woman with long dark blue hair swept over one shoulder stands in a white silk ceremonial tailcoat with navy lapels and silver embroidery, a crimson sash and ruby brooch, over a navy long skirt.",
+     "negative": "1boy, male focus, beard, cleavage, short hair, gold trim, red jacket, revealing clothes, epaulettes"
+    },
+    {
+     "slot": 4,
+     "label_ko": "흑적 파일럿 슈트",
+     "concept_ko": "짧게 묶은 뻗친 포니테일에 진홍·흰 판 덧댄 검은 파일럿 슈트와 강철 흉갑, 허벅지 은 권총",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, dark blue hair, short ponytail, spiked bangs, red eyes, tsurime, athletic, black pilot suit, crimson panels, white shoulder panels, high neck, polished steel chest plate, armored gauntlets, armored knee guards, black bracelet, hexagonal bracelet, utility harness, thigh holster, silver handgun, headset, black combat boots, red ear cuff, slim waist",
+     "sentence": "An adult woman with dark blue hair in a short spiky ponytail stands in a black high-necked pilot suit paneled crimson and white under a polished steel chest plate, a utility harness and a silver handgun holstered at her thigh.",
+     "negative": "1boy, male focus, beard, cleavage, helmet, long hair, wings, blue clothes, skirt"
+    },
+    {
+     "slot": 5,
+     "label_ko": "흰 레이싱 재킷룩",
+     "concept_ko": "속이 붉은 웨이브 단발에 패치 붙인 흰 레이싱 재킷·검은 후드·카고 바지와 징 팔찌·은 사슬",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, dark blue hair, colored inner hair, red inner hair, wavy bob, red eyes, tsurime, white racing jacket, oversized jacket, red and black panels, embroidered patches, black hoodie, black cargo pants, chain wallet, silver chain necklaces, metal tag necklace, choker, ear piercings, industrial piercing, silver rings, studded bracelets, red nail polish, chunky red sneakers, slim waist",
+     "sentence": "An adult woman with a wavy dark blue bob hiding red underneath stands in an oversized white racing jacket paneled red and black with embroidered patches over a black hoodie, cargo pants, layered chains and studded bracelets.",
+     "negative": "1boy, male focus, beard, cleavage, midriff, uniform, long hair, blonde hair, miniskirt, hat"
+    },
+    {
+     "slot": 6,
+     "label_ko": "진홍 칠갑 에이스",
+     "concept_ko": "진홍 장발 높은 포니테일에 이마 위 바이저, 진홍 옻칠 마디 갑주와 육각 구멍 비대칭 망토",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, crimson hair, very long hair, high ponytail, dark blue streak, red eyes, tsurime, tall, visor on head, crimson lacquered armor, segmented plates, black bodysuit, high neck, asymmetrical cloak, crimson cloak, hexagonal cutouts, silver filigree, mechanical bracers, hexagonal plating, ruby inlays, black armored skirt, armored thigh boots, red tassels",
+     "sentence": "An adult woman with very long crimson hair in a high ponytail and a visor pushed onto her head stands in crimson lacquered segmented armor over a black bodysuit, an asymmetrical crimson cloak with hexagonal cutouts and silver filigree.",
+     "negative": "1boy, male focus, beard, cleavage, wings, short hair, blonde hair, helmet, gold trim"
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "name": "크루제",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, male focus, adult, mature male",
+   "exposure_rule": "연합 여성 원안(미유키) 수준: 가슴골·짧은 치마·드러낸 차림 없이 몸선만 읽히게, 부정에 cleavage, 세이프",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "흰 가면 백색 지휘관",
+     "concept_ko": "어깨 길이 풍성한 금발 웨이브에 흰 가면, 흑·금 테와 시안 파이핑의 흰 롱코트 지휘관복 여성 재단",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, tall, blonde hair, medium hair, wavy hair, voluminous hair, white mask, mask covering forehead, covered eyes, pale skin, red lips, white military uniform, white long coat, fitted waist, high collar, angular shoulders, black trim, gold trim, cyan piping, black gloves, white trousers, black boots, amber brooch",
+     "sentence": "An adult woman with shoulder-length voluminous wavy blonde hair and a white mask over her forehead and eyes stands in a fitted white high-collared long coat trimmed black and gold with cyan piping, black gloves and boots.",
+     "negative": "1boy, male focus, beard, cleavage, unmasked, long hair, epaulettes, aiguillette, helmet"
+    },
+    {
+     "slot": 2,
+     "label_ko": "은 가면 백의 사령관",
+     "concept_ko": "모티브의 각진 은 가면과 검은 깃·발목까지 퍼지는 자락의 흰 더블 사령관 코트, 허리까지 내린 금발",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, beautiful, tall, blonde hair, very long hair, loose waves, silver mask, angular mask, mask covering eyes, pale skin, white commander uniform, double-breasted coat, flared coattails, ankle-length coattails, black collar, dark grey trim, silver buttons, white belt, white trousers, white knee boots, white gloves, commander insignia, red lips, narrow waist",
+     "sentence": "An adult woman with very long loosely waved blonde hair and an angular silver mask over her eyes stands in a white double-breasted commander coat with a black collar and flared ankle-length coattails over white trousers.",
+     "negative": "1boy, male focus, beard, cleavage, unmasked, short hair, gold trim, cyan trim, helmet, skirt"
+    },
+    {
+     "slot": 3,
+     "label_ko": "호박석 가면 야회 예장",
+     "concept_ko": "곱슬 올림머리에 호박석 박은 흰 가면, 남색 벨벳 하이칼라 상의·흰 비단 바닥 치마·흰 털 스톨",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, tall, blonde hair, updo, curled tendrils, white masquerade mask, amber jewels, mask covering eyes, pale skin, red lips, navy ceremonial uniform, navy velvet bodice, high collar, white silk overskirt, floor-length skirt, silver embroidery, cyan piping, amber brooch, white fur stole, white satin gloves, amber drop earrings, silver chain aiguillette, black lace trim",
+     "sentence": "An adult woman with blonde hair in a curled updo and an amber-jeweled white mask over her eyes stands in a navy velvet high-collared bodice embroidered silver, a white silk floor-length overskirt and a white fur stole.",
+     "negative": "1boy, male focus, beard, cleavage, unmasked, bare shoulders, gold trim, red dress, epaulettes"
+    },
+    {
+     "slot": 4,
+     "label_ko": "호박 법랑 백색 갑주",
+     "concept_ko": "긴 땋은 포니테일에 흰 바이저 가면, 호박 법랑 흰 강철 갑주와 검은 반망토, 허벅지 긴 총신 권총",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, tall, blonde hair, long hair, braided ponytail, white visor mask, mask covering eyes, pale skin, red lips, white armor, polished steel plates, amber enamel, angular pauldrons, black bodysuit, high neck, armored gauntlets, armored greaves, armored tassets, black half cape, amber lining, long-barrel pistol, thigh holster, cyan line trim",
+     "sentence": "An adult woman with blonde hair in a long braided ponytail and a white visor mask over her eyes stands in polished white steel armor enameled amber over a black bodysuit, a black half cape, and a long-barrel pistol at her thigh.",
+     "negative": "1boy, male focus, beard, cleavage, unmasked, helmet, short hair, wings, gold trim"
+    },
+    {
+     "slot": 5,
+     "label_ko": "카멜 트렌치 가면룩",
+     "concept_ko": "곧은 백금발 가르마에 금 세공 흰 눈가면, 벨트 맨 카멜 트렌치·호박색 리본 블라우스와 겹친 금 장신구",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, tall, platinum blonde hair, long hair, straight hair, center part, white eye mask, gold filigree mask, mask covering eyes, red lips, camel trench coat, belted trench coat, amber silk blouse, bow blouse, black wide-leg trousers, gold chain necklaces, layered necklaces, amber pendant, gold hoop earrings, ear cuffs, gold rings, bangle bracelets, leather handbag, black heeled boots, red nail polish",
+     "sentence": "An adult woman with long straight platinum blonde hair and a gold-filigreed white eye mask stands in a belted camel trench coat over an amber silk bow blouse and black wide-leg trousers, with layered gold chains and hoops.",
+     "negative": "1boy, male focus, beard, cleavage, unmasked, uniform, short hair, sunglasses, miniskirt, wavy hair"
+    },
+    {
+     "slot": 6,
+     "label_ko": "흑칠 가면 포대 여왕",
+     "concept_ko": "호박빛으로 물드는 긴 금발에 호박 렌즈 검은 옻칠 가면, 높은 깃 흑벨벳 코트드레스와 어깨에 얹은 기계 포드",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, tall, blonde hair, amber gradient hair, very long hair, hair rings, black lacquered mask, amber lenses, mask covering eyes, red lips, black velvet coat dress, towering stand collar, amber crystal buttons, gold filigree, black brocade, fitted floor-length skirt, mechanical shoulder pods, segmented gauntlets, amber gem rings, long black gloves, black heeled boots, amber chain earrings, narrow waist",
+     "sentence": "An adult woman with very long blonde hair melting into amber and a black lacquered mask with amber lenses stands in a black velvet brocade coat dress with a towering stand collar, mechanical pods mounted on both shoulders.",
+     "negative": "1boy, male focus, beard, cleavage, unmasked, white clothes, short hair, wings, bare shoulders"
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "name": "겐류사이",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, old man, elderly, mature male",
+   "exposure_rule": "세이프(SPEC 4절): 오르비스 여성 원안처럼 가슴골·노출 없음, 부정에 cleavage, 목까지 여민 차림",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "원안 여성판",
+     "concept_ko": "흰머리를 바짝 틀어 올린 품위 있는 노부인, 회색 예복·청록 띠·은 걸쇠·지팡이 그대로",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, elderly, old woman, beautiful, dignified, white hair, slicked back hair, tight hair bun, long eyebrows, white eyebrows, cross scar, scar on forehead, black eyes, sharp eyes, tall female, broad shoulders, muscular female, grey robe, silk ceremonial robe, layered robes, wide sleeves, long sleeves, dark teal sash, teal embroidery, ancient pattern, silver clasp, jade earrings, wooden cane",
+     "sentence": "An adult woman, elderly and dignified, stands with white hair in a tight bun and a cross scar on her forehead, a grey silk robe over layered under-robes, a dark teal sash with silver clasp, and a wooden cane beside her.",
+     "negative": "1boy, male focus, beard, bald, loose hair, black hair, cleavage, hat, glasses, black kimono"
+    },
+    {
+     "slot": 2,
+     "label_ko": "원작풍 여총대장",
+     "concept_ko": "수염 대신 등 뒤로 길게 땋은 흰머리, 검은 기모노·하카마 위 어깨에 걸친 흰 하오리와 지팡이",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, elderly, old woman, beautiful, stern face, white hair, very long hair, long braid, braid down back, white eyebrows, long eyebrows, cross scar, scar on forehead, black eyes, tall female, broad shoulders, black kimono, black hakama, white haori, haori over shoulders, white inner collar, white tabi, zori, wooden cane, cane sword, silver hair tie",
+     "sentence": "An adult woman, elderly and stern, stands with very long white hair bound into one braid down her back, a black kimono and hakama under a white haori draped across her shoulders, a wooden cane at her side.",
+     "negative": "1boy, male focus, beard, short hair, bald, armor, cleavage, hat, grey robe, teal sash"
+    },
+    {
+     "slot": 3,
+     "label_ko": "연방 대예복",
+     "concept_ko": "낮은 쪽머리에 은 비녀, 흰 브로케이드 예복 위 청록 영대와 바닥까지 끌리는 남색 벨벳 망토",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, elderly, old woman, beautiful, regal, white hair, low chignon, silver hairpin, hair jewelry, white eyebrows, cross scar, black eyes, tall female, broad shoulders, white brocade robe, navy velvet mantle, floor-length mantle, high collar, silver embroidery, dark teal stole, sapphire brooch, silver chain, layered necklaces, pearl earrings, silver rings, ornate belt, white gloves, ornate silver cane",
+     "sentence": "An adult woman, elderly and regal, stands with white hair in a low chignon pinned with silver, a high-collared white brocade robe under a dark teal stole, and a floor-length navy velvet mantle fastened by a sapphire brooch.",
+     "negative": "1boy, male focus, beard, cleavage, bare shoulders, black kimono, red clothes, crown, glasses, loose hair"
+    },
+    {
+     "slot": 4,
+     "label_ko": "주홍 칠 미늘갑",
+     "concept_ko": "짧게 친 흰머리, 주홍 옻칠·청록 끈으로 엮은 강철 미늘 갑옷에 큰 어깨 방패와 허리의 카타나",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, elderly, old woman, beautiful, fierce eyes, white hair, very short hair, cross scar, scar on forehead, black eyes, white eyebrows, tall female, broad shoulders, muscular female, polished steel armor, lamellar armor, vermilion lacquer, large shoulder guards, teal cord lacing, gauntlets, armored skirt, steel greaves, silver engraving, sheathed katana, sword at hip, black hakama",
+     "sentence": "An adult woman, elderly and fierce, stands with cropped white hair, wearing polished steel lamellar armor lacquered vermilion and laced with teal cord over a black hakama, broad shoulder guards, and a sheathed katana at her hip.",
+     "negative": "1boy, male focus, beard, long hair, hair bun, robe, cleavage, helmet, cape, red hair"
+    },
+    {
+     "slot": 5,
+     "label_ko": "시크 노부인",
+     "concept_ko": "옆가르마 긴 생머리, 금빛 니트 위 오버사이즈 검은 가죽 트렌치와 페이즐리 스카프, 겹친 금 사슬",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, elderly, old woman, beautiful, chic, white hair, long hair, straight hair, side part, cross scar, black eyes, red lipstick, tall female, broad shoulders, black leather trench coat, oversized coat, gold knit turtleneck, wide-leg trousers, pleated trousers, gold chain necklace, layered necklaces, chunky rings, gold bracelets, hoop earrings, leather gloves, silk scarf, paisley pattern, heeled boots, gold-headed cane",
+     "sentence": "An adult woman, elderly and chic, stands with long straight white hair parted to the side, a gold knit turtleneck under an oversized black leather trench coat, a paisley silk scarf, stacked gold chains, rings, and a gold-headed cane.",
+     "negative": "1boy, male focus, beard, hair bun, kimono, robe, cleavage, armor, sneakers, bald"
+    },
+    {
+     "slot": 6,
+     "label_ko": "기계척추 대원수",
+     "concept_ko": "붉은 끈의 높은 상투, 흑요석 판과 놋쇠 기계 척추 위 주홍 대코트와 장식 기계 건틀릿",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, elderly, old woman, beautiful, commanding, white hair, high topknot, red hair cord, cross scar, black eyes, red eyeliner, tall female, broad shoulders, muscular female, red-orange greatcoat, high collar, flared shoulder mantle, black bodysuit, mechanical exoskeleton, brass mechanical spine, ornate mechanical gauntlet, obsidian armor plates, gold filigree, ruby studs, chain tassels, ornate sword cane, knee boots",
+     "sentence": "An adult woman, elderly and commanding, stands with white hair in a high topknot tied with red cord, a black bodysuit under obsidian plates and a brass mechanical spine, beneath a red-orange greatcoat with flared shoulder mantle and an ornate mechanical gauntlet.",
+     "negative": "1boy, male focus, beard, cleavage, robe, kimono, loose hair, wings, helmet, grey clothes"
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "name": "시즈카",
+   "gender_prefix": "1boy, adult, mature male, male focus",
+   "original_gender_prefix": "1girl, adult, mature female",
+   "exposure_rule": "세이프(SPEC 4절): 남성판 맨가슴·가슴 트임 없음(부정에 bare chest), 옷은 목까지 여밈",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "원안 남성판",
+     "concept_ko": "어깨 앞으로 내린 검은 외가닥 땋은 머리와 처진 눈매, 흰 비단 예복·흰 롱코트·남색 띠",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, gentle face, black hair, long hair, single braid, braid over shoulder, swept bangs, sidelocks, blue eyes, tareme, long eyelashes, pale skin, slim, elegant, white silk robe, white long coat, wide sleeves, long sleeves, navy sash, teal trim, silver brooch, armband, silver embroidery",
+     "sentence": "An adult man, handsome and gentle-eyed, stands with long black hair in a single braid over his shoulder, a white silk robe tied with a navy sash under a white long coat trimmed in teal, and a silver brooch.",
+     "negative": "1girl, breasts, female, short hair, twin braids, blunt bangs, red eyes, bare chest, glasses, hair ornament"
+    },
+    {
+     "slot": 2,
+     "label_ko": "원작풍 치유대장",
+     "concept_ko": "가슴 앞으로 굵게 땋아 내린 흑발, 검은 기모노·하카마 위 긴 흰 하오리, 허리의 카타나",
+     "source_like": true,
+     "tags": "1boy, adult, mature male, male focus, handsome, gentle face, calm expression, black hair, very long hair, thick braid, braid over chest, parted bangs, blue eyes, tareme, long eyelashes, pale skin, slim, black kimono, black hakama, white haori, long haori, white undercollar, sheathed katana, sword at hip, white tabi, zori, white hair tie",
+     "sentence": "An adult man, handsome and serene, stands with very long black hair woven into one thick braid across his chest, a black kimono and hakama beneath a long white haori, and a sheathed katana at his hip.",
+     "negative": "1girl, breasts, female, short hair, loose hair, blunt bangs, armor, bare chest, red eyes, navy sash"
+    },
+    {
+     "slot": 3,
+     "label_ko": "연방 해군 예복",
+     "concept_ko": "은 고리로 묶은 낮은 포니테일, 남색 벨벳 더블 프록코트에 은 견장·장식끈, 한쪽 어깨의 청록 반망토",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, gentle face, black hair, long hair, low ponytail, silver hair ring, swept bangs, blue eyes, tareme, pale skin, slim, navy velvet frock coat, double-breasted coat, silver epaulettes, silver aiguillette, high collar, silver embroidery, dark teal half cape, cape over one shoulder, white gloves, white trousers, polished boots, sapphire brooch, silver chain",
+     "sentence": "An adult man, handsome and gentle-eyed, stands with long black hair in a low ponytail bound by a silver ring, a navy velvet double-breasted frock coat with silver epaulettes and aiguillette, and a dark teal half cape over one shoulder.",
+     "negative": "1girl, breasts, female, braid, short hair, robe, kimono, red eyes, gold trim, bare chest"
+    },
+    {
+     "slot": 4,
+     "label_ko": "발도 전투복",
+     "concept_ko": "풀어 내린 긴 흑발, 선홍 끈으로 소매를 걷은 흰 기모노 위 강철 흉갑·외어깨갑과 남색 하카마",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, black hair, very long hair, loose hair, swept bangs, sidelocks, blue eyes, tareme, pale skin, slim, toned male, white kimono, tasuki, sleeves tied back, crimson cords, polished steel breastplate, single pauldron, crimson lacing, navy hakama, steel gauntlets, shin guards, sheathed katana, sword at hip, silver engraving",
+     "sentence": "An adult man, handsome with gentle drooping eyes, stands with very long black hair worn loose, a white kimono with sleeves tied back by crimson cords, a polished steel breastplate and single pauldron laced crimson, navy hakama, and a sheathed katana.",
+     "negative": "1girl, breasts, female, braid, ponytail, short hair, coat, helmet, bare chest, red eyes"
+    },
+    {
+     "slot": 5,
+     "label_ko": "버건디 벨벳 사복",
+     "concept_ko": "은 비녀 반묶음, 크림 터틀넥·버건디 벨벳 블레이저·꽃무늬 실크 스카프·차콜 롱코트에 겹친 은 장신구",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, gentle face, black hair, long hair, half updo, silver hairpin, swept bangs, blue eyes, tareme, pale skin, slim, cream turtleneck, burgundy velvet blazer, long charcoal overcoat, floral silk scarf, wide-leg slacks, silver ear cuffs, multiple earrings, layered necklaces, silver chain, silver rings, beaded bracelets, wristwatch, tinted glasses, leather loafers, jacquard pattern",
+     "sentence": "An adult man with gentle eyes stands with long black hair in a half updo held by a silver pin, a cream turtleneck under a burgundy velvet blazer, a floral silk scarf, a long charcoal overcoat, and stacked silver chains.",
+     "negative": "1girl, breasts, female, braid, kimono, robe, armor, bare chest, hat, short hair"
+    },
+    {
+     "slot": 6,
+     "label_ko": "선홍 약병 군의관",
+     "concept_ko": "안쪽이 선홍인 턱선 흑발, 은 회로선 흰 장갑 슈트 위 선홍 안감 검은 하이칼라 코트·비대칭 망토·약병 띠",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, gentle face, black hair, medium hair, two-tone hair, red inner hair, swept bangs, blue eyes, tareme, pale skin, slim, black high-collar coat, crimson lining, asymmetrical cape, mechanical shoulder frame, crimson glass vials, vial bandolier, white armored bodysuit, silver circuit lines, engraved bracers, white gloves, chain earrings, crimson tassels, tall boots",
+     "sentence": "An adult man, handsome and gentle-eyed, stands with chin-length black hair lined crimson underneath, a white armored bodysuit traced with silver circuit lines, a black high-collar coat with crimson lining, an asymmetrical cape, and a bandolier of crimson glass vials.",
+     "negative": "1girl, breasts, female, braid, very long hair, kimono, bare chest, helmet, green, red eyes"
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "name": "아서",
+   "gender_prefix": "1boy, adult, mature male, male focus",
+   "original_gender_prefix": "1girl, adult, mature female",
+   "exposure_rule": "세이프(SPEC 4절): 남성판 맨가슴·가슴 트임 없음(부정에 bare chest), 갑주·제복은 목까지",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "원안 남성판",
+     "concept_ko": "푸른 리본으로 묶은 금발 프렌치 브레이드, 푸른 기사 제복·은 흉갑·건틀릿·코트자락 롱코트",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, refined face, blonde hair, french braid, braided ponytail, blue ribbon, hair ribbon, swept bangs, sidelocks, green eyes, fair skin, slim, toned male, blue long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, blue brocade lining",
+     "sentence": "An adult man, handsome and refined, stands with blonde hair in a french braid tied by a blue ribbon, a blue knight uniform with high collar under a silver breastplate, a blue long coat with coattails, white trousers, and knee boots.",
+     "negative": "1girl, breasts, female, short hair, loose hair, red eyes, brown hair, crown, cape, bare chest"
+    },
+    {
+     "slot": 2,
+     "label_ko": "원작풍 청의 기사",
+     "concept_ko": "짧은 금발에 바로 선 한 가닥 더듬이 머리, 금테 긴 청색 서코트 위 은 판금과 허리의 장검",
+     "source_like": true,
+     "tags": "1boy, adult, mature male, male focus, handsome, noble face, blonde hair, short hair, ahoge, swept bangs, green eyes, fair skin, slim, toned male, blue tunic, long blue surcoat, silver plate armor, polished breastplate, armored faulds, plated gauntlets, silver sabatons, gold trim, blue ribbon tie, sheathed longsword, sword at hip, white undershirt",
+     "sentence": "An adult man, handsome and noble, stands with short blonde hair and a single upright ahoge, a long blue surcoat trimmed in gold beneath polished silver plate armor, armored faulds, plated gauntlets, and a sheathed longsword at his hip.",
+     "negative": "1girl, breasts, female, long hair, braid, red eyes, brown hair, cape, helmet, bare chest"
+    },
+    {
+     "slot": 3,
+     "label_ko": "연방 백색 연미복",
+     "concept_ko": "리본 반묶음 긴 금발, 은 견장·청록 어깨띠의 흰 벨벳 연미복과 청록 안감 남색 장망토",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, refined face, blonde hair, long hair, half updo, blue ribbon, green eyes, fair skin, slim, white velvet tailcoat, silver epaulettes, dark teal shoulder sash, silver medals, high collar, silver embroidery, navy cape, floor-length cape, teal lining, white gloves, white breeches, tall boots, emerald brooch, silver chain, ornate scabbard",
+     "sentence": "An adult man, handsome and refined, stands with long blonde hair half tied up with a blue ribbon, a white velvet tailcoat with silver epaulettes and a dark teal shoulder sash, under a floor-length navy cape lined in teal.",
+     "negative": "1girl, breasts, female, short hair, braid, armor, red eyes, crown, red clothes, bare chest"
+    },
+    {
+     "slot": 4,
+     "label_ko": "청백 판금 기사",
+     "concept_ko": "높은 포니테일, 사슬갑 위 하늘색 테두리 흰 판금·유선형 어깨갑·긴 허벅지갑 사이 하늘색 휘장",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, determined eyes, blonde hair, high ponytail, swept bangs, green eyes, fair skin, slim, toned male, white plate armor, azure trim, streamlined pauldrons, segmented gauntlets, long tassets, chainmail, azure tabard, silver engraving, ornate vambraces, plated boots, sheathed sword, sword at hip, azure gemstone",
+     "sentence": "An adult man, handsome and determined, stands with blonde hair in a high ponytail, chainmail under white plate armor trimmed azure, streamlined pauldrons, an azure tabard between long tassets, and a sheathed sword at his hip.",
+     "negative": "1girl, breasts, female, braid, short hair, helmet, coat, red eyes, red clothes, bare chest"
+    },
+    {
+     "slot": 5,
+     "label_ko": "펑크 가죽 사복",
+     "concept_ko": "덥수룩한 짧은 금발, 흰 후드 위 징 박힌 검은 가죽 재킷, 초록 체크 바지·사슬 벨트·겹친 은반지",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, blonde hair, shaggy short hair, green eyes, fair skin, slim, white hoodie, studded black leather jacket, green plaid trousers, chain belt, silver chain choker, ear piercings, silver earrings, layered rings, ring necklace, blue ribbon bracelet, leather wristbands, combat boots, star print, safety pins, fingerless gloves, black nail polish",
+     "sentence": "An adult man, handsome and bright-eyed, stands with shaggy short blonde hair, a white hoodie under a studded black leather jacket, green plaid trousers with a chain belt, stacked silver rings, a chain choker, and combat boots.",
+     "negative": "1girl, breasts, female, long hair, braid, armor, coat, red eyes, brown hair, bare chest"
+    },
+    {
+     "slot": 6,
+     "label_ko": "터빈 비행기사",
+     "concept_ko": "끝이 하늘색으로 물든 허리까지 긴 금발, 흰 장갑 비행 슈트에 금 통풍구 터빈 고리 어깨와 긴 하늘색 스카프",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, refined face, blonde hair, very long hair, gradient hair, azure hair tips, green eyes, fair skin, slim, toned male, white flight bodysuit, armored bodysuit, gold mechanical vents, turbine shoulder rings, brass shoulder mounts, long azure scarf, pearl white short coat, gold filigree, sapphire inlays, segmented gauntlets, armored boots, emblem belt",
+     "sentence": "An adult man, handsome and refined, stands with very long blonde hair fading to azure at the tips, a white armored flight bodysuit, gold-vented turbine rings fixed to his shoulders, a pearl white short coat, and a long azure scarf.",
+     "negative": "1girl, breasts, female, short hair, braid, ponytail, cape, helmet, red eyes, bare chest, halo"
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "name": "가웨인",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, adult",
+   "exposure_rule": "세이프(SPEC 4절): 오르비스 여성 원안처럼 가슴골·노출 없음, 부정에 cleavage",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "원안 여성판",
+     "concept_ko": "단정한 금발 단발의 다정한 장신 여기사, 묵직한 은 판금·넓은 어깨갑 위 청록 테 남색 서코트",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, gentle face, kind eyes, blonde hair, short hair, bob cut, parted bangs, blue eyes, tall female, broad shoulders, muscular female, silver plate armor, silver breastplate, silver pauldrons, navy surcoat, teal trim, tabard skirt, white gloves, silver greaves, polished steel, sheathed sword, sword at hip",
+     "sentence": "An adult woman, beautiful and kind-eyed, stands with short blonde hair in a neat bob, a navy surcoat trimmed teal over heavy silver plate armor with broad pauldrons, white gloves, and a sheathed sword at her hip.",
+     "negative": "1boy, male focus, beard, long hair, red eyes, slicked back hair, cleavage, slim, mask, earrings"
+    },
+    {
+     "slot": 2,
+     "label_ko": "원작풍 태양 기사",
+     "concept_ko": "옆으로 넘긴 짧은 금발 웨이브, 하늘색 슈트 위 은테 흰 갑주와 금빛 태양 문장, 흰 망토와 대검",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, beautiful, gentle face, blonde hair, short hair, wavy hair, side-swept bangs, blue eyes, tall female, broad shoulders, toned female, white armor, silver plate trim, pale blue bodysuit, white cape, gold sun emblem, embossed breastplate, armored skirt, silver gauntlets, white greaves, sheathed broadsword, gold hilt, blue gemstone, white tabard",
+     "sentence": "An adult woman, beautiful and gentle, stands with short wavy blonde hair swept to one side, a pale blue bodysuit under white armor with silver plate trim and a gold sun emblem, a white tabard, a white cape, and a sheathed broadsword.",
+     "negative": "1boy, male focus, beard, long hair, navy surcoat, red eyes, cleavage, helmet, dark clothes"
+    },
+    {
+     "slot": 3,
+     "label_ko": "연방 남색 대례복",
+     "concept_ko": "땋아 두른 왕관형 올림머리, 은 장식끈·견장의 바닥까지 닿는 남색 벨벳 그레이트코트와 청록 띠, 의장검",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, gentle face, blonde hair, braided updo, crown braid, blue eyes, tall female, broad shoulders, navy velvet greatcoat, floor-length coat, silver braiding, silver epaulettes, dark teal sash, high collar, silver buttons, white gloves, silver medals, sapphire earrings, pearl necklace, ornate scabbard, ceremonial sword, teal lining, brocade cuffs",
+     "sentence": "An adult woman, beautiful and gentle, stands with blonde hair in a braided crown updo, a floor-length navy velvet greatcoat with silver braiding and epaulettes, a dark teal sash across it, white gloves, and a ceremonial sword in an ornate scabbard.",
+     "negative": "1boy, male focus, beard, short hair, armor, cleavage, bare shoulders, red eyes, hat"
+    },
+    {
+     "slot": 4,
+     "label_ko": "태양 각인 전신갑",
+     "concept_ko": "짧은 포니테일, 사슬갑 위 금빛 태양을 새긴 그을린 강철 전신 판금·거대한 어깨갑·황금빛 휘장, 등의 대검",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, determined eyes, blonde hair, short ponytail, parted bangs, blue eyes, tall female, broad shoulders, muscular female, burnished steel armor, full plate armor, massive pauldrons, gold engraving, sun motif, golden yellow tabard, chainmail, plate gauntlets, armored greaves, greatsword on back, leather straps, gold rivets, belted waist",
+     "sentence": "An adult woman, beautiful and resolute, stands with blonde hair in a short ponytail, chainmail beneath burnished steel full plate with massive pauldrons and gold sun engravings, a golden yellow tabard, and a greatsword strapped across her back.",
+     "negative": "1boy, male focus, beard, long hair, cleavage, helmet, navy surcoat, cape, red eyes, slim"
+    },
+    {
+     "slot": 5,
+     "label_ko": "하운드투스 사복",
+     "concept_ko": "금발 픽시컷, 크림 터틀넥 위 오버사이즈 하운드투스 블레이저와 어깨에 걸친 카멜 코트, 겹친 금 장신구",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, gentle face, blonde hair, pixie cut, blue eyes, tall female, broad shoulders, toned female, houndstooth blazer, oversized blazer, cream turtleneck, high-waisted trousers, camel coat over shoulders, gold hoop earrings, ear cuffs, layered gold necklaces, pendant necklace, stacked rings, gold bangles, leather belt, gold buckle, loafers, silk scarf, sunburst brooch",
+     "sentence": "An adult woman, beautiful and warm-eyed, stands with a blonde pixie cut, a cream turtleneck under an oversized houndstooth blazer, high-waisted trousers with a gold buckle belt, a camel coat over her shoulders, and layered gold jewelry.",
+     "negative": "1boy, male focus, beard, long hair, armor, cleavage, miniskirt, sneakers, red eyes"
+    },
+    {
+     "slot": 6,
+     "label_ko": "광륜 프레임 성기사",
+     "concept_ko": "금빛 햇살 머리장식 아래 긴 웨이브 금발, 금 세공 흰 메카 갑주와 금빛 태양 수 놓은 흰 휘장, 등에 단 기계 고리",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, gentle face, blonde hair, very long hair, wavy hair, gold sunburst headpiece, blue eyes, tall female, broad shoulders, muscular female, white mecha armor, gold filigree, mechanical halo ring, back-mounted ring frame, gold sun embroidery, long white tabard, layered armor plates, topaz inlays, gold gorget, articulated gauntlets, gold greaves, ornate greatsword, cad core gem",
+     "sentence": "An adult woman, beautiful and serene, stands with very long wavy blonde hair under a gold sunburst headpiece, white mecha armor layered with gold filigree, a long white tabard embroidered with a gold sun, and a mechanical ring frame mounted on her back.",
+     "negative": "1boy, male focus, beard, short hair, cleavage, wings, navy surcoat, red eyes, helmet, dark clothes"
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "name": "랜슬롯",
+   "gender_prefix": "1girl, adult, mature female",
+   "original_gender_prefix": "1boy, male focus, adult",
+   "exposure_rule": "세이프(SPEC 4절): 오르비스 여성 원안처럼 가슴골·노출 없음, 부정에 cleavage, 슈트는 몸에 맞아도 노출 없음",
+   "designs": [
+    {
+     "slot": 1,
+     "label_ko": "원안 여성판",
+     "concept_ko": "단정한 짙은 보라 단발, 은판을 댄 흰 장갑 파일럿 슈트 위 은선 하이칼라 푸른 롱코트를 열어 입음",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, sharp eyes, dark purple hair, short hair, neat bangs, grey eyes, straight eyebrows, tall female, slim, toned female, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, belted waist, white boots, silver piping",
+     "sentence": "An adult woman, beautiful and sharp-eyed, stands with short dark purple hair and neat bangs, a white armored pilot bodysuit with silver plates and shoulder armor, under an open blue long overcoat with a high collar and silver lines.",
+     "negative": "1boy, male focus, beard, long hair, ponytail, black hair, helmet, red eyes, teal, cleavage, green"
+    },
+    {
+     "slot": 2,
+     "label_ko": "원작풍 호수 기사",
+     "concept_ko": "긴 웨이브 짙은 보라 머리, 검은 누비옷·짙은 보라 튜닉 위 은 기사 갑주와 남색 망토, 검은 칼집의 장검",
+     "source_like": true,
+     "tags": "1girl, adult, mature female, beautiful, calm face, dark purple hair, long hair, wavy hair, purple eyes, tall female, slim, silver knight armor, polished breastplate, dark violet tunic, black gambeson, dark navy cape, silver pauldrons, plate gauntlets, armored skirt, steel greaves, sheathed longsword, black scabbard, silver cape clasp, mail collar, dark leather belt",
+     "sentence": "An adult woman, beautiful and calm, stands with long wavy dark purple hair, a dark violet tunic over a black gambeson beneath silver knight armor with pauldrons and plate gauntlets, a dark navy cape, and a sheathed longsword.",
+     "negative": "1boy, male focus, beard, short hair, pilot suit, red eyes, helmet, cleavage, green, teal"
+    },
+    {
+     "slot": 3,
+     "label_ko": "연방 백색 예장",
+     "concept_ko": "은 핀 높은 포니테일, 남색 라펠·은 견장·장식끈의 흰 실크 연미 상의와 바닥까지 닿는 남색 주름 치마",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, sharp eyes, dark purple hair, long hair, high ponytail, silver hair clip, grey eyes, straight eyebrows, tall female, slim, white silk tailcoat, navy lapels, silver aiguillette, silver epaulettes, high collar, silver embroidery, navy pleated skirt, long skirt, white gloves, silver medals, sapphire brooch, silver chain, ceremonial sword, heeled boots",
+     "sentence": "An adult woman, beautiful and sharp-eyed, stands with long dark purple hair in a high ponytail, a white silk tailcoat with navy lapels, silver epaulettes and aiguillette, over a long navy pleated skirt, and a ceremonial sword at her side.",
+     "negative": "1boy, male focus, beard, short hair, armor, cleavage, teal, green, red eyes, bare shoulders"
+    },
+    {
+     "slot": 4,
+     "label_ko": "백기사 판금",
+     "concept_ko": "땋아 올린 쪽머리, 검은 슈트 위 은선을 새긴 유선형 흰 판금·각진 어깨갑·긴 허벅지갑, 흰 칼집의 장검",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, sharp eyes, dark purple hair, braided bun, sidelocks, grey eyes, straight eyebrows, tall female, slim, toned female, white plate armor, streamlined armor, silver line engraving, black bodysuit, angular pauldrons, long tassets, armored gauntlets, armored boots, sheathed longsword, white scabbard, sword at hip, chest emblem",
+     "sentence": "An adult woman, beautiful and sharp-eyed, stands with dark purple hair in a braided bun, a black bodysuit beneath streamlined white plate armor engraved with silver lines, angular pauldrons, long tassets, and a sheathed longsword in a white scabbard.",
+     "negative": "1boy, male focus, beard, coat, helmet, cleavage, teal, green, red eyes, loose hair"
+    },
+    {
+     "slot": 5,
+     "label_ko": "핀스트라이프 사복",
+     "concept_ko": "커튼 앞머리 긴 레이어드 보라 머리, 검은 터틀넥 위 코르셋 벨트로 조인 회색 핀스트라이프 블레이저와 은 사슬",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, cool face, dark purple hair, long hair, layered hair, curtain bangs, grey eyes, tall female, slim, oversized grey blazer, pinstripe pattern, black turtleneck, corset belt, wide-leg trousers, silver choker, layered chain necklaces, silver ear cuffs, multiple earrings, stacked rings, silver bracelets, chain shoulder bag, platform boots, black nail polish, eyeliner",
+     "sentence": "An adult woman, beautiful and cool, stands with long layered dark purple hair and curtain bangs, a black turtleneck under an oversized grey pinstripe blazer cinched by a corset belt, wide-leg trousers, layered silver chains, and platform boots.",
+     "negative": "1boy, male focus, beard, short hair, armor, cleavage, miniskirt, green, red eyes"
+    },
+    {
+     "slot": 6,
+     "label_ko": "기계팔 흑기사",
+     "concept_ko": "은빛 줄무늬가 든 아주 긴 보라 머리와 바이저 머리장식, 흰 하이넥 슈트·오른팔 흰 기계 갑주 위 보라 안감 검은 비대칭 코트",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, beautiful, sharp eyes, dark purple hair, very long hair, streaked hair, silver streaks, grey eyes, straight eyebrows, tall female, slim, black asymmetrical coat, violet lining, mechanical arm armor, white frame plating, visor headgear, silver linework, white high-neck bodysuit, layered belts, silver buckles, thigh boots, sword-shaped cad, long white sheath, chain ornaments",
+     "sentence": "An adult woman, beautiful and sharp-eyed, stands with very long dark purple hair streaked silver, a visor headgear above her brow, a white high-neck bodysuit, white mechanical armor on her right arm, and a black asymmetrical coat lined violet.",
+     "negative": "1boy, male focus, beard, short hair, hat, cleavage, teal, green, red eyes, blue clothes"
+    }
+   ]
+  }
+ ]
+}

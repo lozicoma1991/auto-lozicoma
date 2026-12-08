@@ -1,0 +1,403 @@
+{
+ "about": "작가가 모티브를 정한 새 인물 넷의 디자인 후보. 신작 세션이 옮겨 준 작가 말 31·32·34번: \"무색의 왕에 풀 프론탈. 회색이나... 제네럴 글라우카에.. 코토미네 키레이나..에미야 키리츠구를....?\" / \"백은에 쿠치키 바쿠야를 넣어볼까나...\" / \"1,2,3은 그대로 확정.\" 작가가 PC에 한 말: \"뽑아. 너는 이미지만. 설정은 저쪽에.\" 이름과 설정은 작가와 신작 세션 몫이고 분류 이름은 임시다. 1칸(원작풍)의 표식은 PC가 알고 있는 생김새를 적은 것이고, 이번에 원작 그림을 직접 열어 확인하지는 않았다. 부정은 비운다.",
+ "nearest_cast_ko": {
+  "백은왕후보": [
+   "1칸: 가장 가까운 것은 무색자리후보 6칸(검은 기모노에 옅은 회색 하오리, 짧게 묶은 검은 머리, 부채), 18번 후보 1칸(검은 기모노에 소매 없는 검은 겉옷의 백발 노인), 길버트(검은 긴 웨이브 머리·잿빛 눈·흰 제복). 이쪽은 묶지 않은 어깨 아래 생머리와 흰 통 머리 장식, 소매 없는 흰 하오리, 흰 목도리, 흰 토시, 허리의 칼로 갈린다.",
+   "2칸: 가장 가까운 것은 길버트(검은 긴 머리에 흰 긴 코트), 우르키오라(검은 중간 머리·흰 긴 코트·제모), 슈나이젤(흰 긴 코트·금발). 이쪽은 웨이브 없는 생머리에 흰 통 머리 장식, 흰 목도리, 코트 위 남색 띠에 꽂은 칼, 남색 안감으로 갈린다.",
+   "3칸: 가장 가까운 것은 18번 후보 7칸(낮게 묶은 긴 은발·흰 군례복·흰 망토의 노인), 18번 후보 3칸(남색 해군 대례복 노인), 아이젠(흰 군복·갈색 짧은 머리·안경), 녹자리후보 7칸(남색 긴 머리 낮은 묶음·장포·붓). 이쪽은 젊은 얼굴의 검은 낮은 묶음, 흰 상의에 남색 바지와 남색 망토, 허리의 칼로 갈린다.",
+   "4칸: 가장 가까운 것은 무색자리후보 2칸(반만 묶은 긴 흰 직모·외알 안경·은회색 연미복), 18번 후보 7칸(묶은 긴 은발 노인·흰 군례복), 제리에(백금발 바닥 길이의 여성 엘프). 이쪽은 묶지 않고 허리까지 내린 은백 머리, 검은 높은 깃 긴 코트, 흰 목도리, 허리의 칼로 갈린다.",
+   "5칸: 가장 가까운 것은 무색자리후보 6칸(검은 기모노·옅은 회색 하오리·짧게 묶은 머리·부채)이고 옷의 꼴이 비슷하다. 타츠야(짧은 검은 머리·검은 군복)도 머리색이 같다. 이쪽은 묶지 않은 턱선 길이 머리와 은 귀걸이 하나, 남색 기모노와 청록 오비, 잿빛 눈, 부채 대신 허리의 칼로 갈린다.",
+   "6칸: 가장 가까운 것은 무색자리후보 3칸(회색 쓰리피스·흰 스카프·어깨에 걸친 검은 코트·검푸른 올백 짧은 머리·서류첩)이고 옷 구성이 닮았다. 길버트(검은 긴 머리·흰 코트)도 가깝다. 이쪽은 낮게 묶어 등 뒤로 내린 긴 검은 생머리, 걸친 코트가 흰색, 남색 넥타이, 손에 든 것 없음으로 갈린다.",
+   "7칸: 가장 가까운 것은 미유키(검은 긴 생머리·일자 앞머리·눈꽃 장식·흰 군복)와 시즈카(검은 긴 머리 한 줄 땋기·흰 예복). 이쪽은 땋지 않은 머리와 흰 통 머리 장식, 옆이 트인 검은 기모노, 소매 없는 흰 하오리, 흰 목도리, 허리의 칼로 갈린다.",
+   "8칸: 가장 가까운 것은 미유키(검은 긴 머리·흰 상의·검은 스타킹), 녹자리후보 1칸(적동색 높은 포니테일·짧은 재킷과 주름치마·큰 붓), 녹자리후보 4칸(검은 단발·제독 코트·허벅지 부츠). 이쪽은 검은 높은 포니테일을 흰 통 장식으로 묶었고, 옆트임 은백 코트 드레스, 흰 목도리, 허리의 칼로 갈린다."
+  ],
+  "회색왕후보": [
+   "1칸: 가장 가까운 것은 타츠야(짧은 검은 머리·검은 군복 재킷·장화)와 무색 자리 3칸(검푸른 올백·회색 쓰리피스·어깨에 걸친 검은 코트·서류첩). 이쪽은 뻗치고 헝클어진 머리, 군복이 아닌 검은 정장과 검은 넥타이, 소매를 꿰어 앞을 연 무릎 아래 길이의 짙은 잿빛 코트, 빈손으로 갈린다.",
+   "2칸: 가장 가까운 것은 무색 자리 1칸(잿빛 짧은 머리·숯빛 조끼·검은 셔츠·한 손 장갑)과 5칸(숯빛 쓰리피스·청록 넥타이·장우산). 이쪽은 검은 뻗친 머리, 밝은 잿빛 긴 코트, 남색 조끼와 느슨한 검은 넥타이, 두 손 모두 검은 장갑으로 갈린다.",
+   "3칸: 가장 가까운 것은 타츠야(검은 군복 재킷), 18번 후보 3칸(남색 더블 대례복의 백발 노인·견장·흰 장갑), 녹 자리 4칸(제모를 쓰고 코트를 어깨에 걸친 여성 제독). 이쪽은 견장·모자·띠가 없는 무릎 아래 길이의 여민 외투, 세운 깃, 잿빛 목도리, 옆을 짧게 친 검은 머리로 갈린다. 렌과는 머리색(검정)·검은 눈·남색 긴 외투로 갈린다.",
+   "4칸: 가장 가까운 것은 무색 자리 6칸(검은 기모노·옅은 회색 하오리·짧게 묶은 머리·부채)과 18번 후보 1칸(검은 기모노의 백발 노인). 이쪽은 색이 반대(잿빛 기모노에 검은 겉옷)이고 어깨 망토가 달린 소매 없는 외투, 뻗친 짧은 머리, 빈손으로 갈린다.",
+   "5칸: 가장 가까운 것은 무색 자리 3칸(검푸른 올백·긴 검은 코트), 아우렐리우스(뒤로 넘긴 뻗친 금발), 녹 자리 6칸(공구 벨트). 이쪽은 검은 머리에 검은 터틀넥, 회색 장비 조끼, 허리의 가죽 주머니, 끈 묶는 장화, 소매의 청록 완장이고 넥타이·갑옷·고글이 없어 갈린다.",
+   "6칸: 가장 가까운 것은 무색 자리 6칸(가운데 가르마의 검은 머리를 짧게 묶음·기모노·부채)과 길버트(검은 긴 웨이브·흰 제복). 머리 묶음이 무색 6칸과 같은 계열이라 가깝다. 이쪽은 눈 사이로 내려온 뻗친 앞머리, 후드를 내린 잿빛 망토 코트, 검은 높은 깃 윗옷, 청록 브로치, 빈손으로 갈린다.",
+   "7칸: 가장 가까운 것은 타츠야 역전판(턱선 검은 단발·검은 군복)과 녹 자리 4칸(긴 옆머리의 검은 단발·붉은 눈·제모·타이트 스커트·허벅지 부츠). 이쪽은 귀가 드러나는 뻗친 짧은 머리, 검은 눈, 흰 셔츠와 검은 넥타이, 긴 정장 바지와 하이힐, 짙은 잿빛 긴 코트이고 모자가 없어 갈린다.",
+   "8칸: 가장 가까운 것은 무색 자리 7칸(은회색 단발·회색 조끼·회색 타이트 스커트·검은 스타킹·서류판)과 미유키(검은 긴 생머리·검은 스타킹·흰 군복). 이쪽은 어깨 길이의 헝클어진 검은 머리, 밝은 잿빛 긴 코트, 검은 조끼와 검은 스커트, 느슨한 검은 넥타이, 굽 낮은 장화, 빈손으로 갈린다."
+  ],
+  "무색왕후보": [
+   "1칸: 가장 가까운 것은 크루제(어깨에 닿는 풍성한 금발 웨이브, 얼굴 위쪽 흰 가면, 흰 제복)와 아우렐리우스(뒤로 넘긴 짧은 금발, 진홍 망토), 옷으로는 코넬리아(짙은 붉은 군복 재킷과 금 장식). 갈리는 곳은 목덜미에서 끝나는 짧은 올백, 흰색이 아닌 진홍 군복 상하와 넓게 퍼지는 소매, 갑옷과 망토가 없는 점이다. 가면 자체는 크루제와 거의 같은 꼴이라 머리와 옷으로만 갈린다.",
+   "2칸: 가장 가까운 것은 크루제(금발과 가면)와 타츠야(검은 군복 재킷, 검은 바지와 장화). 크루제와는 검은 옷, 짧은 올백, 은 자수의 넓은 소매로, 타츠야와는 금발, 가면, 흰 장갑, 무릎 길이 윗옷과 은 자수로 갈린다. 1칸과는 색만이 아니라 윗옷 길이와 허리띠로도 갈리게 했다.",
+   "3칸: 가장 가까운 것은 아우렐리우스(뒤로 넘긴 짧은 금발, 붉은 눈, 금 갑옷), 슈나이젤(금발, 흰 목 장식과 흰 장갑, 흰 코트), 가웨인(짧은 금발, 푸른 눈, 은 갑옷). 갈리는 곳은 이마 가운데 흉터, 옅은 푸른 눈, 이마 옆으로 내려온 한 가닥, 갑옷이나 보라·흰 코트 없이 높은 깃의 검은 긴 코트다.",
+   "4칸: 가장 가까운 것은 18번 후보 3칸·8칸(남색 해군 군례복, 청록 띠, 흰 장갑), 가웨인(오르비스의 짧은 금발, 남색 겉옷), 크루제(가면), 18번 후보 7칸(한쪽 어깨의 흰 망토). 갈리는 곳은 젊은 얼굴에 눈만 가리는 가는 은 가면, 수염과 백발이 없는 점, 갑옷 없는 군례복, 흰 제복이 아닌 남색이다. 가웨인의 가른 앞머리와 겹치지 않게 앞머리 없이 뒤로 넘겼다. 이마가 드러나지만 흉터는 적지 않았다(가면 벗은 칸에서만 보이게).",
+   "5칸: 가장 가까운 것은 크루제(금발과 가면), 18번 후보 2칸(은회색 긴 겉옷과 지팡이), 바론(발목까지 오는 어두운 긴 옷). 갈리는 곳은 두 어깨를 감싸는 잿빛 망토의 큰 윤곽, 그 안의 검은 정장·흰 셔츠·검은 넥타이, 지팡이 없는 빈손, 짧은 금발 올백이다.",
+   "6칸: 가장 가까운 것은 18번 후보 7칸(뒤로 넘겨 낮게 묶은 긴 은발, 흰 군례복), 길버트(검은 긴 웨이브를 어깨 앞으로, 흰 제복), 크루제(금발과 가면). 갈리는 곳은 젊은 금발, 등 뒤로만 내린 묶은 머리, 가면, 검은 연미복과 흰 조끼·흰 나비넥타이다. 정면에서는 묶은 머리가 잘 안 보일 수 있다.",
+   "7칸: 가장 가까운 것은 코넬리아(짙은 붉은 군복 재킷과 금 장식, 자홍 긴 생머리, 흰 망토, 흰 바지)와 아서(땋아 올린 금발, 푸른 코트와 은 흉갑). 갈리는 곳은 앞머리 없이 높이 묶은 금발 포니테일(땋지 않음), 가면, 한쪽 옆이 트인 진홍 긴 치마, 망토와 갑옷이 없는 점이다.",
+   "8칸: 가장 가까운 것은 크루제(금발 웨이브와 가면), 미유키(군복 윗옷과 치마, 검은 스타킹), 아글라이아(금발 여성). 갈리는 곳은 여성 체형, 한쪽 어깨 앞으로만 모아 내린 머리, 은 자수의 검은 군복 드레스와 회색 망토의 흑백 배색이다. 8칸 가운데 크루제와 머리가 가장 가깝다(웨이브+가면)."
+  ],
+  "갑주장군후보": [
+   "1칸: 가장 가까운 것은 무색자리후보 6칸(가운데 가르마 검은 머리·검은 기모노)과 바론(검은 긴 로브), 머리색으로는 아이젠(갈색 짧은 웨이브·네모 안경·흰 군복). 갈리는 곳은 묶지 않은 목덜미 길이 갈색 웨이브, 안경 없는 얼굴, 다부진 체격, 높은 깃의 발목 길이 사제복과 금 십자 목걸이. 길버트 원안 그림에 십자가 목걸이가 잘못 붙어 나온 적이 있으나 그쪽은 검은 긴 웨이브에 흰 제복이다.",
+   "2칸: 가장 가까운 것은 가웨인(은 흉갑·견갑에 남색 서코트, 금발 짧은 머리)과 아서(푸른 코트 위 은 흉갑). 갈리는 곳은 검은 사제복 위에 오른쪽 어깨·팔·가슴 절반만 덮은 한쪽 갑주, 갈색 가운데 가르마 웨이브, 금 십자 목걸이, 허리에 칼 없음.",
+   "3칸: 가장 가까운 것은 아우렐리우스(황금 전신 갑주·진홍 망토·금발 올백)와 가웨인(은 갑주·허리의 칼). 갈리는 곳은 은빛, 어깨 망토 없이 허리 뒤에만 늘어진 찢긴 진홍 자락, 낮게 묶어 어깨 앞으로 넘긴 갈색 웨이브, 칼 없음. 길버트(어깨 앞으로 넘긴 검은 긴 웨이브)와는 머리색과 갑주로 갈린다. 주의: waist cape·red cape 태그가 어깨 망토로 번질 수 있어 문장에 허리 뒤라고 적었다.",
+   "4칸: 가장 가까운 것은 랜슬롯(흰 파일럿 슈트에 은 장갑판·푸른 코트, 짙은 보라 짧은 머리)과 크루제(흰 가면). 갈리는 곳은 이음매 없는 몸에 붙는 은빛 갑주, 검은 망토, 옆구리에 낀 뿔 볏 투구, 한쪽으로 쓸어 넘긴 갈색 웨이브와 드러난 얼굴. 주의: horned helmet 태그가 머리에 뿔이나 쓴 투구로 나오면 그 태그만 뺀다.",
+   "5칸: 가장 가까운 것은 레오니다스(금장 검은 흉갑·붉은 산발과 수염·털 달린 붉은 망토). 갈리는 곳은 수염 없는 얼굴, 뒤로 넘긴 짙은 갈색 머리, 망토 없이 온몸을 덮는 매끈한 검은 갑주, 갑주 아래 무릎까지 오는 검은 사제복 자락과 진홍 띠. 뒤로 넘긴 머리는 18번 후보 8칸(반백 올백·수염·남색 군복)과도 닿지만 색·수염·갑주가 다르다.",
+   "6칸: 가장 가까운 것은 아이젠(갈색 머리·안경·금 견식의 흰 군복)과 타츠야(짧은 검은 머리·검은 군복 재킷), 무색자리후보 3칸(어깨에 걸친 검은 코트). 갈리는 곳은 안경 없음, 어깨 길이 갈색 웨이브를 반만 묶은 머리, 진홍 안감의 검은 긴 코트, 왼팔 팔꿈치까지의 은빛 갑주, 금 십자 목걸이. 무색자리후보 2칸(반만 묶은 긴 흰 직모·연미복)과는 머리색과 길이로 갈린다.",
+   "7칸: 가장 가까운 것은 헤르타(연갈색 긴 직모·마녀 모자·흑백 드레스)와 무색자리후보 8칸(낮은 쪽머리·옆트임 검은 이브닝 드레스·흰 긴 장갑). 갈리는 곳은 모자 없이 풀어 내린 갈색 긴 웨이브, 높은 깃 긴소매의 사제복 드레스, 오른쪽 어깨·팔의 은빛 갑주, 금 십자 목걸이.",
+   "8칸: 가장 가까운 것은 아서(땋아 올린 금발·푸른 코트·은 흉갑과 건틀릿)와 녹자리후보 1칸(적동색 높은 포니테일·둥근 안경·큰 붓), 코넬리아(자홍 긴 직모·붉은 군복·흰 망토). 갈리는 곳은 갈색 웨이브 높은 포니테일, 코트 없이 온몸을 덮는 몸선 맞춤 은빛 겹판 갑주, 허리 뒤의 찢긴 진홍 자락, 빈손."
+  ]
+ },
+ "characters": [
+  {
+   "index": 25,
+   "base_index": 18,
+   "name": "백은왕후보",
+   "title_ko": "백은 자리 새 인물 후보 (쿠치키 뱌쿠야 모티브)",
+   "gender_prefix": "1boy",
+   "designs": [
+    {
+     "slot": 1,
+     "gender_prefix": "1boy",
+     "label_ko": "원작풍 검은 옷·흰 겉옷",
+     "concept_ko": "원작 표식 그대로다. 어깨 아래까지 오는 검은 생머리에 머리 위와 한쪽 옆머리의 흰 통 머리 장식, 잿빛 눈. 검은 기모노와 검은 하카마 위에 소매 없는 흰 하오리, 목에 긴 흰 비단 목도리, 손등을 덮는 흰 토시, 왼쪽 허리에 칼집에 든 칼 한 자루. 두 손은 비어 있다.",
+     "source_like": true,
+     "tags": "1boy, adult, mature male, male focus, black hair, long hair, straight hair, hair ornament, hair tubes, grey eyes, tall male, slender, handsome, japanese clothes, black kimono, wide sleeves, black hakama, hakama, white haori, haori, sleeveless coat, white scarf, long scarf, fingerless gloves, white gloves, katana, sheathed, scabbard",
+     "sentence": "A tall, slender, handsome adult man with straight black hair falling past his shoulders, white tube-shaped hair clasps set on top of his head and around one side lock, stands facing the viewer against a white background, arms at his sides and mouth closed, cold grey eyes. He wears a black kimono and black hakama under a sleeveless white haori that leaves the wide black sleeves showing, a long white silk scarf wound around his neck, white fingerless gloves covering the backs of his hands, and one sheathed katana at his left hip, both hands empty, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 2,
+     "gender_prefix": "1boy",
+     "label_ko": "은백 예복 코트·남색 안감",
+     "concept_ko": "1칸과 같은 머리와 흰 통 머리 장식, 흰 비단 목도리. 검은 옷 대신 은백색 높은 깃의 긴 예복 코트에 은 테두리 장식과 남색 안감, 흰 바지와 검은 장화. 코트 위에 맨 남색 띠에 칼집에 든 칼을 꽂았고 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, black hair, long hair, straight hair, hair ornament, hair tubes, grey eyes, tall male, slender, handsome, white coat, long coat, high collar, silver trim, navy blue lining, white pants, black boots, navy blue sash, white scarf, long scarf, katana, sheathed, scabbard",
+     "sentence": "A tall, slender, handsome adult man with straight black hair falling past his shoulders, white tube-shaped hair clasps set on top of his head and around one side lock, stands facing the viewer against a white background, arms at his sides and mouth closed, cold grey eyes. He wears a long silver-white formal coat with a high collar, silver trim and navy blue lining showing at the hem, white trousers, black boots, a long white silk scarf around his neck, and one sheathed katana tucked through a navy blue sash at his left hip, both hands empty, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 3,
+     "gender_prefix": "1boy",
+     "label_ko": "해군 정복·남색 망토",
+     "concept_ko": "긴 검은 생머리를 목덜미에서 낮게 하나로 묶고 흰 통 장식 하나로 잡았다. 은 단추와 은 견장의 흰 해군 정복 긴 상의에 남색 바지와 검은 장화, 어깨 뒤로 내린 남색 망토, 흰 장갑, 허리띠에 찬 칼집에 든 칼. 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, black hair, long hair, straight hair, low ponytail, swept bangs, hair ornament, grey eyes, tall male, broad shoulders, handsome, military uniform, naval uniform, white jacket, high collar, long sleeves, silver buttons, epaulettes, navy blue pants, navy blue cape, cape, white gloves, black boots, belt, katana, sheathed, scabbard",
+     "sentence": "A tall, broad-shouldered, handsome adult man with long straight black hair tied low at the nape by one white tube-shaped clasp, the bangs swept to one side, stands upright facing the viewer against a white background, arms at his sides and mouth closed, stern grey eyes. He wears a white naval officer's tunic reaching mid-thigh with a high collar, silver buttons and silver epaulettes, navy blue trousers, black boots and white gloves, a navy blue cape hanging from his shoulders behind him, and one sheathed katana on a belt at his left hip, both hands empty, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 4,
+     "gender_prefix": "1boy",
+     "label_ko": "은발·검은 긴 코트",
+     "concept_ko": "자리 색을 머리에 올린 변주다. 허리까지 곧게 풀어 내린 은백색 머리(가운데 가르마, 머리 장식 없음)와 잿빛 눈. 은 단추 두 줄의 검은 높은 깃 긴 코트, 검은 바지와 장화, 한쪽 끝을 가슴 앞으로 내린 흰 비단 목도리. 허리띠의 칼은 방향 글에 없어 검객 표식으로 더했다. 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, silver hair, white hair, very long hair, straight hair, parted bangs, grey eyes, tall male, slender, handsome, pale skin, black coat, long coat, high collar, double-breasted, silver buttons, black pants, black boots, white scarf, long scarf, belt, katana, sheathed, scabbard",
+     "sentence": "A tall, slender, handsome adult man with pale skin and very long straight silver-white hair falling loose to his waist, the bangs parted in the middle, stands facing the viewer against a white background, arms at his sides and mouth closed, cool grey eyes. He wears an ankle-length black coat with a high collar, closed down the front by two rows of silver buttons, black trousers and black boots, a long white silk scarf around his neck with one end down his chest, and one sheathed katana on a belt at his left hip, both hands empty, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 5,
+     "gender_prefix": "1boy",
+     "label_ko": "짧은 머리·남색 기모노",
+     "concept_ko": "턱선 길이의 검은 생머리를 옆 가르마로 타 한쪽 귀 뒤로 넘겼고, 머리 장식 없이 그 귀에 은 귀걸이 하나. 남색 기모노에 좁은 짙은 청록 오비, 그 위에 은회색 하오리, 흰 버선과 조리. 오비에 칼집에 든 칼을 꽂았고 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, black hair, short hair, straight hair, hair behind ear, grey eyes, single earring, tall male, slender, handsome, japanese clothes, navy blue kimono, obi, dark teal sash, grey haori, haori, wide sleeves, white tabi, zouri, katana, sheathed, scabbard",
+     "sentence": "A tall, slender, handsome adult man with straight black hair cut at chin length, parted to one side and tucked behind one ear to show a single small silver earring, stands facing the viewer against a white background, arms at his sides and mouth closed, cold grey eyes. He wears a navy blue kimono with a white under-collar and a narrow dark teal obi, a silver-grey haori with wide sleeves open over it, white tabi and black zori sandals, and one sheathed katana tucked through the obi at his left hip, both hands empty, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 6,
+     "gender_prefix": "1boy",
+     "label_ko": "양복 귀공자·흰 코트",
+     "concept_ko": "긴 검은 생머리를 목덜미에서 낮게 묶어 등 뒤로 내리고 긴 옆머리를 얼굴 옆에 남겼다. 은회색 쓰리피스에 흰 셔츠, 남색 넥타이와 은 넥타이핀, 소매를 비운 채 어깨에 걸친 흰 긴 코트, 목에 느슨히 건 흰 머플러, 검은 구두. 칼은 없고 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, black hair, long hair, straight hair, low ponytail, sidelocks, grey eyes, tall male, slender, handsome, grey suit, three-piece suit, grey vest, white shirt, navy blue necktie, tie clip, grey pants, white coat, long coat, coat on shoulders, white scarf, black footwear, leather shoes",
+     "sentence": "A tall, slender, handsome adult man with long straight black hair tied low at the nape and hanging down his back, long side locks beside his face, stands facing the viewer against a white background, arms at his sides and mouth closed, cool grey eyes. He wears a silver-grey three-piece suit with a white shirt, a navy blue necktie and a small silver tie pin, a long white overcoat draped over his shoulders with the sleeves hanging empty, a white scarf hanging loose around his neck, and black leather shoes, both hands empty, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 7,
+     "gender_prefix": "1girl",
+     "label_ko": "여성판 원작풍 옆트임",
+     "concept_ko": "같은 표식을 성인 여성의 몸에 옮겼다. 허리까지 오는 검은 생머리에 머리 위와 한쪽 옆머리의 흰 통 머리 장식, 잿빛 눈. 깃을 여민 검은 기모노는 한쪽 옆이 트여 맨다리가 보이고, 은회색 오비, 소매 없는 흰 하오리, 긴 흰 목도리, 손등을 덮는 흰 토시, 흰 버선과 조리, 왼쪽 허리에 칼집에 든 칼. 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, black hair, long hair, straight hair, hair ornament, hair tubes, grey eyes, tall female, slender, long legs, japanese clothes, black kimono, long sleeves, wide sleeves, side slit, bare legs, obi, grey sash, white haori, haori, sleeveless coat, white scarf, long scarf, fingerless gloves, white gloves, white tabi, zouri, katana, sheathed, scabbard",
+     "sentence": "A tall, beautiful adult woman with straight black hair falling to her waist, white tube-shaped hair clasps set on top of her head and around one side lock, stands facing the viewer against a white background, arms at her sides and mouth closed, cold grey eyes. She wears a black kimono closed at the collar and slit up one side to show one bare leg, a silver-grey obi, a sleeveless white haori, a long white scarf around her neck, white fingerless gloves, white tabi and sandals, and one sheathed katana at her left hip, both hands empty, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 8,
+     "gender_prefix": "1girl",
+     "label_ko": "여성판 은백 코트 드레스",
+     "concept_ko": "긴 검은 생머리를 흰 통 장식 하나로 높이 올려 묶은 포니테일, 잿빛 눈. 몸에 맞는 은백색 높은 깃 코트 드레스에 은 단추, 긴 자락의 한쪽 옆트임으로 남색 안감과 검은 스타킹 다리가 보이고, 무릎까지 오는 검은 긴 장화, 긴 흰 비단 목도리. 허리띠의 칼은 방향 글에 없어 검객 표식으로 더했다. 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, black hair, long hair, straight hair, high ponytail, hair ornament, grey eyes, tall female, slender, long legs, white dress, coat dress, long dress, high collar, long sleeves, silver buttons, side slit, navy blue lining, black pantyhose, knee boots, black boots, white scarf, long scarf, belt, katana, sheathed, scabbard",
+     "sentence": "A tall, slender, beautiful adult woman with long straight black hair tied in a high ponytail by one white tube-shaped clasp, stands facing the viewer against a white background, arms at her sides and mouth closed, cool grey eyes. She wears a fitted silver-white coat dress with a high collar and silver buttons, its long hem slit high on one side to show navy blue lining and a leg in black pantyhose, black knee-high boots, a long white silk scarf around her neck, and one sheathed katana on a belt at her left hip, both hands empty, soft even light.",
+     "negative": ""
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "base_index": 18,
+   "name": "회색왕후보",
+   "title_ko": "회색 자리 새 인물 후보 (에미야 키리츠구 모티브)",
+   "gender_prefix": "1boy",
+   "designs": [
+    {
+     "slot": 1,
+     "gender_prefix": "1boy",
+     "label_ko": "원작풍 검은 정장",
+     "concept_ko": "원작 표식 그대로: 뻗치고 헝클어진 짧은 검은 머리와 검은 눈, 흰 셔츠에 검은 넥타이와 검은 정장. 그 위에 무릎 아래까지 오는 거의 검은 짙은 잿빛 긴 코트를 앞을 열어 입었고 두 손은 비어 있다.",
+     "source_like": true,
+     "tags": "1boy, adult, mature male, male focus, black hair, short hair, spiked hair, messy hair, black eyes, expressionless, tall male, toned male, white shirt, collared shirt, black necktie, black suit, black jacket, suit jacket, black pants, dark grey coat, overcoat, long coat, open coat, black footwear, shoes",
+     "sentence": "A tall, lean adult man of about thirty with short black hair in messy, spiky tufts stands facing the viewer against a white background, arms at his sides with both hands empty and mouth closed, calm, detached black eyes in a handsome clean-shaven face. He wears a black two-piece suit over a white collared shirt with a plain black necktie, and over the suit a long dark charcoal-grey overcoat, a shade lighter than the black jacket, left open in front and falling below his knees, with plain black leather shoes, soft even light on the layered dark cloth.",
+     "negative": ""
+    },
+    {
+     "slot": 2,
+     "gender_prefix": "1boy",
+     "label_ko": "밝은 잿빛 코트·남색 조끼",
+     "concept_ko": "같은 뻗친 짧은 검은 머리. 밝은 잿빛 긴 코트를 열어 입고 안은 남색 조끼와 흰 셔츠, 윗단추를 풀고 느슨하게 맨 검은 넥타이, 남색 바지. 두 손에 검은 가죽 장갑을 꼈고 든 것은 없다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, black hair, short hair, spiked hair, messy hair, black eyes, expressionless, tall male, toned male, light grey coat, long coat, open coat, navy blue vest, waistcoat, white shirt, collared shirt, black necktie, loose necktie, navy blue pants, black gloves, leather gloves, black footwear, shoes",
+     "sentence": "A tall, lean adult man of about thirty with short black hair in messy, spiky tufts stands facing the viewer against a white background, arms at his sides and mouth closed, calm, detached black eyes in a handsome clean-shaven face. He wears a long light ash-grey coat left open in front and falling below his knees, over a navy blue waistcoat, a white collared shirt with its top button undone and a black necktie knotted loosely below the collar, navy blue trousers and black leather shoes, snug black leather gloves on both empty hands, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 3,
+     "gender_prefix": "1boy",
+     "label_ko": "남색 해군 외투·목도리",
+     "concept_ko": "옆을 짧게 치고 윗머리만 짧게 뻗친 검은 머리. 깃을 세운 남색 더블 단추 긴 외투를 은 단추로 여며 입고 잿빛 목도리를 둘렀다. 군모와 견장은 없고 남색 바지에 검은 긴 장화, 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, black hair, very short hair, spiked hair, undercut, black eyes, expressionless, tall male, toned male, navy blue coat, overcoat, long coat, double-breasted, popped collar, silver buttons, grey scarf, navy blue pants, black boots, knee boots",
+     "sentence": "A tall, lean adult man of about thirty with black hair cropped close at the sides with short spiky tufts on top stands facing the viewer against a white background, arms at his sides with both hands empty and mouth closed, calm, detached black eyes in a handsome clean-shaven face. He wears a long double-breasted navy blue naval overcoat buttoned closed with two rows of silver buttons, its wide collar turned up, and an ash-grey wool scarf wrapped around his neck with one end hanging down the front, navy blue trousers tucked into polished black knee boots, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 4,
+     "gender_prefix": "1boy",
+     "label_ko": "잿빛 기모노·망토 외투",
+     "concept_ko": "같은 뻗친 짧은 검은 머리. 흰 속깃이 보이는 잿빛 기모노에 남색 오비를 매고, 어깨에 팔꿈치 길이 망토가 달린 소매 없는 검은 긴 외투를 열어 걸쳤다. 흰 버선과 검은 끈 조리, 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, black hair, short hair, spiked hair, messy hair, black eyes, expressionless, tall male, toned male, japanese clothes, grey kimono, navy blue obi, obi, black coat, long coat, sleeveless coat, open coat, capelet, black capelet, white tabi, tabi, zouri, sandals",
+     "sentence": "A tall, lean adult man of about thirty with short black hair in messy, spiky tufts stands facing the viewer against a white background, arms at his sides with both hands empty and mouth closed, calm, detached black eyes in a handsome clean-shaven face. He wears an ash-grey kimono with a white under-collar and a narrow navy blue obi, and over it a long black sleeveless overcoat with an elbow-length cape attached at the shoulders, left open in front, white tabi socks and black-strapped zori sandals, soft even light on the grey and black cloth.",
+     "negative": ""
+    },
+    {
+     "slot": 5,
+     "gender_prefix": "1boy",
+     "label_ko": "현장 차림 터틀넥·조끼",
+     "concept_ko": "이마를 드러내 뒤로 넘긴 짧은 검은 머리(끝이 뻗침). 검은 터틀넥 위에 회색 장비 조끼, 잿빛 긴 코트를 열어 입고 한쪽 소매에 짙은 청록 완장, 갈색 가죽 허리띠에 작은 가죽 주머니들, 짙은 회색 바지와 끈 묶는 검은 장화. 총과 권총집은 없고 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, black hair, short hair, spiked hair, hair slicked back, forehead, black eyes, expressionless, tall male, toned male, black sweater, turtleneck, grey vest, grey coat, long coat, open coat, teal armband, armband, brown belt, belt pouch, pouch, grey pants, black boots, lace-up boots, cross-laced footwear",
+     "sentence": "A tall, lean adult man of about thirty with short black hair pushed back from his forehead in loose spiky strands stands facing the viewer against a white background, arms at his sides with both hands empty and mouth closed, calm, detached black eyes in a handsome clean-shaven face. He wears a black turtleneck under a slate-grey utility vest with flat pockets, a long ash-grey coat left open and falling below his knees with a dark teal armband on one sleeve, a brown leather belt hung with small leather pouches, dark grey trousers and black lace-up boots, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 6,
+     "gender_prefix": "1boy",
+     "label_ko": "묶은 머리·후드 망토",
+     "concept_ko": "검은 머리를 목덜미에서 짧게 묶고 뻗친 앞머리를 이마에 내렸다. 후드를 등 뒤로 내린 잿빛 긴 망토 코트를 목의 짙은 청록 브로치로 여미고 아래는 열었으며, 안은 검은 높은 깃 윗옷과 은회색 허리띠, 검은 바지와 장화. 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, black hair, medium hair, low ponytail, short ponytail, messy hair, hair between eyes, black eyes, expressionless, tall male, toned male, grey coat, hooded coat, hood down, long coat, open coat, cloak, teal brooch, brooch, black shirt, high collar, grey belt, black pants, black boots",
+     "sentence": "A tall, lean adult man of about thirty with black hair tied back into a short ponytail at his nape, spiky bangs falling over his brow, stands facing the viewer against a white background, arms at his sides with both hands empty and mouth closed, calm, detached black eyes in a handsome clean-shaven face. He wears an ash-grey hooded cloak-coat reaching his shins, its hood lying flat behind his shoulders, fastened at the throat by a dark teal brooch and hanging open below it, over a black high-collared top, a silver-grey belt, black trousers and black boots, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 7,
+     "gender_prefix": "1girl",
+     "label_ko": "여성판 원작풍 정장",
+     "concept_ko": "뻗치고 헝클어진 짧은 검은 머리와 검은 눈의 성인 여성. 흰 셔츠에 검은 넥타이, 다리선을 따라 붙는 허리 높은 검은 정장 바지와 검은 하이힐, 그 위에 거의 검은 짙은 잿빛 긴 코트를 열어 입었다. 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, black hair, short hair, spiked hair, messy hair, black eyes, long eyelashes, expressionless, tall female, slender, long legs, white shirt, collared shirt, shirt tucked in, black necktie, black pants, high-waist pants, tight pants, dark grey coat, overcoat, long coat, open coat, high heels, black footwear",
+     "sentence": "A tall, slender, long-legged adult woman of about thirty with short black hair in messy, spiky tufts stands facing the viewer against a white background, arms at her sides with both hands empty and mouth closed, calm, detached black eyes under long lashes in a beautiful face. She wears a white collared shirt and plain black necktie, the shirt tucked into high-waisted slim black suit trousers that follow the line of her legs, black high-heeled shoes, and a long dark charcoal-grey overcoat left open and falling below her knees, soft even light on the white shirt and dark cloth.",
+     "negative": ""
+    },
+    {
+     "slot": 8,
+     "gender_prefix": "1girl",
+     "label_ko": "여성판 잿빛 코트",
+     "concept_ko": "끝이 바깥으로 뻗친 어깨 길이의 헝클어진 검은 머리와 검은 눈의 성인 여성. 밝은 잿빛 긴 코트를 열어 입고 안은 몸에 맞는 검은 조끼와 흰 셔츠, 느슨하게 맨 검은 넥타이, 허벅지 중간 길이의 검은 타이트 스커트, 비치지 않는 검은 스타킹, 굽 낮은 검은 장화. 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, black hair, medium hair, messy hair, flipped hair, black eyes, long eyelashes, expressionless, tall female, slender, long legs, light grey coat, long coat, open coat, black vest, waistcoat, white shirt, collared shirt, black necktie, loose necktie, black skirt, pencil skirt, miniskirt, black pantyhose, black boots, ankle boots",
+     "sentence": "A tall, slender, long-legged adult woman in her late twenties with shoulder-length black hair, tousled with its ends flipping outward, stands facing the viewer against a white background, arms at her sides with both hands empty and mouth closed, calm, detached black eyes under long lashes in a beautiful face. She wears a long light ash-grey coat left open and falling below her knees, over a fitted black waistcoat, a white collared shirt with a loosely knotted black necktie, a short black tight skirt ending at mid-thigh, opaque black pantyhose and low-heeled black ankle boots, soft even light.",
+     "negative": ""
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "base_index": 18,
+   "name": "무색왕후보",
+   "title_ko": "무색 자리 새 인물 후보 (풀 프론탈 모티브)",
+   "gender_prefix": "1boy",
+   "designs": [
+    {
+     "slot": 1,
+     "gender_prefix": "1boy",
+     "label_ko": "원작풍 진홍 군복",
+     "concept_ko": "원작 그대로: 뒤로 넘긴 목덜미 길이의 금발 웨이브, 눈과 이마만 덮는 은백색 가면(코끝·입·턱은 보임). 높은 깃과 넓게 퍼지는 소매 끝에 금 자수가 든 진홍 군복 상하, 검은 장화, 흰 장갑, 빈손.",
+     "source_like": true,
+     "tags": "1boy, adult, mature male, male focus, blonde hair, short hair, wavy hair, hair slicked back, mask, white mask, covered eyes, tall male, broad shoulders, handsome, military uniform, red jacket, high collar, wide sleeves, gold embroidery, gold trim, red pants, black boots, knee boots, white gloves",
+     "sentence": "A tall, handsome adult man with wavy golden-blond hair swept back to the nape of his neck stands facing the viewer against a white background, arms at his sides and mouth closed, a smooth silver-white metal mask covering only his eyes and forehead, leaving his nose tip, lips and jaw uncovered. He wears a deep crimson military uniform, a high-collared crimson jacket with gold embroidery along the collar and on wide flared sleeve cuffs, matching crimson trousers, polished black knee boots and white gloves on his empty hands, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 2,
+     "gender_prefix": "1boy",
+     "label_ko": "검은 군복·은 자수",
+     "concept_ko": "1칸과 같은 머리와 가면. 군복을 검정으로 바꾸고 윗옷을 무릎 길이로 늘렸다. 깃·앞섶·넓게 퍼지는 소매 끝에 은 자수, 은 버클의 검은 허리띠, 검은 바지와 장화, 흰 장갑.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, blonde hair, short hair, wavy hair, hair slicked back, mask, white mask, covered eyes, tall male, broad shoulders, handsome, military uniform, black coat, high collar, wide sleeves, silver embroidery, silver trim, black belt, black pants, black boots, white gloves",
+     "sentence": "A tall, handsome adult man with wavy golden-blond hair swept back to the nape of his neck stands facing the viewer against a white background, arms at his sides and mouth closed, a smooth silver-white metal mask covering only his eyes and forehead, leaving his nose tip, lips and jaw uncovered. He wears a black military uniform, a knee-length black uniform coat with a high closed collar, silver embroidery along the collar, the front edge and the wide flared sleeve cuffs, a black belt with a silver buckle, black trousers, black boots and white gloves, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 3,
+     "gender_prefix": "1boy",
+     "label_ko": "가면 벗은 검은 코트",
+     "concept_ko": "가면을 벗은 얼굴: 뒤로 넘긴 금발에 한 가닥이 이마 옆으로 흘러내리고, 옅은 푸른 눈, 이마 가운데에 작은 흉터. 흰 셔츠와 흰 크라바트, 숯빛 조끼 위에 높은 깃의 검은 긴 코트를 앞을 열어 입고 흰 장갑을 꼈다. 가면은 그리지 않는다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, blonde hair, short hair, wavy hair, hair slicked back, forehead, blue eyes, scar on forehead, tall male, broad shoulders, handsome, black coat, long coat, high collar, open coat, white cravat, white shirt, grey vest, black pants, black boots, white gloves",
+     "sentence": "A tall, handsome adult man with wavy golden-blond hair combed back off his forehead, one loose strand curling down at the side of his brow, stands facing the viewer against a white background, arms at his sides and mouth closed in a faint smile, calm pale blue eyes and one small scar at the center of his forehead. He wears a white shirt with a white cravat at the throat and a charcoal-grey waistcoat under an ankle-length black coat with a tall standing collar, left open in front, black trousers, black boots and white gloves, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 4,
+     "gender_prefix": "1boy",
+     "label_ko": "오르비스 남색 군례복",
+     "concept_ko": "오르비스 해군풍: 옆 가르마를 타 뒤로 빗어 넘긴 짧고 곧은 금발, 눈만 가리는 가는 은 가면. 은 단추와 은 장식 끈이 달린 남색 겹여밈 군례복에 짙은 청록 띠, 남색 바지, 검은 장화, 흰 장갑, 한쪽 어깨에만 걸친 무릎 길이 흰 망토.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, blonde hair, short hair, straight hair, hair slicked back, forehead, mask, eye mask, silver mask, covered eyes, tall male, broad shoulders, handsome, military uniform, naval uniform, navy blue jacket, double-breasted, silver buttons, aiguillette, dark teal sash, navy blue pants, black boots, white gloves, cape, white cape",
+     "sentence": "A tall, handsome adult man with short straight golden-blond hair parted on one side and combed neatly back stands facing the viewer against a white background, arms at his sides and mouth closed, a slim mask of polished silver metal covering only his eyes, his forehead, nose, lips and jaw uncovered. He wears a navy blue naval dress uniform, a double-breasted navy blue jacket with silver buttons and a silver aiguillette, a dark teal sash at the waist, navy blue trousers, black boots and white gloves, and a knee-length white cape hangs from one shoulder only, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 5,
+     "gender_prefix": "1boy",
+     "label_ko": "잿빛 망토와 검은 정장",
+     "concept_ko": "1칸과 같은 머리와 가면. 높은 깃의 잿빛 긴 망토를 은 걸쇠로 여며 두 어깨를 감싸고 발목까지 넓게 내렸으며, 앞이 벌어진 사이로 검은 정장·흰 셔츠·검은 넥타이가 보인다. 흰 장갑, 검은 구두.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, blonde hair, short hair, wavy hair, hair slicked back, mask, white mask, covered eyes, tall male, handsome, cloak, grey cloak, high collar, black suit, black jacket, white shirt, collared shirt, black necktie, black pants, white gloves, black footwear",
+     "sentence": "A tall, handsome adult man with wavy golden-blond hair swept back to the nape of his neck stands facing the viewer against a white background, arms at his sides and mouth closed, a smooth silver-white metal mask covering only his eyes and forehead, leaving his nose tip, lips and jaw uncovered. An ash-grey cloak with a tall collar, fastened at the throat by a silver clasp, wraps both shoulders and falls in broad folds to his ankles, parting in front over a black suit, a white shirt and a black necktie, white gloves and black shoes, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 6,
+     "gender_prefix": "1boy",
+     "label_ko": "긴 금발·검은 연미복",
+     "concept_ko": "긴 금발을 뒤로 넘겨 목덜미에서 검은 리본으로 낮게 묶어 허리까지 등 뒤로 내렸고, 눈과 이마만 덮는 은백색 가면을 썼다. 뒷자락이 긴 검은 연미복에 흰 조끼·흰 셔츠·흰 나비넥타이, 검은 바지와 구두, 흰 장갑.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, blonde hair, long hair, low ponytail, hair slicked back, hair ribbon, black ribbon, mask, white mask, covered eyes, tall male, slender, handsome, tailcoat, black coat, coattails, white vest, white shirt, white bowtie, black pants, white gloves, black footwear",
+     "sentence": "A tall, slender, handsome adult man with long golden-blond hair combed straight back and tied low at the nape with a black ribbon, the gathered hair hanging down his back to his waist, stands facing the viewer against a white background, arms at his sides and mouth closed, a smooth silver-white metal mask covering only his eyes and forehead. He wears a black tailcoat with long coattails falling behind his knees over a white waistcoat, a white shirt and a white bow tie, slim black trousers, black leather shoes and white gloves, both hands empty, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 7,
+     "gender_prefix": "1girl",
+     "label_ko": "여성 진홍 군복·옆트임",
+     "concept_ko": "성인 여성: 금발 웨이브를 뒤로 넘겨 높이 묶은 포니테일, 눈과 이마만 덮는 은백색 가면. 깃과 넓게 퍼지는 소매 끝에 금 자수가 든 몸에 맞는 진홍 군복 재킷과 한쪽 옆이 허벅지까지 트인 진홍 긴 치마, 굽 있는 검은 장화, 흰 장갑.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, blonde hair, long hair, wavy hair, high ponytail, hair pulled back, mask, white mask, covered eyes, tall female, slender, long legs, military uniform, red jacket, high collar, wide sleeves, gold embroidery, gold trim, red skirt, long skirt, side slit, black boots, knee boots, high heel boots, white gloves",
+     "sentence": "A tall, slender adult woman with wavy golden-blond hair drawn straight back from her face into a high ponytail falling to the middle of her back stands facing the viewer against a white background, arms at her sides and mouth closed, a smooth silver-white metal mask covering only her eyes and forehead. She wears a fitted deep crimson military jacket with a high collar, gold embroidery on the collar and wide flared sleeve cuffs, a long crimson skirt slit up one side to the thigh over a long bare leg, black knee-high heeled boots and white gloves, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 8,
+     "gender_prefix": "1girl",
+     "label_ko": "여성 검은 군복 드레스",
+     "concept_ko": "성인 여성: 금발 웨이브를 뒤로 넘겨 한쪽 어깨 앞으로 모아 가슴께까지 내렸고, 눈과 이마만 덮는 은백색 가면. 깃과 소매 끝에 은 자수가 든 높은 깃의 검은 군복 드레스(무릎 위 길이)에 검은 스타킹, 굽 있는 검은 발목 부츠, 흰 장갑, 두 어깨에 걸친 무릎 길이의 옅은 회색 망토.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, blonde hair, long hair, wavy hair, hair over shoulder, mask, white mask, covered eyes, tall female, slender, long legs, military uniform, black dress, short dress, high collar, long sleeves, silver embroidery, silver trim, cape, grey cape, black pantyhose, ankle boots, black footwear, high heels, white gloves",
+     "sentence": "A tall, slender, long-legged adult woman with long wavy golden-blond hair swept back from her face and gathered forward over one shoulder down to her chest stands facing the viewer against a white background, arms at her sides and mouth closed, a smooth silver-white metal mask covering only her eyes and forehead. She wears a black military dress with a high collar, long sleeves and a hem above the knee, silver embroidery on the collar and sleeve cuffs, a knee-length pale grey cape draped over both shoulders, black pantyhose, black heeled ankle boots and white gloves, soft even light.",
+     "negative": ""
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "base_index": 7,
+   "name": "갑주장군후보",
+   "title_ko": "제국 갑주 장군 새 인물 후보 (코토미네 키레이 모티브 · 액체금속 갑주)",
+   "gender_prefix": "1boy",
+   "designs": [
+    {
+     "slot": 1,
+     "gender_prefix": "1boy",
+     "label_ko": "원작풍 검은 사제복",
+     "concept_ko": "갑주 없이 원작 표식 그대로. 가운데 가르마를 탄 목덜미 길이 갈색 웨이브 머리와 갈색 눈, 키 크고 어깨 넓은 몸에 높은 깃의 발목 길이 검은 사제복, 가슴에 금 십자 목걸이. 두 손은 비어 있다.",
+     "source_like": true,
+     "tags": "1boy, adult, mature male, male focus, brown hair, medium hair, wavy hair, parted bangs, curtained hair, brown eyes, expressionless, tall male, broad shoulders, muscular male, priest, cassock, black robe, long robe, high collar, long sleeves, buttons, cross necklace, gold necklace, black footwear",
+     "sentence": "A tall, broad-shouldered, solidly built adult man with wavy brown hair parted in the middle and falling to the nape of his neck stands upright facing the viewer against a white background, arms at his sides and mouth closed, calm brown eyes in a handsome, expressionless face. He wears a black cassock with a high standing collar, long sleeves and a row of small buttons down the front, its straight hem reaching his ankles above black shoes, and a plain gold cross on a long gold chain rests on his chest, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 2,
+     "gender_prefix": "1boy",
+     "label_ko": "사제복에 은빛 반갑주",
+     "concept_ko": "1칸과 같은 머리와 검은 사제복 위로, 흘러 굳은 듯 번들거리는 은빛 갑주가 오른쪽 어깨와 팔, 가슴 절반만 덮는다. 나머지 반은 검은 천 그대로이고 가슴에 금 십자 목걸이. 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, brown hair, medium hair, wavy hair, parted bangs, curtained hair, brown eyes, expressionless, tall male, broad shoulders, muscular male, cassock, black robe, long robe, high collar, long sleeves, armor, silver armor, plate armor, asymmetrical clothes, single pauldron, single gauntlet, breastplate, cross necklace, gold necklace",
+     "sentence": "A tall, broad-shouldered, solidly built adult man with wavy brown hair parted in the middle and falling to the nape of his neck stands facing the viewer against a white background, mouth closed, steady brown eyes in a handsome, expressionless face. He wears an ankle-length black cassock with a high collar, and glossy silver armor, smooth as poured mercury set hard, covers only his right shoulder, whole right arm and the right half of his chest in sharp overlapping plates while the other side stays plain black cloth, a gold cross necklace on his chest, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 3,
+     "gender_prefix": "1boy",
+     "label_ko": "은빛 전신 갑주 맨얼굴",
+     "concept_ko": "목까지 올라온 은빛 전신 겹판 갑주에 날 선 겹겹의 견갑, 허리 뒤로 늘어진 찢긴 진홍 천 자락. 투구 없이 얼굴을 드러내고, 가운데 가르마 갈색 웨이브 머리를 낮게 묶어 한쪽 어깨 앞으로 넘겼다. 십자 목걸이 없음, 빈손.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, brown hair, medium hair, wavy hair, low ponytail, hair over shoulder, parted bangs, brown eyes, expressionless, tall male, broad shoulders, muscular male, armor, silver armor, plate armor, gorget, pauldrons, breastplate, gauntlets, greaves, armored boots, waist cape, red cape, torn cape",
+     "sentence": "A tall, broad-shouldered, powerfully built adult man with wavy brown hair parted in the middle and tied in a low ponytail that lies forward over one shoulder stands facing the viewer against a white background, mouth closed, brown eyes in a handsome, expressionless face, his head uncovered. He wears full silver plate armor rising to a high collar at his throat, glossy and smooth as poured mercury set hard, with layered sharp-edged pauldrons, overlapping arm plates, gauntlets and greaves, and a tattered crimson cloth hanging from the back of his waist to his calves, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 4,
+     "gender_prefix": "1boy",
+     "label_ko": "매끈한 갑주·옆구리 투구",
+     "concept_ko": "3칸과 다른 꼴: 이음매 없이 몸에 붙는 매끈한 은빛 갑주에 가늘게 뒤로 뻗은 견갑, 등 뒤의 긴 검은 망토. 뒤로 뻗은 뿔 같은 볏이 달린 얼굴 없는 투구를 오른팔에 끼고 왼팔은 내린다. 갈색 웨이브 머리는 한쪽으로 쓸어 넘겨 귀 뒤로 꽂았다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, brown hair, medium hair, wavy hair, swept bangs, hair behind ear, brown eyes, expressionless, tall male, broad shoulders, muscular male, armor, silver armor, plate armor, pauldrons, gauntlets, greaves, armored boots, black cape, long cape, helmet, horned helmet, unworn headwear, holding helmet, carrying under arm",
+     "sentence": "A tall, broad-shouldered, solidly built adult man with nape-length wavy brown hair swept to one side and tucked behind one ear stands facing the viewer against a white background, mouth closed, steady brown eyes in a handsome, expressionless face. He wears sleek close-fitting silver armor, seamless and glossy as poured mercury over his chest, waist and limbs, with slim swept-back pauldrons and a long black cape falling behind him; his right arm holds a closed silver helmet with a blank faceplate and a backward-swept horn-like crest against his side, his left arm hanging straight, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 5,
+     "gender_prefix": "1boy",
+     "label_ko": "금테 검은 갑주",
+     "concept_ko": "제국 배색 변주: 검게 번들거리는 금속에 금 테두리를 두른 겹판 갑주, 갑주 아래로 검은 사제복 자락이 무릎까지 내려오고 허리에 넓은 진홍 띠. 짙은 갈색 웨이브 머리를 이마를 드러내 뒤로 넘겼다. 수염·망토·십자 목걸이 없음, 빈손.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, brown hair, dark brown hair, medium hair, wavy hair, hair slicked back, forehead, brown eyes, expressionless, tall male, broad shoulders, muscular male, armor, black armor, plate armor, gold trim, pauldrons, breastplate, gauntlets, greaves, armored boots, cassock, black robe, red sash",
+     "sentence": "A tall, broad-shouldered, powerfully built adult man with dark brown wavy hair combed straight back from his forehead to the nape stands facing the viewer against a white background, arms at his sides and mouth closed, cold brown eyes in a handsome, expressionless face. He wears glossy black plate armor edged in gold, its layered sharp-edged pauldrons, breastplate, gauntlets and greaves smooth as poured black metal, over a black cassock whose hem hangs from under the armor to his knees, with a wide crimson sash tied around the waist, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 6,
+     "gender_prefix": "1boy",
+     "label_ko": "평소 검은 군복 코트",
+     "concept_ko": "평소 차림: 높은 깃에 금 단추 두 줄의 검은 제국 군복 긴 코트, 허리띠 아래 벌어진 앞자락으로 보이는 진홍 안감, 검은 바지와 부츠, 가슴의 금 십자 목걸이. 왼손부터 팔꿈치까지만 은빛 갑주 팔 덮개. 어깨 길이 갈색 웨이브 머리의 위쪽 반만 뒤로 묶었다.",
+     "source_like": false,
+     "tags": "1boy, adult, mature male, male focus, brown hair, medium hair, wavy hair, half updo, parted bangs, brown eyes, expressionless, tall male, broad shoulders, muscular male, military uniform, black coat, long coat, double-breasted, high collar, gold buttons, red trim, two-sided fabric, black belt, black pants, black boots, single gauntlet, silver armor, cross necklace, gold necklace",
+     "sentence": "A tall, broad-shouldered, solidly built adult man with shoulder-length wavy brown hair parted in the middle, its upper half tied back behind his head, stands facing the viewer against a white background, mouth closed, brown eyes in a handsome, expressionless face. He wears a long black military coat with a high collar and two rows of gold buttons, its crimson lining showing where the front opens below the belt, black trousers and boots, a gold cross necklace on his chest, and glossy silver armor plates covering only his left hand and forearm up to the elbow, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 7,
+     "gender_prefix": "1girl",
+     "label_ko": "여성 사제복 드레스 반갑주",
+     "concept_ko": "여성형: 가운데 가르마의 갈색 긴 웨이브 머리를 허리까지 풀어 내린 키 큰 성인 여성. 높은 깃·긴소매의 검은 긴 사제복 드레스에 한쪽 다리 옆트임과 검은 무릎 부츠, 가슴의 금 십자 목걸이, 오른쪽 어깨와 팔만 덮은 은빛 갑주. 두 손은 비어 있다.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, brown hair, long hair, wavy hair, parted bangs, brown eyes, expressionless, tall female, toned, long legs, cassock, black dress, long dress, high collar, long sleeves, side slit, knee boots, black boots, cross necklace, gold necklace, armor, silver armor, asymmetrical clothes, single pauldron, single gauntlet",
+     "sentence": "A tall, toned, long-legged adult woman with long wavy brown hair parted in the middle and falling loose to her waist stands facing the viewer against a white background, mouth closed, calm brown eyes in a beautiful, expressionless face. She wears a long black cassock dress with a high standing collar and long sleeves, a side slit opening along one leg to the upper thigh above a black knee-high boot, a gold cross necklace on her chest, and glossy silver armor of sharp overlapping plates covering only her right shoulder and right arm down to the gauntlet, soft even light.",
+     "negative": ""
+    },
+    {
+     "slot": 8,
+     "gender_prefix": "1girl",
+     "label_ko": "여성 은빛 전신 갑주",
+     "concept_ko": "여성형 전신 갑주: 허리와 골반 선에 맞춘 은빛 전신 겹판 갑주, 날 선 겹겹의 견갑과 목을 감싼 깃, 긴 다리를 따라 내려가는 가는 정강이 갑주, 허리 뒤의 찢긴 진홍 천 자락. 갈색 웨이브 머리를 높이 묶고 옆머리 두 가닥을 내렸으며 얼굴을 드러낸다. 십자 목걸이 없음, 빈손.",
+     "source_like": false,
+     "tags": "1girl, adult, mature female, brown hair, long hair, wavy hair, high ponytail, parted bangs, sidelocks, brown eyes, expressionless, tall female, toned, long legs, armor, silver armor, plate armor, gorget, pauldrons, breastplate, gauntlets, greaves, armored boots, waist cape, red cape, torn cape",
+     "sentence": "A tall, toned, long-legged adult woman with long wavy brown hair parted in the middle and tied in a high ponytail, two side locks framing her face, stands facing the viewer against a white background, mouth closed, brown eyes in a beautiful, expressionless face. She wears full silver plate armor shaped to her waist and hips, glossy and smooth as poured mercury set hard, with layered sharp-edged pauldrons, a high armored collar, gauntlets and slim greaves along her long legs, and a tattered crimson cloth hanging from the back of her waist to her calves, soft even light.",
+     "negative": ""
+    }
+   ]
+  }
+ ]
+}

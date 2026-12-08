@@ -29,7 +29,7 @@
    "outfit": "평상",
    "design_note": "갈색 웨이브 머리를 두 얼굴로 나눈다. 평상은 사각 안경에 앞머리를 내리고 본색은 안경을 벗고 머리를 쓸어 넘기며, 같은 흰 참모 군복에 머리와 안경만 바꿔 '같은 얼굴에서 믿음직함만 사라지는' 대비를 만든다(그래서 머리 모양은 outfit에 넣었다). 고유 색은 은빛 달빛이고 물에 비친 달의 파문과 깨지는 거울 조각으로만 그린다(흩날리는 은빛 입자는 타츠야의 분해·재성 몫이라 쓰지 않는다). 기본부터 진지까지와 지휘·교섭·휴식은 평상(가면), 냉소·전투·술식·부상은 본색이다.",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "index": 4,
@@ -137,7 +137,7 @@
    "outfit": "평상",
    "design_note": "창백한 피부, 검은 머리, 초록 눈 아래로 흐르는 녹색 세로선, 흰 롱코트 지휘관복과 반듯이 눌러쓴 제모가 실루엣이다(연합 남성 중 유일한 제모, 손은 늘 등 뒤로 모은 각 잡힌 자세). 고유 색은 에메랄드 그린(뇌정의 창·기체 센서·조종석 HUD)과 칠흑(기체의 날개). 날개는 기체에만 달고 사람에게는 절대 붙이지 않는다.",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "index": 16,
@@ -181,8 +181,8 @@
    "faction": "오르비스 자유연방",
    "outfit": "평상",
    "design_note": "뒤로 땋아 올린 금발 번과 푸른 리본, 호리호리한 체구에 푸른 롱코트와 은빛 흉갑·건틀릿을 입힌다. 칼날 없이 두 손에 감기는 바람이 시그니처다. 고유 색은 청백(azure-white) 바람과 광류이고, 다른 금발 인물과 원작 연상을 피하려고 아호게와 드레스형 갑옷은 쓰지 않는다.",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "index": 21,
@@ -612,7 +612,7 @@
    "seed": 1208000301,
    "prefix": "아이젠/아이젠_디자인_01",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-02",
@@ -622,7 +622,7 @@
    "seed": 1208000302,
    "prefix": "아이젠/아이젠_디자인_02",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-03",
@@ -632,7 +632,7 @@
    "seed": 1208000303,
    "prefix": "아이젠/아이젠_디자인_03",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-04",
@@ -642,7 +642,7 @@
    "seed": 1208000304,
    "prefix": "아이젠/아이젠_디자인_04",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-05",
@@ -652,7 +652,7 @@
    "seed": 1208000305,
    "prefix": "아이젠/아이젠_디자인_05",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-06",
@@ -662,7 +662,7 @@
    "seed": 1208000306,
    "prefix": "아이젠/아이젠_디자인_06",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-07",
@@ -672,7 +672,7 @@
    "seed": 1208000307,
    "prefix": "아이젠/아이젠_디자인_07",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-08",
@@ -682,7 +682,7 @@
    "seed": 1208000308,
    "prefix": "아이젠/아이젠_디자인_08",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-09",
@@ -692,7 +692,7 @@
    "seed": 1208000309,
    "prefix": "아이젠/아이젠_디자인_09",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-10",
@@ -702,7 +702,7 @@
    "seed": 1208000310,
    "prefix": "아이젠/아이젠_디자인_10",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-11",
@@ -712,7 +712,7 @@
    "seed": 1208000311,
    "prefix": "아이젠/아이젠_디자인_11",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-12",
@@ -722,7 +722,7 @@
    "seed": 1208000312,
    "prefix": "아이젠/아이젠_디자인_12",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-13",
@@ -732,7 +732,7 @@
    "seed": 1208000313,
    "prefix": "아이젠/아이젠_디자인_13",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-14",
@@ -742,7 +742,7 @@
    "seed": 1208000314,
    "prefix": "아이젠/아이젠_디자인_14",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-15",
@@ -752,7 +752,7 @@
    "seed": 1208000315,
    "prefix": "아이젠/아이젠_디자인_15",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-16",
@@ -762,7 +762,7 @@
    "seed": 1208000316,
    "prefix": "아이젠/아이젠_디자인_16",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-17",
@@ -772,7 +772,7 @@
    "seed": 1208000317,
    "prefix": "아이젠/아이젠_디자인_17",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-18",
@@ -782,7 +782,7 @@
    "seed": 1208000318,
    "prefix": "아이젠/아이젠_디자인_18",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-19",
@@ -792,7 +792,7 @@
    "seed": 1208000319,
    "prefix": "아이젠/아이젠_디자인_19",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D03-20",
@@ -802,7 +802,7 @@
    "seed": 1208000320,
    "prefix": "아이젠/아이젠_디자인_20",
    "positive": "1boy, adult, mature male, male focus, tall, slim, brown hair, short hair, wavy hair, brown eyes, thin eyebrows, handsome, fair skin, glasses, black-framed eyewear, rectangular eyewear, bangs, white military uniform, double-breasted, gold aiguillette, epaulettes, gold buttons, red collar, black belt, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, katana, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "black hair, blonde hair, long hair, ponytail, beard, scar, red eyes, round eyewear, sunglasses, haori, kimono, japanese clothes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D04-01",
@@ -3012,7 +3012,7 @@
    "seed": 1208001501,
    "prefix": "우르키오라/우르키오라_디자인_01",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-02",
@@ -3022,7 +3022,7 @@
    "seed": 1208001502,
    "prefix": "우르키오라/우르키오라_디자인_02",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-03",
@@ -3032,7 +3032,7 @@
    "seed": 1208001503,
    "prefix": "우르키오라/우르키오라_디자인_03",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-04",
@@ -3042,7 +3042,7 @@
    "seed": 1208001504,
    "prefix": "우르키오라/우르키오라_디자인_04",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-05",
@@ -3052,7 +3052,7 @@
    "seed": 1208001505,
    "prefix": "우르키오라/우르키오라_디자인_05",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-06",
@@ -3062,7 +3062,7 @@
    "seed": 1208001506,
    "prefix": "우르키오라/우르키오라_디자인_06",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-07",
@@ -3072,7 +3072,7 @@
    "seed": 1208001507,
    "prefix": "우르키오라/우르키오라_디자인_07",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-08",
@@ -3082,7 +3082,7 @@
    "seed": 1208001508,
    "prefix": "우르키오라/우르키오라_디자인_08",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-09",
@@ -3092,7 +3092,7 @@
    "seed": 1208001509,
    "prefix": "우르키오라/우르키오라_디자인_09",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-10",
@@ -3102,7 +3102,7 @@
    "seed": 1208001510,
    "prefix": "우르키오라/우르키오라_디자인_10",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-11",
@@ -3112,7 +3112,7 @@
    "seed": 1208001511,
    "prefix": "우르키오라/우르키오라_디자인_11",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-12",
@@ -3122,7 +3122,7 @@
    "seed": 1208001512,
    "prefix": "우르키오라/우르키오라_디자인_12",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-13",
@@ -3132,7 +3132,7 @@
    "seed": 1208001513,
    "prefix": "우르키오라/우르키오라_디자인_13",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-14",
@@ -3142,7 +3142,7 @@
    "seed": 1208001514,
    "prefix": "우르키오라/우르키오라_디자인_14",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-15",
@@ -3152,7 +3152,7 @@
    "seed": 1208001515,
    "prefix": "우르키오라/우르키오라_디자인_15",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-16",
@@ -3162,7 +3162,7 @@
    "seed": 1208001516,
    "prefix": "우르키오라/우르키오라_디자인_16",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-17",
@@ -3172,7 +3172,7 @@
    "seed": 1208001517,
    "prefix": "우르키오라/우르키오라_디자인_17",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-18",
@@ -3182,7 +3182,7 @@
    "seed": 1208001518,
    "prefix": "우르키오라/우르키오라_디자인_18",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-19",
@@ -3192,7 +3192,7 @@
    "seed": 1208001519,
    "prefix": "우르키오라/우르키오라_디자인_19",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D15-20",
@@ -3202,7 +3202,7 @@
    "seed": 1208001520,
    "prefix": "우르키오라/우르키오라_디자인_20",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "horns, helmet, mask, bone, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
+   "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D16-01",
@@ -4011,8 +4011,8 @@
    "cand": 1,
    "seed": 1208002001,
    "prefix": "아서/아서_디자인_01",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-02",
@@ -4021,8 +4021,8 @@
    "cand": 2,
    "seed": 1208002002,
    "prefix": "아서/아서_디자인_02",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-03",
@@ -4031,8 +4031,8 @@
    "cand": 3,
    "seed": 1208002003,
    "prefix": "아서/아서_디자인_03",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-04",
@@ -4041,8 +4041,8 @@
    "cand": 4,
    "seed": 1208002004,
    "prefix": "아서/아서_디자인_04",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-05",
@@ -4051,8 +4051,8 @@
    "cand": 5,
    "seed": 1208002005,
    "prefix": "아서/아서_디자인_05",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-06",
@@ -4061,8 +4061,8 @@
    "cand": 6,
    "seed": 1208002006,
    "prefix": "아서/아서_디자인_06",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-07",
@@ -4071,8 +4071,8 @@
    "cand": 7,
    "seed": 1208002007,
    "prefix": "아서/아서_디자인_07",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-08",
@@ -4081,8 +4081,8 @@
    "cand": 8,
    "seed": 1208002008,
    "prefix": "아서/아서_디자인_08",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-09",
@@ -4091,8 +4091,8 @@
    "cand": 9,
    "seed": 1208002009,
    "prefix": "아서/아서_디자인_09",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-10",
@@ -4101,8 +4101,8 @@
    "cand": 10,
    "seed": 1208002010,
    "prefix": "아서/아서_디자인_10",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-11",
@@ -4111,8 +4111,8 @@
    "cand": 11,
    "seed": 1208002011,
    "prefix": "아서/아서_디자인_11",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-12",
@@ -4121,8 +4121,8 @@
    "cand": 12,
    "seed": 1208002012,
    "prefix": "아서/아서_디자인_12",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-13",
@@ -4131,8 +4131,8 @@
    "cand": 13,
    "seed": 1208002013,
    "prefix": "아서/아서_디자인_13",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-14",
@@ -4141,8 +4141,8 @@
    "cand": 14,
    "seed": 1208002014,
    "prefix": "아서/아서_디자인_14",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-15",
@@ -4151,8 +4151,8 @@
    "cand": 15,
    "seed": 1208002015,
    "prefix": "아서/아서_디자인_15",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-16",
@@ -4161,8 +4161,8 @@
    "cand": 16,
    "seed": 1208002016,
    "prefix": "아서/아서_디자인_16",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-17",
@@ -4171,8 +4171,8 @@
    "cand": 17,
    "seed": 1208002017,
    "prefix": "아서/아서_디자인_17",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-18",
@@ -4181,8 +4181,8 @@
    "cand": 18,
    "seed": 1208002018,
    "prefix": "아서/아서_디자인_18",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-19",
@@ -4191,8 +4191,8 @@
    "cand": 19,
    "seed": 1208002019,
    "prefix": "아서/아서_디자인_19",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D20-20",
@@ -4201,8 +4201,8 @@
    "cand": 20,
    "seed": 1208002020,
    "prefix": "아서/아서_디자인_20",
-   "positive": "1girl, adult, mature female, tall female, sharp eyes, blonde hair, crown braid, braided updo, parted bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, navy blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
-   "negative": "ahoge, armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, french braid, long sidelocks, short stature, round face, childish face"
+   "positive": "1girl, adult, mature female, blonde hair, braided bun, french braid, sidelocks, swept bangs, hair ribbon, blue ribbon, green eyes, fair skin, slender, toned, blue coat, long coat, coattails, knight uniform, high collar, silver breastplate, silver gauntlets, silver trim, teal engraving, white trousers, knee boots, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "negative": "armored dress, blue dress, short hair, loose hair, red eyes, brown hair, petite, crown, cleavage, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
   {
    "job_id": "D21-01",

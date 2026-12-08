@@ -24,14 +24,17 @@ SHOT_NEG = ("multiple views, reference sheet, turnaround, character sheet, text,
             "scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys")
 WEIGHT_RE = re.compile(r"\(([^():]+):[0-9.]+\)")
 
+# 원작 닮음은 피하지 않는다(사용자 규모 기준 판정 — .claude/skills/my-scale-risk). 원작과 다르게 하려고
+# 넣었던 인물 부정 낱말은 뺀다. 설정 문서의 모습을 지키는 낱말(예: 아이젠 kimono — 문서는 흰 참모 군복)은 남긴다.
+SOURCE_ONLY_NEG = {
+    "아서": ["ahoge"],
+    "아이젠": ["katana"],
+    "우르키오라": ["horns", "mask", "bone"],
+}
+
 # 12/08 PC 시험 22장(V1) 판정에 따른 인물별 손질. replace: 같은 자리에서 바꿈, add: 끝에 더함.
+# 아서의 원작 쏠림 손질은 12/08 사용자 지시로 되돌렸다(문서 원안 그대로).
 FIXES = {
-    # 문서가 요구하는 것(땋아 올린 금발·푸른 리본·녹색 눈·푸른 예복·은빛 흉갑)은 남기고,
-    # 원작 기사왕과 겹치는 부차 요소(프렌치 브레이드·옆머리·쓸어 넘긴 앞머리·작은 체구)를 바꾼다.
-    "아서": dict(replace={"braided bun": "crown braid", "french braid": "braided updo", "sidelocks": "",
-                          "swept bangs": "parted bangs", "blue coat": "navy blue coat"},
-                 add_pos=["tall female", "sharp eyes"],
-                 add_neg=["french braid", "long sidelocks", "short stature", "round face", "childish face"]),
     # 제복의 남색·시안이 배경으로 번져 파란 배경이 나왔다.
     "타츠야": dict(add_neg=["blue background", "gradient background", "dark background"]),
     # 설계 메모: 초록 빛은 제리에·우르키오라 몫. 슈트 줄의 청록이 초록 쪽으로 읽혀 은색으로 바꾼다.
@@ -83,10 +86,11 @@ def main():
     jobs, chars = [], []
     for ci, c in enumerate(cast):
         outfit = next((o for o in c["outfits"] if o["key"] == "평상"), c["outfits"][0])
-        char_neg = tags(unweight(c["char_negative"]))
+        drop_src = {norm(t) for t in SOURCE_ONLY_NEG.get(c["name"], [])}
+        char_neg = [t for t in tags(unweight(c["char_negative"])) if norm(t) not in drop_src]
         # 인물 부정에 걸린 태그(예: 아글라이아의 looking at viewer)는 디자인 컷에서도 뺀다.
         pos = join(c["gender_tag"], c["base"], outfit["tags"], SHOT, drop=char_neg)
-        neg = join(c["char_negative"], SHOT_NEG)
+        neg = join(", ".join(char_neg), SHOT_NEG)
         pos, neg = apply_fix(c["name"], pos, neg)
         chars.append(dict(index=ci + 1, name=c["name"], faction=c["faction"], outfit=outfit["key"],
                           design_note=c["design_note"], positive=pos, negative=neg))

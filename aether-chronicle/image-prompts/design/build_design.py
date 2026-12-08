@@ -18,7 +18,7 @@ SEED_BASE = 1208000000  # 2^31 미만으로 둔다. 인물 i, 후보 k → SEED_
 
 # 디자인 컷: 흰 배경 전신 정면. 기준 시트·참조 이미지로 바로 쓸 수 있게 단순하게.
 SHOT = ("solo, full body, standing, looking at viewer, arms at sides, closed mouth, "
-        "white background, simple background, even lighting")
+        "white background, even lighting")  # simple background는 PC 문장 검사 금지어
 SHOT_NEG = ("multiple views, reference sheet, turnaround, character sheet, text, "
             "cropped legs, out of frame, dynamic pose, action, weapon swing, effects, "
             "scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys")

@@ -156,8 +156,11 @@ def build(graph, plan, job, root, size):
         g[nid]["inputs"][k] = merge(g[nid]["inputs"][k], job["positive"], "{PROMPT}")
     for nid, k in plan["neg"]:
         g[nid]["inputs"][k] = merge(g[nid]["inputs"][k], job["negative"], "{NEGATIVE}")
-    for nid, k in plan["seeds"]:
-        g[nid]["inputs"][k] = int(job["seed"])
+    # seed 칸이 여럿이면(1차·2차 등) 원래 그래프의 간격을 지킨다. 예: 1차 seed, 2차 seed+1.
+    orig = [graph.g[nid]["inputs"][k] for nid, k in plan["seeds"]]
+    base = min(orig) if orig else 0
+    for (nid, k), o in zip(plan["seeds"], orig):
+        g[nid]["inputs"][k] = int(job["seed"]) + int(o - base)
     for nid in plan["batches"]:
         g[nid]["inputs"]["batch_size"] = 1
     if size:

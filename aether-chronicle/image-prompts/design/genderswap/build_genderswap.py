@@ -3,6 +3,9 @@
 
 입력: 설계_원본.json (인물별 설계·검수·대조를 거친 결과), ../design_jobs.json (버전 1 디자인 글)
 출력: cast_v2.json · v9_prompts.json · 역전판_설계.md · 이름_호칭_변환표.md
+
+부정은 긍정 유도 우선 원칙(스킬 image-prompt-positive-first)에 따라 둘로 나눈다.
+negative는 처음부터 넣는 부정이고 비워 둔다. negative_reserve는 그림이 어긋났을 때 하나씩 꺼내 쓰는 예비다.
 끝에 규칙 검사를 돌리고 어긋난 곳을 화면에 적는다. 어긋난 곳이 있으면 종료 코드 1.
 """
 import json, re, sys
@@ -31,6 +34,13 @@ def tags(s):
 
 def norm(s):
     return ", ".join(t.lower() for t in tags(s))
+
+
+def v1_reserve(name, neg, pos):
+    """버전 1 부정에서 공통 구도 부정을 떼고 인물 부정만 예비로 남긴다."""
+    shot_neg = {t.lower() for t in tags(json.loads(V1.read_text(encoding="utf-8"))["shot_negative"])}
+    have = {t.lower() for t in tags(pos)}
+    return ", ".join(t for t in tags(neg) if t.lower() not in shot_neg and t.lower() not in have)
 
 
 def split_v9(p):
@@ -142,17 +152,17 @@ def main():
             index=int(d["nn"]), name=name, swap_name=d["swap_name"], swap_title=d["swap_title"], faction=d["faction"],
             gender_prefix=prefix, concept_ko=d["concept_ko"], appearance_ko=d["appearance_ko"],
             keep=d["keep"], change=d["change"], story_notes_ko=d["story_notes_ko"],
-            base=base, outfit=outfit, char_negative=neg,
+            base=base, outfit=outfit, negative="", negative_reserve=neg,
             designs=[
                 dict(slot="C1", label_ko="원안 성별 바꿈(클라우드 설계)", concept_ko=d["concept_ko"],
-                     tags=f"{g}, {base}, {outfit}", sentence=" ".join(v2_sents), negative=neg),
+                     tags=f"{g}, {base}, {outfit}", sentence=" ".join(v2_sents), negative="", negative_reserve=neg),
                 dict(slot="C2", label_ko="다른 방향(클라우드 설계)", concept_ko=d["alt"]["concept_ko"],
-                     tags=f"{g}, {', '.join(ab)}, {', '.join(ao)}", sentence="", negative=alt_neg),
+                     tags=f"{g}, {', '.join(ab)}, {', '.join(ao)}", sentence="", negative="", negative_reserve=alt_neg),
             ]))
         v9v2.append(dict(index=int(d["nn"]), name=name, swap_name=d["swap_name"], prompt=f"{v2_head} . {' '.join(v2_sents)}",
-                         negative=neg))
+                         negative="", negative_reserve=neg))
         v9v1.append(dict(index=int(d["nn"]), name=name, prompt=f"safe, {v1[name]['positive']} . {' '.join(v1_sents)}",
-                         negative=v1[name]["negative"]))
+                         negative="", negative_reserve=v1_reserve(name, v1[name]["negative"], v1[name]["positive"])))
 
     # ── 이름 검사
     names = [c["swap_name"] for c in chars]
@@ -165,10 +175,11 @@ def main():
 
     (HERE / "cast_v2.json").write_text(json.dumps(dict(
         about="에테르 크로니클 남녀역전판(버전 2) 22인. 뒤집는 것은 성별·체형·옷의 재단뿐이고 머리색·눈색·고유 색·상징 소품·세력 배색은 버전 1과 같다. "
-              "designs의 tags에는 구도 태그가 없다. PC가 평소 붙이는 구도 태그를 붙인다. 아글라이아는 looking at viewer 대신 facing viewer.",
+              "designs의 tags에는 구도 태그가 없다. PC가 평소 붙이는 구도 태그를 붙인다. 아글라이아는 looking at viewer 대신 facing viewer. "
+              "부정은 긍정 유도 우선이다: negative는 비워 두고, negative_reserve는 그림이 어긋났을 때 어긋난 것 하나만 꺼내 쓴다.",
         shot=SHOT, shot_blind=SHOT_BLIND, characters=chars), ensure_ascii=False, indent=1), encoding="utf-8")
     (HERE / "v9_prompts.json").write_text(json.dumps(dict(
-        about="DeltaMix V9 형식 한 줄 글(safe, 태그 . 영어 문장 둘). v1은 버전 1 원안 22인, v2는 버전 2 주 디자인 22인. negative는 인물 부정이고 공통 부정은 PC 것을 쓴다.",
+        about="DeltaMix V9 형식 한 줄 글(safe, 태그 . 영어 문장 둘). v1은 버전 1 원안 22인, v2는 버전 2 주 디자인 22인. 인물 부정은 처음부터 넣지 않는다(negative 빈 칸). negative_reserve는 어긋났을 때 하나씩 꺼내 쓰는 예비다. 공통 부정은 PC 것을 쓴다.",
         v1=v9v1, v2=v9v2), ensure_ascii=False, indent=1), encoding="utf-8")
 
     md = ["# 남녀역전판(버전 2) 설계 — 22인", "",
@@ -186,7 +197,7 @@ def main():
         md += [f"  - {x}" for x in c["keep"]]
         md += ["- **바꾼 것:**"] + [f"  - {x}" for x in c["change"]]
         md += [f"- **다른 방향:** {d1['concept_ko']}", "", "주 디자인 태그:", "```", d0["tags"], "```",
-               "부정:", "```", d0["negative"], "```", "다른 방향 태그:", "```", d1["tags"], "```", ""]
+               "예비 부정(처음에는 넣지 않고, 어긋났을 때 하나씩 꺼내 쓴다):", "```", d0["negative_reserve"], "```", "다른 방향 태그:", "```", d1["tags"], "```", ""]
     (HERE / "역전판_설계.md").write_text("\n".join(md), encoding="utf-8")
 
     nm = ["# 버전 2 이름·호칭 변환표", "",

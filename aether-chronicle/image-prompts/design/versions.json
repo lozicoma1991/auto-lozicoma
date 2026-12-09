@@ -94,7 +94,7 @@
     },
     "D16": {
       "V2": {"drop": ["spiked hair", "messy hair"], "add": ["neat hair", "side part"]},
-      "V3": {"drop": ["military uniform", "red jacket", "white trim"], "add": ["red flight jacket", "black pilot suit"]},
+      "V3": {"drop": ["military uniform", "red jacket", "white trim"], "add": ["red flight jacket", "black bodysuit"]},
       "V4": {"drop": ["toned male"], "add": ["slender", "bishounen", "soft eyes"]},
       "V5": {"drop": ["spiked hair", "messy hair", "military uniform", "red jacket", "white trim", "belt"], "add": ["medium hair", "wolf cut", "black long coat", "red lining", "red scarf"]}
     },
@@ -130,9 +130,9 @@
     },
     "D22": {
       "V2": {"drop": ["short hair", "neat hair", "bangs"], "add": ["medium hair", "messy hair", "hair over one eye"]},
-      "V3": {"drop": ["white pilot suit", "armored bodysuit", "silver armor plates", "shoulder armor"], "add": ["white knight uniform", "silver trim"]},
+      "V3": {"drop": ["white armored bodysuit", "silver armor plates", "shoulder armor"], "add": ["white knight uniform", "silver trim"]},
       "V4": {"drop": ["slim", "toned male"], "add": ["broad shoulders", "muscular male"]},
-      "V5": {"drop": ["short hair", "neat hair", "bangs", "white pilot suit", "armored bodysuit", "silver armor plates", "blue overcoat", "long coat", "open coat"], "add": ["medium hair", "swept bangs", "black pilot suit", "white long coat", "teal lining"]}
+      "V5": {"drop": ["short hair", "neat hair", "bangs", "white armored bodysuit", "silver armor plates", "blue overcoat", "long coat", "open coat"], "add": ["medium hair", "swept bangs", "black bodysuit", "white long coat", "teal lining"]}
     }
   }
 }

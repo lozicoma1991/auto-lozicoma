@@ -13,7 +13,7 @@ NEGATIVE = ("lowres, worst quality, bad quality, low quality, displeasing, very 
             "jpeg artifacts, signature, watermark, username, artist name, logo, text, speech bubble, blurry, "
             "multiple views, comic, 2koma, 4koma, nsfw, nude, loli, child, aged down")
 SIZE = {"portrait": (832, 1216), "landscape": (1216, 832)}
-CHAR_SITS = ["기본", "미소", "분노", "슬픔", "놀람", "당황", "진지", "냉소", "지휘", "교섭", "휴식", "전투", "술식", "부상", "기체"]
+CHAR_SITS = ["기본", "미소", "분노", "슬픔", "놀람", "당황", "진지", "냉소", "지휘", "교섭", "휴식", "전투", "술식", "부상", "갑주"]
 FIELD_SITS = ["지상전", "공중전", "해전"]
 ORDER = ["아우렐리우스", "슈나이젤", "아이젠", "제리에", "코넬리아", "유페미아", "레오니다스", "아글라이아", "바론",
          "길버트", "리본즈", "헤르타", "타츠야", "미유키", "우르키오라", "렌", "크루제",

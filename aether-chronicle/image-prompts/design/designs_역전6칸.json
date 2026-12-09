@@ -54,11 +54,11 @@
     },
     {
      "slot": 6,
-     "label_ko": "황금 기체 조종사",
-     "concept_ko": "붉은 브릿지 금발 반묶음에 기계 왕관, 금 장갑판을 댄 흰 조종복과 한쪽 팔의 거대 기계 팔갑.",
+     "label_ko": "황금 마공 갑주",
+     "concept_ko": "붉은 브릿지 금발 반묶음에 기계 왕관, 금 장갑판을 댄 흰 바디슈트와 한쪽 팔의 거대 기계 팔갑.",
      "source_like": false,
-     "tags": "1girl, adult, mature female, beautiful, tall female, blonde hair, red streaks, streaked hair, long hair, half updo, red eyes, tsurime, gold headgear, mechanical crown, white pilot suit, gold armor plates, mechanical arm guard, oversized arm guard, red crystal core, cropped jacket, tall gold collar, hip cape, crimson lining, gold circuit pattern, thigh armor, high heel boots, gold earrings",
-     "sentence": "An adult woman with long blonde hair streaked red in a half updo under a gold mechanical crown stands in a white pilot suit plated with gold, an oversized mechanical arm guard on her right arm and a crimson-lined hip cape.",
+     "tags": "1girl, adult, mature female, beautiful, tall female, blonde hair, red streaks, streaked hair, long hair, half updo, red eyes, tsurime, gold headgear, mechanical crown, white bodysuit, gold armor plates, mechanical arm guard, oversized arm guard, red crystal core, cropped jacket, tall gold collar, hip cape, crimson lining, gold circuit pattern, thigh armor, high heel boots, gold earrings",
+     "sentence": "An adult woman with long blonde hair streaked red in a half updo under a gold mechanical crown stands in a white bodysuit plated with gold, an oversized mechanical arm guard on her right arm and a crimson-lined hip cape.",
      "negative": "1boy, male focus, beard, short hair, dress, long coat, helmet, blue eyes, cleavage, bare shoulders"
     }
    ]
@@ -306,11 +306,11 @@
     },
     {
      "slot": 6,
-     "label_ko": "진홍 기사기 조종사",
-     "concept_ko": "흰 속머리 위로 땋아 넘긴 자홍 머리와 머리에 올린 진홍 바이저, 진홍 판과 금 룬의 흰 조종 갑주, 등의 칼날 모양 기계 지느러미.",
+     "label_ko": "진홍 기사 갑주",
+     "concept_ko": "흰 속머리 위로 땋아 넘긴 자홍 머리와 머리에 올린 진홍 바이저, 진홍 판과 금 룬의 흰 전투 갑주, 등의 칼날 모양 기계 지느러미.",
      "source_like": false,
-     "tags": "1boy, adult, mature male, male focus, handsome, tall male, magenta hair, white inner hair, two-tone hair, long hair, braided ponytail, purple eyes, tsurime, crimson visor on head, mechanical headgear, white pilot armor, crimson armor plates, gold rune engravings, mechanical back fins, blade-shaped fins, high collar, white armored gloves, gold family crest, hip armor, armored boots, crimson half cape",
-     "sentence": "An adult man with long magenta hair braided back over white inner hair and a crimson visor on his head stands in sleek white pilot armor with crimson plates and gold runes, blade-shaped mechanical fins on his back.",
+     "tags": "1boy, adult, mature male, male focus, handsome, tall male, magenta hair, white inner hair, two-tone hair, long hair, braided ponytail, purple eyes, tsurime, crimson visor on head, mechanical headgear, white plate armor, crimson armor plates, gold rune engravings, mechanical back fins, blade-shaped fins, high collar, white armored gloves, gold family crest, hip armor, armored boots, crimson half cape",
+     "sentence": "An adult man with long magenta hair braided back over white inner hair and a crimson visor on his head stands in sleek white plate armor with crimson plates and gold runes, blade-shaped mechanical fins on his back.",
      "negative": "1girl, breasts, female, military uniform, jacket, blonde hair, blue eyes, tareme, beard, bare chest"
     }
    ]
@@ -432,11 +432,11 @@
     },
     {
      "slot": 6,
-     "label_ko": "기사기 파일럿 갑주",
-     "concept_ko": "금 줄 섞인 외가닥 땋은머리에 기사형 기체 장갑을 두른 흰 파일럿 슈트",
+     "label_ko": "기사형 전투 갑주",
+     "concept_ko": "금 줄 섞인 외가닥 땋은머리에 기사형 갑주 장갑을 두른 흰 바디슈트",
      "source_like": false,
-     "tags": "1girl, adult, mature female, tall female, muscular female, beautiful, red hair, streaked hair, gold streaks, long braid, single braid, brown eyes, gold eyeliner, white pilot suit, gold armored plating, crimson accents, mechanical arm guards, oversized mechanical pauldron, asymmetrical armor, white tabard, heraldic crest, etched rune lines, gold headset, gold neck ring, thigh armor, armored heels, cables, polished ceramic plates",
-     "sentence": "An adult woman with a single long red braid streaked with gold stands in a white pilot suit armored with polished ceramic and gold plates, one oversized mechanical pauldron and a white heraldic tabard over crimson-lined thigh armor.",
+     "tags": "1girl, adult, mature female, tall female, muscular female, beautiful, red hair, streaked hair, gold streaks, long braid, single braid, brown eyes, gold eyeliner, white bodysuit, gold armored plating, crimson accents, mechanical arm guards, oversized mechanical pauldron, asymmetrical armor, white tabard, heraldic crest, etched rune lines, gold headset, gold neck ring, thigh armor, armored heels, cables, polished ceramic plates",
+     "sentence": "An adult woman with a single long red braid streaked with gold stands in a white bodysuit armored with polished ceramic and gold plates, one oversized mechanical pauldron and a white heraldic tabard over crimson-lined thigh armor.",
      "negative": "1boy, male focus, beard, short hair, cape, fur, helmet, cleavage, revealing clothes"
     }
    ]
@@ -603,11 +603,11 @@
     },
     {
      "slot": 4,
-     "label_ko": "지휘관 파일럿복",
-     "concept_ko": "높이 묶은 흑발에 시안 솔기 검은 파일럿 슈트와 각진 흰 장갑 크롭 재킷, 허벅지 권총",
+     "label_ko": "지휘관 전투복",
+     "concept_ko": "높이 묶은 흑발에 시안 솔기 검은 바디슈트와 각진 흰 장갑 크롭 재킷, 허벅지 권총",
      "source_like": false,
-     "tags": "1girl, adult, mature female, tall female, toned female, beautiful, black hair, high ponytail, wavy hair, grey eyes, black pilot suit, fitted bodysuit, cyan seam lines, armored chest plate, white armored jacket, cropped jacket, angular shoulder guards, tactical belt, holstered pistol, thigh holster, armored gloves, armored boots, collar seal, rank insignia, headset, knee guards",
-     "sentence": "An adult woman with wavy black hair in a high ponytail stands in a fitted black pilot suit traced with cyan seams, a cropped white armored jacket with angular shoulder guards and a pistol holstered on her thigh.",
+     "tags": "1girl, adult, mature female, tall female, toned female, beautiful, black hair, high ponytail, wavy hair, grey eyes, black fitted bodysuit, cyan seam lines, armored chest plate, white armored jacket, cropped jacket, angular shoulder guards, tactical belt, holstered pistol, thigh holster, armored gloves, armored boots, collar seal, rank insignia, headset, knee guards",
+     "sentence": "An adult woman with wavy black hair in a high ponytail stands in a fitted black bodysuit traced with cyan seams, a cropped white armored jacket with angular shoulder guards and a pistol holstered on her thigh.",
      "negative": "1boy, male focus, beard, loose hair, long coat, skirt, cleavage, gold trim, helmet"
     },
     {
@@ -666,11 +666,11 @@
     },
     {
      "slot": 4,
-     "label_ko": "금 육각 파일럿복",
-     "concept_ko": "넘긴 연녹색 단발에 금 육각판을 마디마디 댄 흰 파일럿 슈트와 전술 하네스",
+     "label_ko": "금 육각 전투복",
+     "concept_ko": "넘긴 연녹색 단발에 금 육각판을 마디마디 댄 흰 바디슈트와 전술 하네스",
      "source_like": false,
-     "tags": "1girl, adult, mature female, slender, toned female, beautiful, pale skin, light green hair, short hair, hair slicked back, purple eyes, white pilot suit, gold accents, segmented armor, gold chest plate, high neck seal, armored forearms, gold hexagon plates, black underlayer, tactical harness, sidearm holster, armored knee pads, white armored boots, gold collar ring, angular hip guards, gold earpiece",
-     "sentence": "An adult woman with short light green hair slicked back stands in a white pilot suit with segmented gold hexagon plates over the chest, forearms and hips, a tactical harness and a holstered sidearm.",
+     "tags": "1girl, adult, mature female, slender, toned female, beautiful, pale skin, light green hair, short hair, hair slicked back, purple eyes, white bodysuit, gold accents, segmented armor, gold chest plate, high neck seal, armored forearms, gold hexagon plates, black underlayer, tactical harness, sidearm holster, armored knee pads, white armored boots, gold collar ring, angular hip guards, gold earpiece",
+     "sentence": "An adult woman with short light green hair slicked back stands in a white bodysuit with segmented gold hexagon plates over the chest, forearms and hips, a tactical harness and a holstered sidearm.",
      "negative": "1boy, male focus, beard, long hair, coat, cape, helmet, cleavage, purple clothes"
     },
     {
@@ -792,11 +792,11 @@
     },
     {
      "slot": 4,
-     "label_ko": "남색 파일럿 갑주",
-     "concept_ko": "픽시컷에 남색 파일럿 슈트와 은빛 강철 흉갑·어깨갑, 허리에 은 권총 한 정",
+     "label_ko": "남색 전투 갑주",
+     "concept_ko": "픽시컷에 남색 바디슈트와 은빛 강철 흉갑·어깨갑, 허리에 은 권총 한 정",
      "source_like": false,
-     "tags": "1girl, adult, mature female, beautiful, black hair, short hair, pixie cut, swept bangs, dark blue eyes, tsurime, athletic, tall, navy pilot suit, form-fitting suit, polished steel chest plate, silver armor plates, angular pauldrons, cyan line accents, armored gauntlets, armored greaves, black underlayer, silver holster, silver handgun, headset, silver ear cuff, navy flight belt, high neck",
-     "sentence": "An adult woman with a short black pixie cut stands in a navy form-fitting pilot suit under polished steel chest and shoulder plates traced with cyan lines, a silver handgun holstered at her hip.",
+     "tags": "1girl, adult, mature female, beautiful, black hair, short hair, pixie cut, swept bangs, dark blue eyes, tsurime, athletic, tall, navy bodysuit, form-fitting suit, polished steel chest plate, silver armor plates, angular pauldrons, cyan line accents, armored gauntlets, armored greaves, black underlayer, silver holster, silver handgun, headset, silver ear cuff, navy flight belt, high neck",
+     "sentence": "An adult woman with a short black pixie cut stands in a navy form-fitting bodysuit under polished steel chest and shoulder plates traced with cyan lines, a silver handgun holstered at her hip.",
      "negative": "1boy, male focus, beard, cleavage, long hair, helmet, cape, skirt, gold accents, rifle"
     },
     {
@@ -856,10 +856,10 @@
     {
      "slot": 4,
      "label_ko": "서리강철 기사 갑주",
-     "concept_ko": "어깨 길이 층진 흑발에 흰 파일럿 슈트와 빙청 법랑 서리강철 갑주, 짧은 흰 망토와 꽂은 레이피어",
+     "concept_ko": "어깨 길이 층진 흑발에 흰 바디슈트와 빙청 법랑 서리강철 갑주, 짧은 흰 망토와 꽂은 레이피어",
      "source_like": false,
-     "tags": "1boy, adult, mature male, male focus, handsome, black hair, shoulder-length hair, layered hair, light blue eyes, sharp eyes, tall, muscular build, white armor, frosted steel plates, ice blue enamel, polished steel breastplate, angular pauldrons, armored gauntlets, armored greaves, white pilot suit, high collar, short white cape, silver bracelet, sheathed rapier, silver scabbard, crystal inlays",
-     "sentence": "An adult man with shoulder-length layered black hair stands in a white high-collared pilot suit under frosted steel armor plates enameled ice blue with crystal inlays, a short white cape, and a sheathed rapier at his hip.",
+     "tags": "1boy, adult, mature male, male focus, handsome, black hair, shoulder-length hair, layered hair, light blue eyes, sharp eyes, tall, muscular build, white armor, frosted steel plates, ice blue enamel, polished steel breastplate, angular pauldrons, armored gauntlets, armored greaves, white bodysuit, high collar, short white cape, silver bracelet, sheathed rapier, silver scabbard, crystal inlays",
+     "sentence": "An adult man with shoulder-length layered black hair stands in a white high-collared bodysuit under frosted steel armor plates enameled ice blue with crystal inlays, a short white cape, and a sheathed rapier at his hip.",
      "negative": "1girl, breasts, female, helmet, long hair, gold accents, red accents, bare chest, rifle"
     },
     {
@@ -919,10 +919,10 @@
     {
      "slot": 4,
      "label_ko": "흑요 갑주 창기병",
-     "concept_ko": "비대칭 단발에 검은 파일럿 슈트와 에메랄드 테 칠흑 갑주, 흰 허리 휘장과 등에 멘 은 창",
+     "concept_ko": "비대칭 단발에 검은 바디슈트와 에메랄드 테 칠흑 갑주, 흰 허리 휘장과 등에 멘 은 창",
      "source_like": false,
-     "tags": "1girl, adult, mature female, beautiful, pale skin, black hair, short hair, asymmetrical bangs, green eyes, green facial markings, vertical lines below eyes, slender, tall, black pilot suit, high neck, jet black armor, polished obsidian plates, emerald trim, angular pauldrons, armored gauntlets, armored boots, black armored tassets, white tabard, lance on back, silver lance shaft, emerald gem inlays, black choker",
-     "sentence": "An adult woman with short asymmetrical black hair stands in a black high-necked pilot suit under polished jet black armor trimmed emerald, a white tabard falling from the waist, and a silver lance strapped across her back.",
+     "tags": "1girl, adult, mature female, beautiful, pale skin, black hair, short hair, asymmetrical bangs, green eyes, green facial markings, vertical lines below eyes, slender, tall, black bodysuit, high neck, jet black armor, polished obsidian plates, emerald trim, angular pauldrons, armored gauntlets, armored boots, black armored tassets, white tabard, lance on back, silver lance shaft, emerald gem inlays, black choker",
+     "sentence": "An adult woman with short asymmetrical black hair stands in a black high-necked bodysuit under polished jet black armor trimmed emerald, a white tabard falling from the waist, and a silver lance strapped across her back.",
      "negative": "1boy, male focus, beard, cleavage, wings, helmet, long hair, cape, gold trim"
     },
     {
@@ -981,11 +981,11 @@
     },
     {
      "slot": 4,
-     "label_ko": "흑적 파일럿 슈트",
-     "concept_ko": "짧게 묶은 뻗친 포니테일에 진홍·흰 판 덧댄 검은 파일럿 슈트와 강철 흉갑, 허벅지 은 권총",
+     "label_ko": "흑적 밀착 전투복",
+     "concept_ko": "짧게 묶은 뻗친 포니테일에 진홍·흰 판 덧댄 검은 바디슈트와 강철 흉갑, 허벅지 은 권총",
      "source_like": false,
-     "tags": "1girl, adult, mature female, beautiful, dark blue hair, short ponytail, spiked bangs, red eyes, tsurime, athletic, black pilot suit, crimson panels, white shoulder panels, high neck, polished steel chest plate, armored gauntlets, armored knee guards, black bracelet, hexagonal bracelet, utility harness, thigh holster, silver handgun, headset, black combat boots, red ear cuff, slim waist",
-     "sentence": "An adult woman with dark blue hair in a short spiky ponytail stands in a black high-necked pilot suit paneled crimson and white under a polished steel chest plate, a utility harness and a silver handgun holstered at her thigh.",
+     "tags": "1girl, adult, mature female, beautiful, dark blue hair, short ponytail, spiked bangs, red eyes, tsurime, athletic, black bodysuit, crimson panels, white shoulder panels, high neck, polished steel chest plate, armored gauntlets, armored knee guards, black bracelet, hexagonal bracelet, utility harness, thigh holster, silver handgun, headset, black combat boots, red ear cuff, slim waist",
+     "sentence": "An adult woman with dark blue hair in a short spiky ponytail stands in a black high-necked bodysuit paneled crimson and white under a polished steel chest plate, a utility harness and a silver handgun holstered at her thigh.",
      "negative": "1boy, male focus, beard, cleavage, helmet, long hair, wings, blue clothes, skirt"
     },
     {
@@ -1252,10 +1252,10 @@
     {
      "slot": 6,
      "label_ko": "터빈 비행기사",
-     "concept_ko": "끝이 하늘색으로 물든 허리까지 긴 금발, 흰 장갑 비행 슈트에 금 통풍구 터빈 고리 어깨와 긴 하늘색 스카프",
+     "concept_ko": "끝이 하늘색으로 물든 허리까지 긴 금발, 흰 장갑 바디슈트에 금 통풍구 터빈 고리 어깨와 긴 하늘색 스카프",
      "source_like": false,
-     "tags": "1boy, adult, mature male, male focus, handsome, refined face, blonde hair, very long hair, gradient hair, azure hair tips, green eyes, fair skin, slim, toned male, white flight bodysuit, armored bodysuit, gold mechanical vents, turbine shoulder rings, brass shoulder mounts, long azure scarf, pearl white short coat, gold filigree, sapphire inlays, segmented gauntlets, armored boots, emblem belt",
-     "sentence": "An adult man, handsome and refined, stands with very long blonde hair fading to azure at the tips, a white armored flight bodysuit, gold-vented turbine rings fixed to his shoulders, a pearl white short coat, and a long azure scarf.",
+     "tags": "1boy, adult, mature male, male focus, handsome, refined face, blonde hair, very long hair, gradient hair, azure hair tips, green eyes, fair skin, slim, toned male, white armored bodysuit, gold mechanical vents, turbine shoulder rings, brass shoulder mounts, long azure scarf, pearl white short coat, gold filigree, sapphire inlays, segmented gauntlets, armored boots, emblem belt",
+     "sentence": "An adult man, handsome and refined, stands with very long blonde hair fading to azure at the tips, a white armored bodysuit, gold-vented turbine rings fixed to his shoulders, a pearl white short coat, and a long azure scarf.",
      "negative": "1girl, breasts, female, short hair, braid, ponytail, cape, helmet, red eyes, bare chest, halo"
     }
    ]
@@ -1314,11 +1314,11 @@
     },
     {
      "slot": 6,
-     "label_ko": "광륜 프레임 성기사",
-     "concept_ko": "금빛 햇살 머리장식 아래 긴 웨이브 금발, 금 세공 흰 메카 갑주와 금빛 태양 수 놓은 흰 휘장, 등에 단 기계 고리",
+     "label_ko": "광륜 갑주 성기사",
+     "concept_ko": "금빛 햇살 머리장식 아래 긴 웨이브 금발, 금 세공 흰 판금 갑주와 금빛 태양 수 놓은 흰 휘장, 등에 단 기계 고리",
      "source_like": false,
-     "tags": "1girl, adult, mature female, beautiful, gentle face, blonde hair, very long hair, wavy hair, gold sunburst headpiece, blue eyes, tall female, broad shoulders, muscular female, white mecha armor, gold filigree, mechanical halo ring, back-mounted ring frame, gold sun embroidery, long white tabard, layered armor plates, topaz inlays, gold gorget, articulated gauntlets, gold greaves, ornate greatsword, cad core gem",
-     "sentence": "An adult woman, beautiful and serene, stands with very long wavy blonde hair under a gold sunburst headpiece, white mecha armor layered with gold filigree, a long white tabard embroidered with a gold sun, and a mechanical ring frame mounted on her back.",
+     "tags": "1girl, adult, mature female, beautiful, gentle face, blonde hair, very long hair, wavy hair, gold sunburst headpiece, blue eyes, tall female, broad shoulders, muscular female, white plate armor, gold filigree, mechanical halo ring, back-mounted ring frame, gold sun embroidery, long white tabard, layered armor plates, topaz inlays, gold gorget, articulated gauntlets, gold greaves, ornate greatsword, cad core gem",
+     "sentence": "An adult woman, beautiful and serene, stands with very long wavy blonde hair under a gold sunburst headpiece, white plate armor layered with gold filigree, a long white tabard embroidered with a gold sun, and a mechanical ring frame mounted on her back.",
      "negative": "1boy, male focus, beard, short hair, cleavage, wings, navy surcoat, red eyes, helmet, dark clothes"
     }
    ]
@@ -1333,10 +1333,10 @@
     {
      "slot": 1,
      "label_ko": "원안 여성판",
-     "concept_ko": "단정한 짙은 보라 단발, 은판을 댄 흰 장갑 파일럿 슈트 위 은선 하이칼라 푸른 롱코트를 열어 입음",
+     "concept_ko": "단정한 짙은 보라 단발, 은판을 댄 흰 장갑 바디슈트 위 은선 하이칼라 푸른 롱코트를 열어 입음",
      "source_like": false,
-     "tags": "1girl, adult, mature female, beautiful, sharp eyes, dark purple hair, short hair, neat bangs, grey eyes, straight eyebrows, tall female, slim, toned female, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, belted waist, white boots, silver piping",
-     "sentence": "An adult woman, beautiful and sharp-eyed, stands with short dark purple hair and neat bangs, a white armored pilot bodysuit with silver plates and shoulder armor, under an open blue long overcoat with a high collar and silver lines.",
+     "tags": "1girl, adult, mature female, beautiful, sharp eyes, dark purple hair, short hair, neat bangs, grey eyes, straight eyebrows, tall female, slim, toned female, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, belted waist, white boots, silver piping",
+     "sentence": "An adult woman, beautiful and sharp-eyed, stands with short dark purple hair and neat bangs, a white armored bodysuit with silver plates and shoulder armor, under an open blue long overcoat with a high collar and silver lines.",
      "negative": "1boy, male focus, beard, long hair, ponytail, black hair, helmet, red eyes, teal, cleavage, green"
     },
     {

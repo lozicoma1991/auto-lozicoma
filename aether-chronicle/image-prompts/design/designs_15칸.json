@@ -134,11 +134,11 @@
     },
     {
      "slot": 15,
-     "label_ko": "황금 마공 파일럿",
-     "concept_ko": "금 회로 무늬 검은 파일럿 재킷과 한쪽 기계 건틀릿, 진홍 바이저",
+     "label_ko": "황금 마공 전투복",
+     "concept_ko": "금 회로 무늬 검은 전투 재킷과 한쪽 기계 건틀릿, 진홍 바이저",
      "source_like": false,
-     "tags": "1boy, adult, mature male, male focus, tall, toned male, broad shoulders, blonde hair, medium hair, messy hair, hair between eyes, red eyes, handsome, gold earrings, crimson visor on head, black pilot jacket, high collar, gold circuit pattern, mechanical gauntlet, single gauntlet, armored pilot pants, gold armor plates, utility belt, black gloves, black combat boots, gold chain",
-     "sentence": "An adult man with messy medium blonde hair falling between his eyes and a crimson visor pushed up on his head stands in a high-collared black pilot jacket traced with gold circuit lines, one arm in a mechanical gold gauntlet.",
+     "tags": "1boy, adult, mature male, male focus, tall, toned male, broad shoulders, blonde hair, medium hair, messy hair, hair between eyes, red eyes, handsome, gold earrings, crimson visor on head, black combat jacket, high collar, gold circuit pattern, mechanical gauntlet, single gauntlet, armored combat pants, gold armor plates, utility belt, black gloves, black combat boots, gold chain",
+     "sentence": "An adult man with messy medium blonde hair falling between his eyes and a crimson visor pushed up on his head stands in a high-collared black combat jacket traced with gold circuit lines, one arm in a mechanical gold gauntlet.",
      "negative": "cape, robe, long hair, beard, white clothes, undercut, spiked hair"
     }
    ]
@@ -589,11 +589,11 @@
     },
     {
      "slot": 2,
-     "label_ko": "원작풍 파일럿복",
-     "concept_ko": "흰 장갑판을 댄 흰·보라 기갑 조종복, 반묶음 자홍 장발",
+     "label_ko": "원작풍 전투복",
+     "concept_ko": "흰 장갑판을 댄 흰·보라 전투복, 반묶음 자홍 장발",
      "source_like": true,
-     "tags": "1girl, mature female, adult, tall female, magenta hair, long hair, half updo, parted bangs, purple eyes, tsurime, eyeliner, beautiful, white and purple pilot suit, high collar, white armor plates, gold trim, long sleeves, black gloves, armored boots, utility belt, shoulder emblem",
-     "sentence": "An adult woman with long magenta hair half tied up stands in a high-collared white and purple pilot suit fitted with white armor plates, gold trim and an emblem on the shoulder, black gloves and armored boots.",
+     "tags": "1girl, mature female, adult, tall female, magenta hair, long hair, half updo, parted bangs, purple eyes, tsurime, eyeliner, beautiful, white and purple bodysuit, high collar, white armor plates, gold trim, long sleeves, black gloves, armored boots, utility belt, shoulder emblem",
+     "sentence": "An adult woman with long magenta hair half tied up stands in a high-collared white and purple bodysuit fitted with white armor plates, gold trim and an emblem on the shoulder, black gloves and armored boots.",
      "negative": "cape, military jacket, short hair, blonde hair, tareme, skirt"
     },
     {
@@ -706,11 +706,11 @@
     },
     {
      "slot": 15,
-     "label_ko": "진홍 기갑 조종장갑",
-     "concept_ko": "금속 링 높은 포니테일, 어깨 추진기 달린 진홍·금 장갑 비행복과 바이저",
+     "label_ko": "진홍 장갑 전투복",
+     "concept_ko": "금속 링 높은 포니테일, 어깨 추진기 달린 진홍·금 장갑 전투복과 바이저",
      "source_like": false,
-     "tags": "1girl, mature female, adult, tall female, magenta hair, long hair, high ponytail, metal hair ring, purple eyes, tsurime, beautiful, visor headgear, crimson and gold armored flight suit, mechanical shoulder thrusters, detachable armor plates, high collar, gold trim, armored gloves, armored boots, utility belt",
-     "sentence": "An adult woman with long magenta hair in a high ponytail bound by a metal ring and a visor on her head stands in a crimson and gold armored flight suit with mechanical thrusters on the shoulders.",
+     "tags": "1girl, mature female, adult, tall female, magenta hair, long hair, high ponytail, metal hair ring, purple eyes, tsurime, beautiful, visor headgear, crimson and gold armored bodysuit, mechanical shoulder thrusters, detachable armor plates, high collar, gold trim, armored gloves, armored boots, utility belt",
+     "sentence": "An adult woman with long magenta hair in a high ponytail bound by a metal ring and a visor on her head stands in a crimson and gold armored bodysuit with mechanical thrusters on the shoulders.",
      "negative": "cape, military uniform, dress, short hair, blonde hair"
     }
    ]
@@ -992,11 +992,11 @@
     },
     {
      "slot": 15,
-     "label_ko": "기체 조종복",
-     "concept_ko": "옆을 민 붉은 머리, 진홍 장갑판 검은 조종복에 호박빛 룬 회로, 열린 비행 재킷",
+     "label_ko": "장갑 전투복",
+     "concept_ko": "옆을 민 붉은 머리, 진홍 장갑판 검은 전투복에 호박빛 룬 회로, 열린 비행 재킷",
      "source_like": false,
-     "tags": "1boy, male focus, mature male, adult, tall male, muscular male, broad shoulders, handsome, red hair, short sides, long top hair, hair tied back, trimmed beard, amber eyes, black pilot suit, armored pilot suit, crimson armor plates, amber circuit pattern, rune engravings, open flight jacket, high collar, mechanical vambraces, holstered pistol, utility harness, heavy pilot boots, shoulder emblem",
-     "sentence": "An adult man with red hair shaved short at the sides and tied back on top and a trimmed beard stands in a black armored pilot suit with crimson plates and amber rune circuit lines under an open flight jacket.",
+     "tags": "1boy, male focus, mature male, adult, tall male, muscular male, broad shoulders, handsome, red hair, short sides, long top hair, hair tied back, trimmed beard, amber eyes, black armored bodysuit, crimson armor plates, amber circuit pattern, rune engravings, open flight jacket, high collar, mechanical vambraces, holstered pistol, utility harness, heavy combat boots, shoulder emblem",
+     "sentence": "An adult man with red hair shaved short at the sides and tied back on top and a trimmed beard stands in a black armored bodysuit with crimson plates and amber rune circuit lines under an open flight jacket.",
      "negative": "cape, fur, robe, very long hair, blonde hair, black hair, helmet, gold armor"
     }
    ]
@@ -1421,7 +1421,7 @@
     },
     {
      "slot": 15,
-     "label_ko": "체스판 조종사",
+     "label_ko": "체스판 지휘관",
      "concept_ko": "시안 속머리 웨이브 장발, 시안 육각무늬 검은 비행 코트에 흰 장갑판, 반투명 바이저와 흑백 체크 망토",
      "source_like": false,
      "tags": "1boy, male focus, mature male, adult, tall, slender, handsome, black hair, long hair, wavy hair, cyan inner hair, asymmetrical bangs, grey eyes, pale skin, black high-collar flight coat, cyan hexagon pattern, white armor panels, translucent cyan visor, black and white checkered cape, mechanical collar, black bodysuit, silver chess piece epaulettes, black armored boots, cyan line pattern, asymmetrical cape",
@@ -1447,11 +1447,11 @@
     },
     {
      "slot": 2,
-     "label_ko": "원작풍 조종복",
-     "concept_ko": "원작 조종사 차림 — 금 장식 흰·보라 밀착 파일럿 슈트, 매끈한 가슴판과 어깨 보호대",
+     "label_ko": "원작풍 밀착 전투복",
+     "concept_ko": "원작 차림 — 금 장식 흰·보라 밀착 전투복, 매끈한 가슴판과 어깨 보호대",
      "source_like": true,
-     "tags": "1boy, adult, male focus, bishounen, androgynous, slender, beautiful face, light green hair, short hair, bangs, purple eyes, pale skin, long eyelashes, pilot suit, white and purple pilot suit, form-fitting, gold accents, chest plate, armored shoulder pads, high collar, white gloves, purple stripes, white boots, mechanical belt, wrist console",
-     "sentence": "An adult man with short light green hair, purple eyes and fine androgynous features stands in a form-fitting white and purple pilot suit with gold accents, a sleek chest plate, armored shoulder pads and a wrist console.",
+     "tags": "1boy, adult, male focus, bishounen, androgynous, slender, beautiful face, light green hair, short hair, bangs, purple eyes, pale skin, long eyelashes, white and purple bodysuit, form-fitting, gold accents, chest plate, armored shoulder pads, high collar, white gloves, purple stripes, white boots, mechanical belt, wrist console",
+     "sentence": "An adult man with short light green hair, purple eyes and fine androgynous features stands in a form-fitting white and purple bodysuit with gold accents, a sleek chest plate, armored shoulder pads and a wrist console.",
      "negative": "1girl, female, breasts, long hair, muscular, facial hair, coat, cape, helmet"
     },
     {
@@ -1752,10 +1752,10 @@
     {
      "slot": 4,
      "label_ko": "남색 전투복",
-     "concept_ko": "남색 파일럿 슈트 위 흰 각진 장갑판과 시안 선, 양 허리에 은빛 CAD 권총",
+     "concept_ko": "남색 바디슈트 위 흰 각진 장갑판과 시안 선, 양 허리에 은빛 CAD 권총",
      "source_like": false,
-     "tags": "1boy, male focus, adult, handsome, short hair, black hair, bangs, dark blue eyes, tsurime, toned male, broad shoulders, navy blue pilot suit, heavy white armor, bulky white armor plates, layered armor, oversized angular pauldrons, angular chest armor, white armored tassets, cyan line details, polished steel gauntlets, armored knee guards, white armored boots, utility belt, hip holsters, two silver handguns, high collar",
-     "sentence": "An adult man with short black hair stands in a navy pilot suit almost hidden under bulky angular white armor with oversized pauldrons and tassets traced in cyan lines, steel gauntlets on his hands and silver handguns on both hips.",
+     "tags": "1boy, male focus, adult, handsome, short hair, black hair, bangs, dark blue eyes, tsurime, toned male, broad shoulders, navy blue bodysuit, heavy white armor, bulky white armor plates, layered armor, oversized angular pauldrons, angular chest armor, white armored tassets, cyan line details, polished steel gauntlets, armored knee guards, white armored boots, utility belt, hip holsters, two silver handguns, high collar",
+     "sentence": "An adult man with short black hair stands in a navy bodysuit almost hidden under bulky angular white armor with oversized pauldrons and tassets traced in cyan lines, steel gauntlets on his hands and silver handguns on both hips.",
      "negative": "helmet, cape, red clothes, gold armor, long coat, long hair, blonde hair, glasses, beard, black bodysuit"
     },
     {
@@ -1895,10 +1895,10 @@
     {
      "slot": 4,
      "label_ko": "빙청 전투복",
-     "concept_ko": "높게 묶은 포니테일, 흰 파일럿 슈트 위 빙청 장갑판과 은 건틀릿·팔찌형 CAD",
+     "concept_ko": "높게 묶은 포니테일, 흰 바디슈트 위 빙청 장갑판과 은 건틀릿·팔찌형 CAD",
      "source_like": false,
-     "tags": "1girl, adult, mature female, beautiful, black hair, long hair, high ponytail, blunt bangs, light blue eyes, long eyelashes, slender, white pilot suit, form-fitting suit, ice blue armor plates, chest plate, angular shoulder armor, high collar, silver gauntlets, silver bracelet, armored thigh guards, white armored boots, silver line details, utility belt",
-     "sentence": "An adult woman with her black hair in a high ponytail stands in a form-fitting white pilot suit armored with ice blue plates on chest and shoulders, silver gauntlets and a silver bracelet on her wrists, white armored boots.",
+     "tags": "1girl, adult, mature female, beautiful, black hair, long hair, high ponytail, blunt bangs, light blue eyes, long eyelashes, slender, white bodysuit, form-fitting suit, ice blue armor plates, chest plate, angular shoulder armor, high collar, silver gauntlets, silver bracelet, armored thigh guards, white armored boots, silver line details, utility belt",
+     "sentence": "An adult woman with her black hair in a high ponytail stands in a form-fitting white bodysuit armored with ice blue plates on chest and shoulders, silver gauntlets and a silver bracelet on her wrists, white armored boots.",
      "negative": "cleavage, revealing clothes, skirt, helmet, red armor, short hair, brown hair, blonde hair, glasses"
     },
     {
@@ -2038,10 +2038,10 @@
     {
      "slot": 4,
      "label_ko": "흑백 전투복",
-     "concept_ko": "검은 파일럿 슈트 위 흰 각진 장갑과 초록 선, 허리에 곧은 장검",
+     "concept_ko": "검은 바디슈트 위 흰 각진 장갑과 초록 선, 허리에 곧은 장검",
      "source_like": false,
-     "tags": "1boy, male focus, adult, handsome, slender, pale skin, black hair, medium hair, messy hair, green eyes, facial mark, green facial markings, vertical lines below eyes, black pilot suit, form-fitting suit, white armor plates, angular chest armor, white armored gauntlets, green line details, high collar, armored knee guards, white armored boots, sheathed straight sword",
-     "sentence": "An adult man with messy black hair and green facial lines stands in a fitted black pilot suit plated with angular white armor traced in green lines, white armored gauntlets and a sheathed straight sword at his hip.",
+     "tags": "1boy, male focus, adult, handsome, slender, pale skin, black hair, medium hair, messy hair, green eyes, facial mark, green facial markings, vertical lines below eyes, black bodysuit, form-fitting suit, white armor plates, angular chest armor, white armored gauntlets, green line details, high collar, armored knee guards, white armored boots, sheathed straight sword",
+     "sentence": "An adult man with messy black hair and green facial lines stands in a fitted black bodysuit plated with angular white armor traced in green lines, white armored gauntlets and a sheathed straight sword at his hip.",
      "negative": "peaked cap, cape, red armor, gold armor, long hair, blonde hair, wings, tan"
     },
     {
@@ -2162,11 +2162,11 @@
     },
     {
      "slot": 2,
-     "label_ko": "원작풍 파일럿",
-     "concept_ko": "붉은 바탕에 흰 가슴판·검은 관절의 몸에 붙는 파일럿 슈트",
+     "label_ko": "원작풍 밀착 전투복",
+     "concept_ko": "붉은 바탕에 흰 가슴판·검은 관절의 몸에 붙는 전투복",
      "source_like": true,
-     "tags": "1boy, male focus, adult, handsome, short hair, messy hair, hair between eyes, black hair, red eyes, thick eyebrows, tsurime, toned male, red pilot suit, form-fitting suit, white chest panels, white shoulder panels, black joints, high collar, red gloves, black utility belt, red boots, white knee panels",
-     "sentence": "An adult man with messy black hair and red eyes stands in a form-fitting red pilot suit with white panels across the chest and shoulders, black joints at elbows and knees, red gloves and red boots.",
+     "tags": "1boy, male focus, adult, handsome, short hair, messy hair, hair between eyes, black hair, red eyes, thick eyebrows, tsurime, toned male, red bodysuit, form-fitting suit, white chest panels, white shoulder panels, black joints, high collar, red gloves, black utility belt, red boots, white knee panels",
+     "sentence": "An adult man with messy black hair and red eyes stands in a form-fitting red bodysuit with white panels across the chest and shoulders, black joints at elbows and knees, red gloves and red boots.",
      "negative": "military uniform, jacket, coat, helmet, cape, blonde hair, blue eyes, glasses, beard"
     },
     {
@@ -2305,11 +2305,11 @@
     },
     {
      "slot": 2,
-     "label_ko": "원작풍 파일럿",
-     "concept_ko": "볼륨 웨이브 금발과 흰 가면, 흰 바탕에 검은 패널의 몸에 붙는 파일럿 슈트",
+     "label_ko": "원작풍 밀착 전투복",
+     "concept_ko": "볼륨 웨이브 금발과 흰 가면, 흰 바탕에 검은 패널의 몸에 붙는 전투복",
      "source_like": true,
-     "tags": "1boy, male focus, adult, mature male, handsome, tall, blonde hair, medium hair, wavy hair, voluminous hair, white mask, mask covering forehead, covered eyes, pale skin, sharp jawline, white pilot suit, form-fitting suit, black panels, black chest plate, high collar, white gloves, black utility belt, white boots, black joints",
-     "sentence": "An adult man with voluminous wavy blonde hair and a white mask over his forehead and eyes stands in a form-fitting white pilot suit with black panels and chest plate, white gloves and white boots.",
+     "tags": "1boy, male focus, adult, mature male, handsome, tall, blonde hair, medium hair, wavy hair, voluminous hair, white mask, mask covering forehead, covered eyes, pale skin, sharp jawline, white bodysuit, form-fitting suit, black panels, black chest plate, high collar, white gloves, black utility belt, white boots, black joints",
+     "sentence": "An adult man with voluminous wavy blonde hair and a white mask over his forehead and eyes stands in a form-fitting white bodysuit with black panels and chest plate, white gloves and white boots.",
      "negative": "unmasked, black mask, military uniform, coat, cape, short hair, straight hair, helmet, glasses"
     },
     {
@@ -3007,7 +3007,7 @@
    "index": 22,
    "name": "랜슬롯",
    "gender_prefix": "1boy, male focus, adult",
-   "v1_exposure_rule": "원안 노출 없음(파일럿 슈트·코트): 15개 모두 상체 노출 없이 몸을 덮는 옷만 쓴다.",
+   "v1_exposure_rule": "원안 노출 없음(바디슈트·코트): 15개 모두 상체 노출 없이 몸을 덮는 옷만 쓴다.",
    "designs": [
     {
      "slot": 1,
@@ -3021,7 +3021,7 @@
     {
      "slot": 2,
      "label_ko": "원작풍 백기사 제복",
-     "concept_ko": "모티브 '백기사' 조종사 모습을 연방 색으로: 짧은 곱슬 머리, 금 장식 하이칼라 흰 기사 제복과 롱코트, 짙은 청록 긴 망토.",
+     "concept_ko": "모티브 '백기사'의 모습을 연방 색으로: 짧은 곱슬 머리, 금 장식 하이칼라 흰 기사 제복과 롱코트, 짙은 청록 긴 망토.",
      "source_like": true,
      "tags": "1boy, male focus, adult, dark purple hair, short hair, fluffy hair, grey eyes, straight eyebrows, handsome, serious, tall, slim, toned male, white knight uniform, long white coat, high collar, gold trim, gold buttons, gold aiguillette, dark teal cape, long cape, white gloves, white trousers, white boots, black belt, gold emblem",
      "sentence": "An adult man with short fluffy dark purple hair and grey eyes stands in a high-collared white knight uniform and long coat with gold trim, buttons, and aiguillette, white gloves, and a long dark teal cape from his shoulders.",
@@ -3066,7 +3066,7 @@
     {
      "slot": 7,
      "label_ko": "비행 재킷 야전",
-     "concept_ko": "야전 조종사: 헝클어진 머리, 카키 셔츠와 비행 하네스 위 털깃 갈색 가죽 비행 재킷, 크림 목도리와 목에 건 고글.",
+     "concept_ko": "야전 차림: 헝클어진 머리, 카키 셔츠와 비행 하네스 위 털깃 갈색 가죽 비행 재킷, 크림 목도리와 목에 건 고글.",
      "source_like": false,
      "tags": "1boy, male focus, adult, dark purple hair, short hair, tousled hair, grey eyes, straight eyebrows, handsome, tall, slim, toned male, bomber jacket, brown leather flight jacket, fur collar, cream scarf, khaki shirt, flight harness, goggles around neck, khaki cargo pants, belt pouches, leather gloves, combat boots, map case, brass buckles",
      "sentence": "An adult man with short tousled dark purple hair and grey eyes stands in a khaki shirt and flight harness under a brown leather flight jacket with a fur collar, a cream scarf, and goggles hanging around his neck.",
@@ -3137,8 +3137,8 @@
     },
     {
      "slot": 15,
-     "label_ko": "비대칭 파일럿갑",
-     "concept_ko": "검형 CAD 에이스 조종사: 비대칭 머리, 검은 바디슈트 한쪽만 흰 분절 장갑과 외견갑, 왼어깨 흰 반망토, 바이저 헤드셋, 등에 기계 검.",
+     "label_ko": "비대칭 전투 갑주",
+     "concept_ko": "검형 CAD 에이스 기사: 비대칭 머리, 검은 바디슈트 한쪽만 흰 분절 장갑과 외견갑, 왼어깨 흰 반망토, 바이저 헤드셋, 등에 기계 검.",
      "source_like": false,
      "tags": "1boy, male focus, adult, dark purple hair, short hair, asymmetrical hair, grey eyes, straight eyebrows, handsome, tall, slim, toned male, black bodysuit, asymmetrical armor, white segmented armor, single pauldron, white half cape, teal circuit lines, interface collar, headset, visor, mechanical sword, sword on back, single gauntlet, armored boots, thigh strap",
      "sentence": "An adult man with short asymmetrical dark purple hair and grey eyes stands in a black bodysuit with white segmented armor on one side, a white half cape on his left shoulder, a visor headset, and a mechanical sword on his back.",

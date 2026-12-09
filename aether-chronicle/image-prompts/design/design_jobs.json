@@ -45,7 +45,7 @@
    "name": "코넬리아",
    "faction": "아스카론 제국",
    "outfit": "평상",
-   "design_note": "곧게 떨어지는 긴 자홍 머리와 짙은 붉은 군복, 흰 망토가 세로로 긴 실루엣을 만든다. 눈꼬리가 올라간 눈매라서 동생(연분홍 쌍올림머리, 처진 눈매, 예복)과 바로 갈린다. 고유 색은 진홍이다(칼날에 켜지는 진홍 룬, 꽃잎 모양으로 터지는 홍련 화염 검기). 전용 기체는 진홍에 금장을 두른 기사형 기갑기로, 흰 천 망토와 어깨의 가문 문장을 단다.",
+   "design_note": "곧게 떨어지는 긴 자홍 머리와 짙은 붉은 군복, 흰 망토가 세로로 긴 실루엣을 만든다. 눈꼬리가 올라간 눈매라서 동생(연분홍 쌍올림머리, 처진 눈매, 예복)과 바로 갈린다. 고유 색은 진홍이다(칼날에 켜지는 진홍 룬, 꽃잎 모양으로 터지는 홍련 화염 검기). 전장에서 입는 갑주는 『유은갑』으로, 가슴의 푸른 노심이 켜지면 은빛 금속이 흘러내려 기사형 갑주와 검으로 굳고, 흰 천 망토와 어깨의 가문 문장을 단다.",
    "positive": "1girl, mature female, adult, tall female, long hair, straight hair, magenta hair, parted bangs, sidelocks, purple eyes, tsurime, long eyelashes, eyeliner, fair skin, military uniform, dark red military jacket, gold trim, gold buttons, high collar, epaulettes, aiguillette, white cape, long cape, white gloves, white pants, black knee boots, belt, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "short hair, ponytail, twintails, hair bun, double bun, blonde hair, light pink hair, blue eyes, green eyes, tareme, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
@@ -135,7 +135,7 @@
    "name": "우르키오라",
    "faction": "아크디아 연합",
    "outfit": "평상",
-   "design_note": "창백한 피부, 검은 머리, 초록 눈 아래로 흐르는 녹색 세로선, 흰 롱코트 지휘관복과 반듯이 눌러쓴 제모가 실루엣이다(연합 남성 중 유일한 제모, 손은 늘 등 뒤로 모은 각 잡힌 자세). 고유 색은 에메랄드 그린(뇌정의 창·기체 센서·조종석 HUD)과 칠흑(기체의 날개). 날개는 기체에만 달고 사람에게는 절대 붙이지 않는다.",
+   "design_note": "창백한 피부, 검은 머리, 초록 눈 아래로 흐르는 녹색 세로선, 흰 롱코트 지휘관복과 반듯이 눌러쓴 제모가 실루엣이다(연합 남성 중 유일한 제모, 손은 늘 등 뒤로 모은 각 잡힌 자세). 고유 색은 에메랄드 그린(뇌정의 창·갑주 센서·갑주 HUD)과 칠흑(갑주의 날개). 날개는 갑주 등판에 단 검은 기계 날개로만 그리고, 맨몸에서 돋는 날개로는 그리지 않는다.",
    "positive": "1boy, male focus, adult, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, thin eyebrows, handsome, military uniform, white long coat, high collar, black trim, peaked cap, white headwear, white gloves, black belt, white pants, black boots, rank insignia, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "helmet, hands in pockets, tears, grin, laughing, long hair, blonde hair, slit pupils, tan, bat wings, demon wings, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
@@ -144,7 +144,7 @@
    "name": "렌",
    "faction": "아크디아 연합",
    "outfit": "평상",
-   "design_note": "뾰족하게 뻗은 검푸른 머리, 붉은 눈, 짙은 눈썹, 연합에서 유일한 붉은 에이스 제복과 파일럿 슈트가 실루엣이다(흰·남색 일색의 연합 안에서 혼자 붉다). 고유 색은 진홍 — 마력 날개, 분신 잔상, 팔찌 CAD의 육각 결계가 모두 같은 붉은빛이다. 흰 동체에 진홍 빛날개를 단 조합은 원작 기체를 그대로 떠올리게 하므로, 기체는 남색·검정 동체에 진홍 날개로 그리고 V자 뿔을 막는다.",
+   "design_note": "뾰족하게 뻗은 검푸른 머리, 붉은 눈, 짙은 눈썹, 연합에서 유일한 붉은 에이스 제복과 밀착 전투복이 실루엣이다(흰·남색 일색의 연합 안에서 혼자 붉다). 고유 색은 진홍 — 마력 날개, 분신 잔상, 팔찌 CAD의 육각 결계가 모두 같은 붉은빛이다. 흰 갑주에 진홍 빛날개를 단 조합은 원작 배색을 그대로 떠올리게 하므로, 갑주는 남색·검정 장갑에 진홍 날개로 그리고 V자 뿔을 막는다.",
    "positive": "1boy, male focus, adult, handsome, short hair, spiked hair, messy hair, dark blue hair, red eyes, thick eyebrows, tsurime, toned male, military uniform, red jacket, high collar, white trim, long sleeves, black pants, belt, black boots, black bracelet, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "long hair, ponytail, blonde hair, blue eyes, green eyes, glasses, beard, mask, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys"
   },
@@ -198,8 +198,8 @@
    "name": "랜슬롯",
    "faction": "오르비스 자유연방",
    "outfit": "평상",
-   "design_note": "짙은 보랏빛 짧은 머리에 은백 갑주풍 파일럿 슈트와 푸른 겉옷을 입힌 날렵한 장신이다. 고유 색은 '백기사'의 흰빛 일직선 궤적으로 검형 CAD와 흰 기체에 똑같이 쓰고, 아서의 청백 바람 소용돌이와 달리 바람 없이 가늘고 곧은 선으로만 그린다. 초록 빛은 제리에·우르키오라 몫이라 쓰지 않고, 기체는 날개·금장·V자 뿔 없이 투구형 머리에 청록 문양 장갑을 두른 흰 기사형 메카로 그린다.",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "design_note": "짙은 보랏빛 짧은 머리에 은백 갑주풍 밀착 전투복과 푸른 겉옷을 입힌 날렵한 장신이다. 고유 색은 '백기사'의 흰빛 일직선 궤적으로 검형 CAD와 흰 갑주에 똑같이 쓰고, 아서의 청백 바람 소용돌이와 달리 바람 없이 가늘고 곧은 선으로만 그린다. 초록 빛은 제리에·우르키오라 몫이라 쓰지 않고, 갑주는 날개·금장·V자 뿔 없이, 얼굴을 드러낸 채 청록 문양 장갑을 두른 흰 기사형 갑주로 그린다.",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   }
  ],
@@ -4411,7 +4411,7 @@
    "cand": 1,
    "seed": 1208002201,
    "prefix": "랜슬롯/랜슬롯_디자인_01",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4421,7 +4421,7 @@
    "cand": 2,
    "seed": 1208002202,
    "prefix": "랜슬롯/랜슬롯_디자인_02",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4431,7 +4431,7 @@
    "cand": 3,
    "seed": 1208002203,
    "prefix": "랜슬롯/랜슬롯_디자인_03",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4441,7 +4441,7 @@
    "cand": 4,
    "seed": 1208002204,
    "prefix": "랜슬롯/랜슬롯_디자인_04",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4451,7 +4451,7 @@
    "cand": 5,
    "seed": 1208002205,
    "prefix": "랜슬롯/랜슬롯_디자인_05",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4461,7 +4461,7 @@
    "cand": 6,
    "seed": 1208002206,
    "prefix": "랜슬롯/랜슬롯_디자인_06",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4471,7 +4471,7 @@
    "cand": 7,
    "seed": 1208002207,
    "prefix": "랜슬롯/랜슬롯_디자인_07",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4481,7 +4481,7 @@
    "cand": 8,
    "seed": 1208002208,
    "prefix": "랜슬롯/랜슬롯_디자인_08",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4491,7 +4491,7 @@
    "cand": 9,
    "seed": 1208002209,
    "prefix": "랜슬롯/랜슬롯_디자인_09",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4501,7 +4501,7 @@
    "cand": 10,
    "seed": 1208002210,
    "prefix": "랜슬롯/랜슬롯_디자인_10",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4511,7 +4511,7 @@
    "cand": 11,
    "seed": 1208002211,
    "prefix": "랜슬롯/랜슬롯_디자인_11",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4521,7 +4521,7 @@
    "cand": 12,
    "seed": 1208002212,
    "prefix": "랜슬롯/랜슬롯_디자인_12",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4531,7 +4531,7 @@
    "cand": 13,
    "seed": 1208002213,
    "prefix": "랜슬롯/랜슬롯_디자인_13",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4541,7 +4541,7 @@
    "cand": 14,
    "seed": 1208002214,
    "prefix": "랜슬롯/랜슬롯_디자인_14",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4551,7 +4551,7 @@
    "cand": 15,
    "seed": 1208002215,
    "prefix": "랜슬롯/랜슬롯_디자인_15",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4561,7 +4561,7 @@
    "cand": 16,
    "seed": 1208002216,
    "prefix": "랜슬롯/랜슬롯_디자인_16",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4571,7 +4571,7 @@
    "cand": 17,
    "seed": 1208002217,
    "prefix": "랜슬롯/랜슬롯_디자인_17",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4581,7 +4581,7 @@
    "cand": 18,
    "seed": 1208002218,
    "prefix": "랜슬롯/랜슬롯_디자인_18",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4591,7 +4591,7 @@
    "cand": 19,
    "seed": 1208002219,
    "prefix": "랜슬롯/랜슬롯_디자인_19",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   },
   {
@@ -4601,7 +4601,7 @@
    "cand": 20,
    "seed": 1208002220,
    "prefix": "랜슬롯/랜슬롯_디자인_20",
-   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
+   "positive": "1boy, male focus, adult, dark purple hair, short hair, neat hair, bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, solo, full body, standing, looking at viewer, arms at sides, closed mouth, white background, even lighting",
    "negative": "1girl, long hair, ponytail, black hair, blue hair, brown hair, beard, helmet, red eyes, multiple views, reference sheet, turnaround, character sheet, text, cropped legs, out of frame, dynamic pose, action, weapon swing, effects, scenery, detailed background, 2girls, 2boys, multiple girls, multiple boys, green, green trim, teal"
   }
  ]

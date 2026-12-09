@@ -237,7 +237,7 @@
     "큰 키와 곧게 선 자세, 입을 다문 굳은 얼굴",
     "옷의 종류: 금장을 두른 짙은 붉은 군복 상의, 높은 깃, 금단추, 견장, 장식끈(식서)",
     "긴 흰 망토, 흰 장갑, 흰 바지, 검은 무릎 장화, 허리띠",
-    "고유 색 진홍(칼날의 진홍 룬, 꽃잎 모양 홍련 화염 검기)과 진홍·금장 전용 기체",
+    "고유 색 진홍(칼날의 진홍 룬, 꽃잎 모양 홍련 화염 검기)과 전장에서 입는 은빛 장군 갑주 『유은갑』",
     "직책(카르타고 방면군 사령관, 선봉 지휘)과 화법(짧은 명령형, 계급·직책 호칭)"
    ],
    "change": [
@@ -835,7 +835,7 @@
    "faction": "아크디아 연합",
    "gender_prefix": "1girl, adult, mature female",
    "concept_ko": "뾰족하게 뻗은 짧은 검푸른 머리, 붉은 눈, 짙은 눈썹을 그대로 둔 여성 에이스다. 연합에서 혼자 붉은 하이칼라 제복 재킷을 검은 벨트로 조이고, 아래는 검은 군복 바지와 무릎 군화를 신는다. 눈썹을 치켜세우고 입을 다문 채 정면을 쏘아보며, 손목에 검은 팔찌 CAD를 찬다.",
-   "appearance_ko": "끝이 바깥으로 뾰족하게 뻗은 짧은 검푸른 머리, 붉은 눈, 짙은 눈썹의 20대 초반 여성. 연합 에이스의 붉은 제복(검은 군복 바지와 무릎 군화)과 파일럿 슈트.",
+   "appearance_ko": "끝이 바깥으로 뾰족하게 뻗은 짧은 검푸른 머리, 붉은 눈, 짙은 눈썹의 20대 초반 여성. 연합 에이스의 붉은 제복(검은 군복 바지와 무릎 군화)과 갑주 밑에 입는 슈트.",
    "keep": [
     "검푸른 머리색과 뾰족하게 뻗은 짧은 머리 윤곽",
     "붉은 눈, 올라간 눈매, 짙은 눈썹",
@@ -1171,15 +1171,15 @@
    "swap_title": "백기사",
    "faction": "오르비스 자유연방",
    "gender_prefix": "1girl, adult, mature female",
-   "concept_ko": "옆머리만 길게 남긴 짙은 보랏빛 짧은 머리의 키 큰 여기사다. 은백색 갑주풍 파일럿 슈트를 허리선에 맞게 다시 짓고, 깃 높은 푸른 긴 겉옷을 열어 입었다. 곧은 눈썹, 회색 눈, 등을 곧게 편 자세로 원칙을 지키는 기사임을 보인다.",
-   "appearance_ko": "옆머리를 길게 남긴 짙은 보랏빛 짧은 머리, 단정한 얼굴의 장신 여기사. 몸에 맞게 지은 은백색 갑주풍 파일럿 슈트에 깃 높은 푸른 겉옷을 열어 입는다.",
+   "concept_ko": "옆머리만 길게 남긴 짙은 보랏빛 짧은 머리의 키 큰 여기사다. 은백색 갑주풍 바디슈트를 허리선에 맞게 다시 짓고, 깃 높은 푸른 긴 겉옷을 열어 입었다. 곧은 눈썹, 회색 눈, 등을 곧게 편 자세로 원칙을 지키는 기사임을 보인다.",
+   "appearance_ko": "옆머리를 길게 남긴 짙은 보랏빛 짧은 머리, 단정한 얼굴의 장신 여기사. 몸에 맞게 지은 은백색 갑주풍 바디슈트에 깃 높은 푸른 겉옷을 열어 입는다.",
    "keep": [
     "짙은 보랏빛 머리색, 짧고 단정한 머리, 앞머리",
     "회색 눈, 곧은 눈썹",
     "키 크고 마른 단련된 체형(tall, slim, toned)",
-    "은백색 갑주풍 파일럿 슈트, 은빛 장갑판, 어깨 장갑",
+    "은백색 갑주풍 바디슈트, 은빛 장갑판, 어깨 장갑",
     "깃 높은 푸른 긴 겉옷을 열어 입는 차림, 흰 장갑, 가는 은빛 선",
-    "고유 색인 흰빛 일직선 궤적. 초록 빛은 쓰지 않는다. 인물 컷의 선은 버전 1 시험 그림대로 은빛이다. 기체의 청록 문양 장갑은 버전 1 그대로다",
+    "고유 색인 흰빛 일직선 궤적. 초록 빛은 쓰지 않는다. 인물 컷의 선은 버전 1 시험 그림대로 은빛이다. 갑주 『란슬롯 알비온 프레임』의 청록 문양 장갑은 버전 1 그대로다",
     "이름 '랜슬롯'과 직함 '백기사'. 이 세계는 여성 기사 아서도 기사 이름을 그대로 쓴다",
     "입을 다물고 등을 편 곧은 자세"
    ],
@@ -1187,32 +1187,32 @@
     "성별 1boy → 1girl. male focus를 뺐다. tall은 tall female로, toned male은 toned로 바꾸고 mature female, narrow waist, medium breasts를 더했다. 짧은 머리와 갑주 때문에 남성으로 새지 않게 하려는 것이다.",
     "옆머리(sidelocks)를 더했다. 뒷머리와 앞머리는 버전 1 그대로 짧다. 정면 윤곽이 같은 짧은 머리라 같은 사람으로 읽히고, 옆머리가 얼굴선만 여성으로 바꾼다.",
     "handsome을 빼고 long eyelashes를 넣었다. 단정한 얼굴을 여성 얼굴선으로 옮긴 것이다.",
-    "파일럿 슈트는 같은 옷을 허리선에 맞게 다시 지은 것으로 그린다(문장에서 'fitted to her narrow waist').",
+    "바디슈트는 같은 옷을 허리선에 맞게 다시 지은 것으로 그린다(문장에서 'fitted to her narrow waist').",
     "silver armored boots를 더했다. 전신 컷에서 갑주풍이 발끝까지 이어지게 하려는 것이다.",
     "teal lines 대신 silver lines를 썼다. 버전 1 시험 그림이 실제로 쓴 값이고, 그 컷의 부정에 teal과 green이 걸려 있다.",
     "부정: 1girl을 1boy, male, facial hair로 바꿨다. 같은 세력의 금발 기사 아서·가웨인과 갈리게 blonde hair를 넣었다. 아서와 시즈카의 땋은 머리·올림머리로 새지 않게 braid, hair bun을 넣었다. 문서 차림을 지키려고 skirt, dress, cape를 넣었다.",
     "부정에서 ponytail을 뺐다. alt가 낮은 꼬리머리라 같은 부정을 함께 쓸 수 있게 한 것이다. long hair는 남겼다."
    ],
-   "story_notes_ko": "이름 '랜슬롯', 직함 '백기사', 1인칭 '저', 곧고 정중한 말씨와 예문은 그대로다.\n3인칭은 '그'에서 '그녀'로 바꾼다. 성별을 밝힐 때는 '여기사'라고 쓴다.\n코넬리아 줄의 \"기사 자리를 버리고 간 사내다\"는 \"기사 자리를 버리고 간 여자다\"로 바꾼다.\n유페미아가 황자가 되므로 성격 줄의 \"제3황녀 유페미아의 전속 기사\"는 \"제3황녀\"만 \"제3황자\"로, 관계 표의 \"황녀와 옛 전속 기사\"는 \"황자와 옛 전속 기사\"로 바꾼다. 두 사람을 가리키는 '그'와 '그녀'가 서로 뒤바뀐다.\n겐류사이·가웨인·렌과의 관계어(주군이자 스승, 과오를 함께 짊어진다, 신념의 충돌), 기체 이름, 조짐은 그대로다.",
+   "story_notes_ko": "이름 '랜슬롯', 직함 '백기사', 1인칭 '저', 곧고 정중한 말씨와 예문은 그대로다.\n3인칭은 '그'에서 '그녀'로 바꾼다. 성별을 밝힐 때는 '여기사'라고 쓴다.\n코넬리아 줄의 \"기사 자리를 버리고 간 사내다\"는 \"기사 자리를 버리고 간 여자다\"로 바꾼다.\n유페미아가 황자가 되므로 성격 줄의 \"제3황녀 유페미아의 전속 기사\"는 \"제3황녀\"만 \"제3황자\"로, 관계 표의 \"황녀와 옛 전속 기사\"는 \"황자와 옛 전속 기사\"로 바꾼다. 두 사람을 가리키는 '그'와 '그녀'가 서로 뒤바뀐다.\n겐류사이·가웨인·렌과의 관계어(주군이자 스승, 과오를 함께 짊어진다, 신념의 충돌), 갑주 이름, 조짐은 그대로다.",
    "base": "adult, mature female, tall female, slim, toned, narrow waist, medium breasts, dark purple hair, short hair, neat hair, bangs, sidelocks, grey eyes, straight eyebrows, long eyelashes",
-   "outfit": "white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, silver armored boots",
+   "outfit": "white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, silver armored boots",
    "negative": "",
    "negative_reserve": "1boy, male, beard, facial hair, long hair, black hair, blue hair, blonde hair, brown hair, red eyes, braid, hair bun, helmet, skirt, dress, cape",
    "designs": [
     {
      "slot": "C1",
      "label_ko": "원안 성별 바꿈(클라우드 설계)",
-     "concept_ko": "옆머리만 길게 남긴 짙은 보랏빛 짧은 머리의 키 큰 여기사다. 은백색 갑주풍 파일럿 슈트를 허리선에 맞게 다시 짓고, 깃 높은 푸른 긴 겉옷을 열어 입었다. 곧은 눈썹, 회색 눈, 등을 곧게 편 자세로 원칙을 지키는 기사임을 보인다.",
-     "tags": "1girl, adult, mature female, tall female, slim, toned, narrow waist, medium breasts, dark purple hair, short hair, neat hair, bangs, sidelocks, grey eyes, straight eyebrows, long eyelashes, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, silver armored boots",
-     "sentence": "An adult woman with short, neat dark purple hair and sidelocks, straight brows over steady grey eyes and a tall, slim, toned figure stands upright facing the viewer in front of a white background, arms relaxed at her sides. A long blue overcoat with a high collar hangs open over her shoulder armor and a white armored pilot suit fitted to her narrow waist, silver armor plates and thin silver lines running down past her white gloves to silver armored boots, soft even light catching the silver plates against the plain white background.",
+     "concept_ko": "옆머리만 길게 남긴 짙은 보랏빛 짧은 머리의 키 큰 여기사다. 은백색 갑주풍 바디슈트를 허리선에 맞게 다시 짓고, 깃 높은 푸른 긴 겉옷을 열어 입었다. 곧은 눈썹, 회색 눈, 등을 곧게 편 자세로 원칙을 지키는 기사임을 보인다.",
+     "tags": "1girl, adult, mature female, tall female, slim, toned, narrow waist, medium breasts, dark purple hair, short hair, neat hair, bangs, sidelocks, grey eyes, straight eyebrows, long eyelashes, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, open coat, high collar, silver lines, white gloves, silver armored boots",
+     "sentence": "An adult woman with short, neat dark purple hair and sidelocks, straight brows over steady grey eyes and a tall, slim, toned figure stands upright facing the viewer in front of a white background, arms relaxed at her sides. A long blue overcoat with a high collar hangs open over her shoulder armor and a white armored bodysuit fitted to her narrow waist, silver armor plates and thin silver lines running down past her white gloves to silver armored boots, soft even light catching the silver plates against the plain white background.",
      "negative": "",
      "negative_reserve": "1boy, male, beard, facial hair, long hair, black hair, blue hair, blonde hair, brown hair, red eyes, braid, hair bun, helmet, skirt, dress, cape"
     },
     {
      "slot": "C2",
      "label_ko": "다른 방향(클라우드 설계)",
-     "concept_ko": "뒷머리를 낮게 한 갈래로 묶고, 푸른 겉옷을 목까지 여며 흰 허리띠로 조인 정복 차림이다. 겉옷 아래로 은백 파일럿 슈트의 다리와 흰 무릎 장화가 보인다. 절차를 고집하는 깐깐한 장교로 읽히고, 주 디자인의 char_negative를 그대로 써도 충돌하지 않는다.",
-     "tags": "1girl, adult, mature female, tall female, slim, toned, narrow waist, medium breasts, dark purple hair, medium hair, low ponytail, swept bangs, sidelocks, grey eyes, straight eyebrows, long eyelashes, white pilot suit, armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, double-breasted, high collar, white belt, silver buttons, silver lines, white gloves, white knee boots",
+     "concept_ko": "뒷머리를 낮게 한 갈래로 묶고, 푸른 겉옷을 목까지 여며 흰 허리띠로 조인 정복 차림이다. 겉옷 아래로 은백 바디슈트의 다리와 흰 무릎 장화가 보인다. 절차를 고집하는 깐깐한 장교로 읽히고, 주 디자인의 char_negative를 그대로 써도 충돌하지 않는다.",
+     "tags": "1girl, adult, mature female, tall female, slim, toned, narrow waist, medium breasts, dark purple hair, medium hair, low ponytail, swept bangs, sidelocks, grey eyes, straight eyebrows, long eyelashes, white armored bodysuit, silver armor plates, shoulder armor, blue overcoat, long coat, double-breasted, high collar, white belt, silver buttons, silver lines, white gloves, white knee boots",
      "sentence": "",
      "negative": "",
      "negative_reserve": "1boy, male, beard, facial hair, long hair, black hair, blue hair, blonde hair, brown hair, red eyes, braid, hair bun, helmet, skirt, dress, cape"

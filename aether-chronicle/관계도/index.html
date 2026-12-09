@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>에테르 크로니클 관계도</title>
+<meta name="claude:search" content="판타지 전쟁 스토리의 인물 관계도. 28명의 얼굴 초상을 세 나라별 마인드맵과 관계 거미줄 두 가지로 보여 준다. 얼굴을 누르면 그 사람과 이어진 관계 줄과 근거 줄 번호가 옆에 나온다. 어두운 석판 바탕에 나라별 색 고리를 두른 둥근 초상.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* VOICE 설정집 부록, 작가가 쓰는 작업 도구. 조용하고 정확하게
+   IDEA 오르비스의 석판: 어두운 돌 위에 새긴 고리와 살, 그 위에 놓인 인물 초상
+   PICTURE 2600 정사각 SVG 하나 — 마인드맵(가운데→나라→묶음→사람) / 거미줄(사람 사이 줄)
+   COLOUR 돌 #1d2024 바탕, 밝은 회백 글자, 나라 색 셋(보라·하늘·청록), 줄 색 셋(회백·빨강·노랑 점선)
+   TYPE Pretendard 하나, 굵기로 나눔
+   LAYOUT 넓으면 그림 왼쪽·인물 칸 오른쪽, 좁으면 제목→그림→인물 칸 */
+:root{color-scheme:dark;--bg:#1d2024;--panel:#25292e;--line:#3a3f46;--ink:#ecebe6;--mute:#a7abb1;--emp:#a78bfa;--uni:#38bdf8;--orb:#2dd4bf;--ally:#cfd5dd;--foe:#f87171;--plot:#facc15;--her:#f9a8d4}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 "Pretendard Variable",Pretendard,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(18px,3vw,36px) max(4vw,16px)}
+header h1{font-size:clamp(28px,4vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 6px;font-weight:800}
+header p{margin:0;color:var(--mute);max-width:62ch}
+.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:16px}
+.tabs{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px}
+.tabs a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:9px;color:var(--mute);text-decoration:none;font-weight:700}
+.tabs a[aria-current=page]{background:var(--ink);color:var(--bg)}
+.tabs a:focus-visible,button:focus-visible,label:focus-within{outline:2px solid var(--uni);outline-offset:2px}
+.chk{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 10px;border:1px solid var(--line);border-radius:9px;cursor:pointer;font-size:15px}
+.chk input{width:18px;height:18px;accent-color:var(--ink)}
+.zoom{display:flex;gap:4px}
+button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:9px;min-height:40px;padding:0 12px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:20px;align-items:start}
+.figbox{background:#1a1c20;border:1px solid var(--line);border-radius:16px;overflow:auto;max-height:calc(100svh - 40px)}
+.figbox svg{display:block;width:100%;height:auto}
+.figbox.z2 svg{width:200%}.figbox.z3 svg{width:2600px}
+figcaption{color:var(--mute);font-size:14px;padding:8px 4px 0}
+aside{position:sticky;top:16px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+aside h2{font-size:22px;margin:0;line-height:1.2}
+aside .sub{color:var(--mute);font-size:14px;margin:2px 0 10px}
+aside ul{list-style:none;margin:0;padding:0;max-height:60svh;overflow:auto}
+aside li{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:8px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+aside li .d{width:10px;height:10px;border-radius:50%;align-self:center}
+aside li small{color:var(--mute);font-size:13px;white-space:nowrap}
+aside .who{display:flex;gap:12px;align-items:center;margin-bottom:6px}
+aside .who img,aside .who .ini{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--line)}
+aside .ini{display:grid;place-items:center;font-size:28px;font-weight:800;background:#30353b}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute);margin-top:12px}
+.legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.legend i{display:inline-block;width:26px;height:0;border-top:3px solid}
+.legend b{display:inline-block;width:12px;height:12px;border-radius:50%}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+@media(max-width:1000px){.wrap{grid-template-columns:minmax(0,1fr)}aside{position:static}aside ul{max-height:none}}
+@media(prefers-reduced-motion:no-preference){svg .e,svg .n{transition:opacity .25s}}
+body.print header,body.print aside,body.print figcaption{display:none}
+body.print .band{padding:0}body.print .figbox{border:0;border-radius:0;max-height:none;overflow:visible}
+body.print .wrap{display:block}
+</style>
+</head>
+<body>
+<header class="band">
+  <h1>에테르 크로니클 관계도</h1>
+  <p>설정집 v5.2의 28인과 {{user}}. 얼굴을 누르면 그 사람과 이어진 줄만 남고, 오른쪽에 관계와 근거 줄 번호가 나옵니다.</p>
+  <div class="bar">
+    <nav class="tabs" aria-label="보기">
+      <a href="#mindmap" id="t-mindmap">마인드맵</a>
+      <a href="#web" id="t-web">거미줄</a>
+    </nav>
+    <label class="chk"><input type="checkbox" id="k-pub" checked>공적 줄</label>
+    <label class="chk"><input type="checkbox" id="k-pri" checked>사적 줄</label>
+    <label class="chk"><input type="checkbox" id="k-her" checked>히로인 축</label>
+    <div class="zoom" role="group" aria-label="크기">
+      <button id="z1" aria-pressed="true">맞춤</button><button id="z2" aria-pressed="false">2배</button><button id="z3" aria-pressed="false">원래 크기</button>
+    </div>
+  </div>
+  <div class="legend">
+    <span><b style="background:var(--emp)"></b>아스카론 제국</span>
+    <span><b style="background:var(--uni)"></b>아크디아 연합</span>
+    <span><b style="background:var(--orb)"></b>오르비스 자유연방</span>
+    <span><i style="border-color:var(--ally)"></i>한편 (우호·충성·혈연·스승)</span>
+    <span><i style="border-color:var(--foe)"></i>맞섬</span>
+    <span><i style="border-color:var(--plot);border-top-style:dashed"></i>속셈 (이용·경계)</span>
+    <span><i style="border-color:var(--her);border-top-style:dotted"></i>히로인 축</span>
+  </div>
+</header>
+<main class="band" style="padding-top:0">
+  <div class="wrap">
+    <figure style="margin:0">
+      <div class="figbox" id="box"><svg id="fig" viewBox="0 0 2600 2600" role="img" aria-label="인물 관계도"></svg></div>
+      <figcaption id="cap"></figcaption>
+    </figure>
+    <aside id="side" aria-live="polite"></aside>
+  </div>
+</main>
+<script src="data.js"></script>
+<script src="portraits.js"></script>
+<script>
+{
+const R = window.REL, PT = window.PORTRAITS || {};
+const S = R.size, C = S / 2;
+const FAC = {제국: {c: '#a78bfa', full: '아스카론 제국'}, 연합: {c: '#38bdf8', full: '아크디아 연합'}, 오르비스: {c: '#2dd4bf', full: '오르비스 자유연방'}, 유저: {c: '#f9a8d4', full: '{{user}}'}};
+const SEAT = {황금: '#eab308', 청: '#3b82f6', 적: '#ef4444', 녹: '#22c55e', 백은: '#e5e7eb', 회색: '#8b929b', 무색: '#ffffff'};
+const TONE = t => t === '적대' ? 'foe' : (t === '이용' || t === '경계') ? 'plot' : 'ally';
+const TC = {ally: '#cfd5dd', foe: '#f87171', plot: '#facc15'};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const byName = Object.fromEntries(R.nodes.map(n => [n.name, n]));
+const params = new URLSearchParams(location.search);
+const PRINT = params.get('print');
+if (PRINT) document.body.classList.add('print');
+const st = {view: 'mindmap', sel: null, kinds: {공적: true, 사적: true, 히로인: true}};
+const img = {};
+const NR = 44;
+
+function loadPortraits() {
+  return Promise.all(R.nodes.map(n => new Promise(res => {
+    const p = PT[String(n.no)];
+    if (!p || !p.file) return res();
+    const im = new Image();
+    im.onload = () => { img[n.name] = {p, w: im.naturalWidth, h: im.naturalHeight}; res(); };
+    im.onerror = () => res();
+    im.src = p.file;
+  })));
+}
+
+function face(n, x, y, r, opts = {}) {
+  const f = FAC[n.faction].c, id = 'c' + n.no + (opts.k || '');
+  let s = `<clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath>`;
+  const I = img[n.name];
+  if (I) {
+    const z = I.p.zoom || 1, iw = 2 * r * z, ih = iw * I.h / I.w;
+    const ix = x - (I.p.fx ?? .5) * iw, iy = y - (I.p.fy ?? .5) * ih;
+    s += `<circle cx="${x}" cy="${y}" r="${r}" fill="#2b2f35"/><image href="${esc(I.p.file)}" x="${ix.toFixed(1)}" y="${iy.toFixed(1)}" width="${iw.toFixed(1)}" height="${ih.toFixed(1)}" clip-path="url(#${id})" preserveAspectRatio="none"/>`;
+  } else {
+    const ch = n.no === 0 ? '나' : [...n.name][0];
+    s += `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" fill-opacity=".22"/><text x="${x}" y="${y + r * .36}" text-anchor="middle" font-size="${r * .95}" font-weight="800" fill="${f}">${esc(ch)}</text>`;
+  }
+  s += `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${f}" stroke-width="5"/>`;
+  if (n.seat && SEAT[n.seat]) s += `<circle cx="${x}" cy="${y}" r="${r + 8}" fill="none" stroke="${SEAT[n.seat]}" stroke-width="5"${n.seat === '무색' ? ' stroke-dasharray="6 6"' : ''}/>`;
+  if (n.heroine) {
+    const bx = x + r * .74, by = y - r * .74, a = 13, pts = [];
+    for (let i = 0; i < 10; i++) { const rr = i % 2 ? a * .45 : a, t = -Math.PI / 2 + i * Math.PI / 5; pts.push((bx + rr * Math.cos(t)).toFixed(1) + ',' + (by + rr * Math.sin(t)).toFixed(1)); }
+    s += `<polygon points="${pts.join(' ')}" fill="#f9a8d4" stroke="#1d2024" stroke-width="3"/>`;
+  }
+  return s;
+}
+
+function wrap(t, n) { // 낱말 경계에서 n자 안팎으로 끊는다
+  const out = []; let cur = '';
+  for (const w of t.split(' ')) { if (cur && [...(cur + ' ' + w)].length > n) { out.push(cur); cur = w; } else cur = cur ? cur + ' ' + w : w; }
+  if (cur) out.push(cur);
+  return out;
+}
+function bez(p, c, q, t) { return [(1 - t) ** 2 * p[0] + 2 * (1 - t) * t * c[0] + t * t * q[0], (1 - t) ** 2 * p[1] + 2 * (1 - t) * t * c[1] + t * t * q[1]]; }
+function trim(p, c, q, r) { // 곡선 양 끝을 얼굴 둘레까지 줄인다
+  let t0 = 0, t1 = 1;
+  while (t0 < .5 && Math.hypot(...[0, 1].map(i => bez(p, c, q, t0)[i] - p[i])) < r) t0 += .005;
+  while (t1 > .5 && Math.hypot(...[0, 1].map(i => bez(p, c, q, t1)[i] - q[i])) < r) t1 -= .005;
+  const a = bez(p, c, q, t0), b = bez(p, c, q, t1);
+  const m = [(1 - t0) * ((1 - t1) * p[0] + t1 * c[0]) + t0 * ((1 - t1) * c[0] + t1 * q[0]), (1 - t0) * ((1 - t1) * p[1] + t1 * c[1]) + t0 * ((1 - t1) * c[1] + t1 * q[1])];
+  return {a, b, m};
+}
+const visible = e => st.kinds[e.kind];
+const touches = (e, n) => e.a === n || e.b === n;
+
+function legendSvg(title) {
+  let s = `<text x="60" y="96" font-size="54" font-weight="800" fill="#ecebe6">에테르 크로니클 관계도</text><text x="62" y="146" font-size="28" fill="#a7abb1">${esc(title)}</text>`;
+  const items = [['#a78bfa', '아스카론 제국', 'b'], ['#38bdf8', '아크디아 연합', 'b'], ['#2dd4bf', '오르비스 자유연방', 'b']];
+  if (st.view === 'web') items.push(['#cfd5dd', '한편', 'l'], ['#f87171', '맞섬', 'l'], ['#facc15', '속셈', 'd'], ['#f9a8d4', '히로인 축', 'o']);
+  items.forEach(([c, t, k], i) => {
+    const y = S - 60 - (items.length - 1 - i) * 40;
+    s += k === 'b' ? `<circle cx="74" cy="${y - 9}" r="11" fill="${c}"/>` : `<line x1="58" y1="${y - 9}" x2="92" y2="${y - 9}" stroke="${c}" stroke-width="5" ${k === 'd' ? 'stroke-dasharray="9 6"' : k === 'o' ? 'stroke-dasharray="2 8" stroke-linecap="round"' : ''}/>`;
+    s += `<text x="106" y="${y}" font-size="26" fill="#ecebe6">${t}</text>`;
+  });
+  s += `<text x="${S - 60}" y="${S - 60}" text-anchor="end" font-size="24" fill="#a7abb1">★ 히로인 · 바깥 고리 = 석판 자리 색 · 얼굴은 임시 그림일 수 있음</text>`;
+  return s;
+}
+
+function drawMind() {
+  let s = '';
+  for (const r of [R.rings.mind[2]]) s += `<circle cx="${C}" cy="${C}" r="${r}" fill="none" stroke="#2c3036" stroke-width="2"/>`;
+  const curve = (p, q, w, c, o) => { // 바깥으로 뻗는 가지: p의 반지름에서 q의 각도로 꺾어 나간다
+    const rp = Math.hypot(p[0] - C, p[1] - C), aq = Math.atan2(q[1] - C, q[0] - C);
+    const c1 = [C + rp * Math.cos(aq), C + rp * Math.sin(aq)];
+    return `<path d="M${p[0].toFixed(1)},${p[1].toFixed(1)} Q${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${q[0].toFixed(1)},${q[1].toFixed(1)}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" opacity="${o}"/>`;
+  };
+  const selN = st.sel;
+  for (const f of ['제국', '연합', '오르비스']) {
+    const h = R.hubs[f].xy, c = FAC[f].c;
+    s += curve([C, C], h, 10, c, .9);
+    for (const g of R.groups.filter(g => g.faction === f)) {
+      s += curve(h, g.xy, 6, c, .75);
+      for (const m of g.members) {
+        const n = byName[m], o = !selN || selN === m ? .7 : .25;
+        s += curve(g.xy, n.mind.xy, 3.5, c, o);
+      }
+    }
+  }
+  // 고른 사람의 관계 줄을 마인드맵 위에 겹쳐 그림
+  if (selN) for (const e of R.edges.filter(e => visible(e) && touches(e, selN) && e.kind !== '히로인')) {
+    const p = byName[e.a].mind.xy, q = byName[e.b].mind.xy, tc = TC[TONE(e.tone)];
+    s += `<path class="e" d="M${p[0]},${p[1]} Q${C},${C} ${q[0]},${q[1]}" fill="none" stroke="${tc}" stroke-width="3.5" ${TONE(e.tone) === 'plot' ? 'stroke-dasharray="12 8"' : ''} opacity=".9"/>`;
+  }
+  s += `<circle cx="${C}" cy="${C}" r="132" fill="#262a30" stroke="#454b53" stroke-width="3"/>`;
+  s += `<text x="${C}" y="${C - 18}" text-anchor="middle" font-size="40" font-weight="800" fill="#ecebe6">에테르 크로니클</text><text x="${C}" y="${C + 26}" text-anchor="middle" font-size="26" fill="#a7abb1">패권의 잔향</text><text x="${C}" y="${C + 70}" text-anchor="middle" font-size="24" fill="#a7abb1">28인</text>`;
+  for (const f of ['제국', '연합', '오르비스']) {
+    const [x, y] = R.hubs[f].xy, c = FAC[f].c, t = FAC[f].full, k = R.nodes.filter(n => n.faction === f).length;
+    const w = [...t].length * 27 + 40;
+    s += `<rect x="${x - w / 2}" y="${y - 42}" width="${w}" height="84" rx="26" fill="${c}"/><text x="${x}" y="${y - 4}" text-anchor="middle" font-size="28" font-weight="800" fill="#16181b">${esc(t)}</text><text x="${x}" y="${y + 28}" text-anchor="middle" font-size="22" font-weight="700" fill="#16181b">${k}인</text>`;
+  }
+  for (const g of R.groups) {
+    const [x, y] = g.xy, c = FAC[g.faction].c, w = [...g.name].length * 22 + 36;
+    s += `<rect x="${x - w / 2}" y="${y - 24}" width="${w}" height="48" rx="24" fill="#1d2024" stroke="${c}" stroke-width="3"/><text x="${x}" y="${y + 8}" text-anchor="middle" font-size="22" font-weight="700" fill="${c}">${esc(g.name)}</text>`;
+  }
+  for (const n of R.nodes.filter(n => n.no > 0)) {
+    const {xy: [x, y], ang} = n.mind, dim = selN && selN !== n.name && !R.edges.some(e => visible(e) && touches(e, selN) && touches(e, n.name));
+    const ca = Math.cos(ang * Math.PI / 180), sa = Math.sin(ang * Math.PI / 180), r = 50;
+    let g = `<g class="n" data-n="${esc(n.name)}" style="cursor:pointer" opacity="${dim ? .3 : 1}">` + face(n, x, y, r, {k: 'm'});
+    const ess = wrap(n.essence || '', Math.abs(ca) > .25 ? 11 : 8);
+    const lines = [[n.name, 26, 800, '#ecebe6'], [n.title, 19, 600, FAC[n.faction].c], ...ess.map(t => [t, 18, 400, '#a7abb1'])].filter(l => l[0]);
+    const lh = [32, 26, 23, 23, 23], Hb = lh.slice(0, lines.length).reduce((a, b) => a + b, 0);
+    // 글은 늘 바깥쪽(가운데 반대편)으로: 이웃 얼굴과 겹치지 않게
+    const px = x + ca * (r + 16), py = y + sa * (r + 16);
+    const anchor = ca > .25 ? 'start' : ca < -.25 ? 'end' : 'middle';
+    let top = sa < -.25 ? py - Hb : sa > .25 ? py : py - Hb / 2;
+    if (anchor === 'middle') top = sa < 0 ? y - r - 14 - Hb : y + r + 14;
+    let ty = top + 24;
+    lines.forEach((l, i) => { g += `<text x="${px.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="${anchor}" font-size="${l[1]}" font-weight="${l[2]}" fill="${l[3]}" style="paint-order:stroke;stroke:#1a1c20;stroke-width:6px">${esc(l[0])}</text>`; ty += lh[i]; });
+    s += g + '</g>';
+  }
+  return s;
+}
+
+function drawWeb() {
+  let s = '';
+  // 거미줄 바탕: 고리와 살
+  const RW = R.rings.web, ROUT = RW[RW.length - 1] + 150;
+  for (const r of [280, ...RW, ROUT]) s += `<circle cx="${C}" cy="${C}" r="${r}" fill="none" stroke="#2a2e34" stroke-width="2"/>`;
+  for (let a = 0; a < 360; a += 10) { const t = a * Math.PI / 180; s += `<line x1="${C}" y1="${C}" x2="${C + ROUT * Math.cos(t)}" y2="${C + ROUT * Math.sin(t)}" stroke="#25292e" stroke-width="2"/>`; }
+  for (const f of ['제국', '연합', '오르비스']) {
+    const sc = R.sector[f], rr = ROUT + 10, a1 = sc.start * Math.PI / 180, a2 = (sc.start + sc.span) * Math.PI / 180;
+    s += `<path d="M${C + rr * Math.cos(a1)},${C + rr * Math.sin(a1)} A${rr},${rr} 0 ${sc.span > 180 ? 1 : 0} 1 ${C + rr * Math.cos(a2)},${C + rr * Math.sin(a2)}" fill="none" stroke="${FAC[f].c}" stroke-width="10" stroke-linecap="round" opacity=".8"/>`;
+    const am = (sc.start + 7) * Math.PI / 180, hw = [...FAC[f].full].length * 18 + 10; // 나라 이름은 고리 끝머리 바깥에
+    const lx = Math.min(S - hw - 20, Math.max(hw + 20, C + (rr + 48) * Math.cos(am))), ly = Math.min(S - 30, Math.max(60, C + (rr + 48) * Math.sin(am)));
+    s += `<text x="${lx}" y="${ly + 12}" text-anchor="middle" font-size="34" font-weight="800" fill="${FAC[f].c}">${FAC[f].full}</text>`;
+  }
+  const selN = st.sel;
+  const E = R.edges.filter(visible);
+  let lab = '';
+  for (const e of E) {
+    const p = byName[e.a].web, q = byName[e.b].web, tc = TONE(e.tone);
+    const {a, b, m} = trim(p, e.c, q, NR + 12);
+    const on = !selN || touches(e, selN);
+    const col = e.kind === '히로인' ? '#f9a8d4' : TC[tc];
+    const dash = e.kind === '히로인' ? 'stroke-dasharray="2 9" stroke-linecap="round"' : tc === 'plot' ? 'stroke-dasharray="12 8"' : '';
+    const mk = e.dir === '→' ? `marker-end="url(#ar-${e.kind === '히로인' ? 'her' : tc})"` : '';
+    s += `<path class="e" d="M${a[0].toFixed(1)},${a[1].toFixed(1)} Q${m[0].toFixed(1)},${m[1].toFixed(1)} ${b[0].toFixed(1)},${b[1].toFixed(1)}" fill="none" stroke="${col}" stroke-width="${tc === 'foe' ? 4 : 3}" ${dash} ${mk} opacity="${on ? .9 : .07}"/>`;
+    if (on) lab += `<g class="e"><rect x="${(e.lx - e.lw / 2).toFixed(1)}" y="${(e.ly - 14).toFixed(1)}" width="${e.lw.toFixed(1)}" height="28" rx="14" fill="#1d2024" stroke="${col}" stroke-width="2"/><text x="${e.lx.toFixed(1)}" y="${(e.ly + 6).toFixed(1)}" text-anchor="middle" font-size="19" fill="#ecebe6">${esc(e.label)}</text></g>`;
+  }
+  s += lab;
+  for (const n of R.nodes) {
+    const [x, y] = n.web, dim = selN && selN !== n.name && !E.some(e => touches(e, selN) && touches(e, n.name));
+    s += `<g class="n" data-n="${esc(n.name)}" style="cursor:pointer" opacity="${dim ? .3 : 1}">` + face(n, x, y, n.no ? NR : 58, {k: 'w'});
+    const nm = n.no ? n.name : '{{user}}';
+    s += `<text x="${x}" y="${y + (n.no ? NR : 58) + 30}" text-anchor="middle" font-size="23" font-weight="800" fill="#ecebe6" style="paint-order:stroke;stroke:#1d2024;stroke-width:6px">${esc(nm)}</text>`;
+    if (n.no) s += `<text x="${x}" y="${y + NR + 54}" text-anchor="middle" font-size="17" font-weight="600" fill="${FAC[n.faction].c}" style="paint-order:stroke;stroke:#1d2024;stroke-width:5px">${esc(n.title)}</text>`;
+    s += '</g>';
+  }
+  return s;
+}
+
+function defs() {
+  const m = (id, c) => `<marker id="ar-${id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="${c}"/></marker>`;
+  return `<defs>${m('ally', TC.ally)}${m('foe', TC.foe)}${m('plot', TC.plot)}${m('her', '#f9a8d4')}</defs>`;
+}
+
+function side() {
+  const el = document.getElementById('side');
+  const n = st.sel && byName[st.sel];
+  if (!n) {
+    const k = R.edges.reduce((o, e) => (o[e.kind] = (o[e.kind] || 0) + 1, o), {});
+    el.innerHTML = `<h2>인물을 고르세요</h2><p class="sub">그림의 얼굴을 누르면 이어진 줄이 여기 나옵니다.</p><p style="margin:0">사람 ${R.nodes.length - 1}명 + {{user}}<br>공적 줄 ${k['공적'] || 0} · 사적 줄 ${k['사적'] || 0} · 히로인 축 ${k['히로인'] || 0}</p><p class="note">줄 번호는 설정집 v5.2(설정집_v5.2.md)의 줄입니다. 나라 안의 묶음(황실·황정 등)은 그림을 읽기 쉽게 나눈 것이고 설정이 아닙니다.</p>`;
+    return;
+  }
+  const I = img[n.name];
+  const pic = I ? `<img src="${esc(I.p.file)}" alt="" style="object-position:${(I.p.fx ?? .5) * 100}% ${(I.p.fy ?? .5) * 100}%">` : `<div class="ini">${esc(n.no ? [...n.name][0] : '나')}</div>`;
+  const rel = R.edges.filter(e => touches(e, n.name) && visible(e));
+  const li = rel.map(e => {
+    const o = e.a === n.name ? e.b : e.a, arrow = e.dir === '↔' ? '↔' : e.a === n.name ? '→' : '←';
+    const col = e.kind === '히로인' ? '#f9a8d4' : TC[TONE(e.tone)];
+    return `<li><span class="d" style="background:${col}"></span><span><b>${arrow} ${esc(o === '{{user}}' ? '{{user}}' : o)}</b> · ${esc(e.label)}<br><small>${esc(e.kind)} · ${esc(e.tone)}</small></span><small>${e.line}줄</small></li>`;
+  }).join('');
+  el.innerHTML = `<div class="who">${pic}<div><h2>${esc(n.no ? n.name : '{{user}}')}</h2><div class="sub">${esc(FAC[n.faction].full)}${n.title ? ' · ' + esc(n.title) : ''}${n.seat ? ' · ' + esc(n.seat) + '의 자리' : ''}${n.heroine ? ' · 히로인' : ''}</div></div></div>${n.essence ? `<p style="margin:0 0 10px">${esc(n.essence)}${n.line ? ` <small style="color:var(--mute)">(${n.line}줄)</small>` : ''}</p>` : ''}<ul>${li || '<li><span></span><span>보이는 줄이 없습니다.</span><span></span></li>'}</ul><p class="note"><button id="clear">고른 것 풀기</button></p>`;
+  document.getElementById('clear').onclick = () => { st.sel = null; draw(); };
+}
+
+function draw() {
+  const svg = document.getElementById('fig');
+  let s = defs() + `<rect width="${S}" height="${S}" fill="#1a1c20"/>` + (st.view === 'web' ? drawWeb() : drawMind());
+  if (PRINT) s += legendSvg(st.view === 'web' ? '거미줄 — 사람 사이 관계 줄' : '마인드맵 — 세 나라와 28인');
+  svg.innerHTML = s;
+  svg.setAttribute('aria-label', st.view === 'web' ? '28인과 {{user}} 사이의 관계 줄을 거미줄로 그린 그림' : '세 나라 아래 묶음과 28인을 가지로 그린 마인드맵');
+  for (const id of ['mindmap', 'web']) document.getElementById('t-' + id).setAttribute('aria-current', st.view === id ? 'page' : 'false');
+  document.getElementById('cap').textContent = st.view === 'web'
+    ? '거미줄: 고리 안쪽·바깥쪽에 나라별로 앉힌 28인과 가운데 {{user}}. 줄 색은 한편·맞섬·속셈, 분홍 점선은 히로인 축.'
+    : '마인드맵: 가운데 작품 → 세 나라 → 그림용 묶음 → 인물. 바깥 고리는 석판 일곱 자리의 색.';
+  side();
+}
+
+document.getElementById('fig').addEventListener('click', ev => {
+  const g = ev.target.closest('.n');
+  st.sel = g ? (st.sel === g.dataset.n ? null : g.dataset.n) : null;
+  draw();
+});
+const route = () => { st.view = location.hash === '#web' ? 'web' : 'mindmap'; draw(); };
+window.addEventListener('hashchange', route);
+for (const [id, k] of [['k-pub', '공적'], ['k-pri', '사적'], ['k-her', '히로인']]) document.getElementById(id).addEventListener('change', ev => { st.kinds[k] = ev.target.checked; draw(); });
+for (const z of ['z1', 'z2', 'z3']) document.getElementById(z).addEventListener('click', () => {
+  const box = document.getElementById('box');
+  box.classList.remove('z2', 'z3');
+  if (z !== 'z1') box.classList.add(z);
+  for (const y of ['z1', 'z2', 'z3']) document.getElementById(y).setAttribute('aria-pressed', y === z);
+});
+loadPortraits().then(() => {
+  if (PRINT) st.view = PRINT === 'web' ? 'web' : 'mindmap';
+  if (PRINT) { draw(); window.__ready = true; } else route();
+});
+}
+</script>
+</body>
+</html>

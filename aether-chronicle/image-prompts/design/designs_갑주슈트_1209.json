@@ -1,0 +1,725 @@
+{
+ "about": "착용형 갑주 슈트 시험 21장(7인 × 3갈래). 작가 말 1209: \"이미지나 계속 만들어라..... 아이언맨 슈트를 어레인지한 데스티니 건담 슈트로 만들던가... 사람 착용형 시난주 슈트로 만들던가.. 그런 다양한 시도를 해봐.\" 이 세계의 갑주는 사람이 입는 마공학 갑주다. 원작 이름은 작가가 시험용으로 금지를 풀었다. 부정은 비우고, 어긋나면 negative_reserve에서 하나씩 꺼낸다.",
+ "slots_ko": {
+  "A01": "아이언맨식: 몸에 꼭 맞는 정밀 파워드 수트로 원작 기체를 어레인지",
+  "A02": "원작 기체 착용형 직역: 원작 기체의 실루엣·배색·부품을 사람 크기로. sentence에 원작 기체 이름을 한 번 적어 모델이 이름을 아는지 본다",
+  "A03": "자유 시도: 인물 설정에 맞는 다른 어레인지 장르. 원작 이름 없이 생김새만"
+ },
+ "characters": [
+  {
+   "name": "렌",
+   "gender_prefix": "1boy, male focus, adult",
+   "motif_mecha": "Destiny Gundam (ZGMF-X42S, 기동전사 건담 SEED DESTINY)",
+   "setting_basis_ko": "설정집 v5.2 16번 렌 아스카: 외형(뾰족하게 뻗은 검푸른 머리, 붉은 눈, 짙은 눈썹, 20대 초반, 붉은 제복과 갑주 밑 슈트), 무장&갑주(팔찌형 특화 CAD, 근접전 갑주 『데스티니 프레임』, 하이퍼 CAD 연동 분신 잔상과 고출력 마력 날개, 『위상 장갑』을 처음 얹고 『진동검』을 처음 단 갑주), 조짐(분신 잔상과 붉게 번지는 마력 날개), ③-2 위상 장갑(마력이 흐르면 잿빛에서 색이 듦)·진동검(날이 떨며 결을 푸는 칼). 고유색 진홍. 9가 답신: 데스티니 프레임은 사람이 입는 근접전 갑주.",
+   "identity_source_ko": "designs_15칸.json 렌 slot 4(N04 남흑 전투복, PC 두 시점 통과)의 얼굴·머리 태그 'handsome, short hair, spiked hair, messy hair, dark blue hair, red eyes, thick eyebrows, tsurime, toned male'와 gender_prefix '1boy, male focus, adult'를 글자 그대로 씀. 설정집 외형(뾰족한 검푸른 머리, 붉은 눈, 짙은 눈썹)과 맞아 고친 것 없음. slot 1의 black hair는 원작풍이라 쓰지 않음.",
+   "designs": [
+    {
+     "slot": "A01",
+     "label_ko": "아이언 데스티니",
+     "file_name": "렌_A01_아이언_데스티니.png",
+     "approach_ko": "아이언맨식",
+     "concept_ko": "렌을 아이언맨 슈트처럼 몸에 꼭 맞는 진홍·남색 파워드 수트로 데스티니에서 옮겼다. 가슴의 흰 노심, 오른팔뚝 바깥에 칼끝이 팔꿈치를 향하게 접어 붙인 진동검 칼날, 등 위쪽 발생기 둘에서 펼쳐진 반투명 진홍 빛날개, 투구 없이 맨머리.",
+     "uses_origin_name": true,
+     "tags": "1boy, male focus, adult, handsome, short hair, spiked hair, messy hair, dark blue hair, red eyes, thick eyebrows, tsurime, toned male, power armor, sleek armor, form-fitting armor, crimson armor, navy blue armor, glowing chest core, panel lines, smooth plate gauntlets, forearm blade, energy wings, translucent wings, crimson wings, armored boots, standing, arms at sides, clenched hands, full body, front view, looking at viewer, simple background, white background, studio lighting, rim light",
+     "sentence": "An adult man with spiked dark blue hair, red eyes and thick eyebrows stands facing the viewer in a Destiny Gundam inspired armored suit in the style of an Iron Man suit, sleek crimson and navy blue power armor fitted to his human proportions with his head bare and face visible, a glowing white core in the center of his chest, one folded blade lying flat along the outside of his right forearm with its tip pointing back to his elbow, two small emitters on his upper back projecting translucent crimson light wings behind his shoulders, his right fist beside his right thigh on the picture left and his left fist beside his left thigh on the picture right in smooth plate gauntlets. Studio light slides along the polished crimson plates and catches the white core and the crimson wing edges against a plain white background.",
+     "negative": "",
+     "negative_reserve": "helmet, gold trim, mecha, robot, claws, extra fingers, holding weapon, open hand",
+     "notes_ko": "설정 고리: 위상 장갑이 켜진 색(진홍·남색), 진동검은 팔뚝 칼날, 마력 날개는 등 발생기의 빛날개. sentence에 'Destiny Gundam inspired'와 'in the style of an Iron Man suit'를 함께 써 작가 말('아이언맨 슈트를 어레인지한 데스티니 건담 슈트') 그대로 시험한다. 원작 손바닥 포와 아이언맨 리펄서가 겹치는 손바닥 발사구는 PC 기록의 손 뭉개짐을 피하려고 뺐다(손이 통과하면 palm emitters를 더해 본다). N04(남흑 판 전투복·등의 장검)·X04(검은 바디슈트·강철 흉갑·은 권총)와 달리 매끈한 껍데기 갑주와 빛날개다. 아이언맨의 금색이 끼면 예비 부정 gold trim. PC 되풀이 읽기에서 power armor가 다르게 읽힌 적이 있으니 어긋나면 armored suit로 바꾼다. 검수 고침: 팔뚝 칼날을 'one folded blade lying flat along the outside of his right forearm with its tip pointing back to his elbow'로 바꿔 칼끝이 허벅지 옆 오른 주먹 쪽으로 뻗지 않게 했다(forearm blade 태그의 흔한 꼴은 손 너머로 뻗는 칼날). 받쳐 주는 문장 없이 흰 줄·흰 판을 아무 데나 부를 'white accents' 태그를 뺐고(흰색은 가슴 노심 하나), 단어 수에 맞춰 빛 문장의 black panel lines를 덜었다."
+    },
+    {
+     "slot": "A02",
+     "label_ko": "착용형 데스티니",
+     "file_name": "렌_A02_착용형_데스티니.png",
+     "approach_ko": "원작 기체 착용형 직역",
+     "concept_ko": "데스티니 건담을 사람 크기 갑주로 그대로 옮겼다. 얼굴을 드러낸 흰 금속 머리띠의 노란 V핀, 남색 가슴·흰 팔다리·붉은 허리, 어깨 위 흰 부메랑 날, 등에 붙은 접힌 붉은 기계 날개 둘과 그 날개를 따라 자루가 위로 오게 붙인 장검(그림 오른쪽)·포구가 위로 오게 붙인 장포(그림 왼쪽).",
+     "uses_origin_name": true,
+     "tags": "1boy, male focus, adult, handsome, short hair, spiked hair, messy hair, dark blue hair, red eyes, thick eyebrows, tsurime, toned male, armored suit, white headband, yellow v-fin, navy blue chest armor, white arm armor, red waist armor, angular shoulder armor, red wings, mechanical wings, folded wings, sword on back, cannon on back, smooth plate gauntlets, standing, arms at sides, clenched hands, full body, front view, looking at viewer, simple background, white background, studio lighting, rim light",
+     "sentence": "An adult man with spiked dark blue hair, red eyes and thick eyebrows stands facing the viewer in a wearable human-sized armor version of the Destiny Gundam, face visible under a white metal headband crest with a yellow V-fin above his forehead, a navy chest plate, white arm and leg plates, a red waist and angular shoulders each topped with a white boomerang blade, two folded red mechanical wings on his upper back, one long sword hilt-up along the wing on the picture right and one long cannon barrel-up along the wing on the picture left, his right fist beside his right thigh on the picture left and his left fist beside his left thigh on the picture right in smooth plate gauntlets. Studio light gleams on the white plates, and the wing edges glow faintly crimson against a plain white background.",
+     "negative": "",
+     "negative_reserve": "mecha, robot, helmet, faceplate, cockpit, claws, extra fingers, holding weapon, extra limbs, feathers",
+     "notes_ko": "이름 시험 칸: sentence에 'the Destiny Gundam'을 한 번. 원작 배색(흰 머리 V핀, 남색 몸통, 흰 팔다리, 붉은 날개)과 부품(어깨 위 플래시 엣지, 등 날개의 아론다이트와 장거리 포, 원작은 칼이 왼쪽·포가 오른쪽)은 기억으로 적었고 원작 그림을 열어 보지 않았다. 얼굴이 보이게 투구 대신 V핀 머리띠. 원작 눈 밑 붉은 줄은 얼굴 무늬로 번질까 봐 넣지 않았다. 위상 장갑은 켜진 상태, 날개 끝의 희미한 진홍 빛이 마력 날개. 칼과 포는 손에 쥐지 않고 날개에 붙어 있다. 거대 로봇으로 나오면 예비 부정 mecha, robot부터. 검수 고침: 문장에 얼굴이 보인다는 말이 없어 건담 이름이 V핀 투구·면갑을 씌울 수 있었다. 그래서 'face visible under a white metal headband crest'로 얼굴을 열고, 천 머리띠로 읽히지 않게 금속 머리띠로 적었다. 'red wings, folded wings'만으로는 깃털 날개가 나오기 쉬워 'mechanical wings' 태그와 문장의 'red mechanical wings'를 더하고 예비 부정 끝에 feathers를 두었다. 칼과 포가 둘 다 방향 없는 긴 것이라 포가 둘째 칼로 읽힐 수 있어 'one long sword hilt-up', 'one long cannon barrel-up'으로 한 자루씩 위아래를 정했다. 단어 수에 맞춰 'white leg armor' 태그(문장의 white arm and leg plates가 맡음)와 빛 문장의 navy chest를 덜었다."
+    },
+    {
+     "slot": "A03",
+     "label_ko": "특촬 진홍 히어로",
+     "file_name": "렌_A03_특촬_진홍_히어로.png",
+     "approach_ko": "자유 시도: 특촬 변신 히어로 전신 수트",
+     "concept_ko": "특촬 변신 히어로 수트로 옮겼다. 잿빛 골지 바디슈트 위 진홍 가슴판·어깨판, 은빛 팔뚝·정강이 보호대, 빛나는 둥근 버클의 넓은 검은 띠, 왼손목의 진홍 보석 검은 팔찌(변신 팔찌 = 팔찌형 CAD), 그림 오른쪽으로 날리는 긴 진홍 목도리, 뒤에 겹친 진홍 잔상 둘.",
+     "uses_origin_name": false,
+     "tags": "1boy, male focus, adult, handsome, short hair, spiked hair, messy hair, dark blue hair, red eyes, thick eyebrows, tsurime, toned male, grey bodysuit, ribbed bodysuit, crimson chest armor, crimson shoulder pads, crimson scarf, scarf blowing, wide black belt, glowing belt buckle, silver forearm guards, silver shin guards, black bracelet, crimson gem, crimson gloves, crimson boots, afterimage, tokusatsu, superhero, standing, arms at sides, clenched hands, full body, front view, looking at viewer, simple background, white background, studio lighting, rim light",
+     "sentence": "An adult man with spiked dark blue hair, red eyes and thick eyebrows stands facing the viewer with his head bare in a transformation hero suit, an ash grey ribbed bodysuit under crimson chest armor and shoulder pads, silver forearm and shin guards, a wide black belt with a round glowing crimson buckle, a black bracelet with a crimson gem on his left wrist and a long crimson scarf around his neck streaming out to the picture right, two faint translucent crimson afterimages of his silhouette overlapping behind him, his right fist beside his right thigh on the picture left and his left fist beside his left thigh on the picture right in crimson gloves. Studio light shines on the crimson chest armor and silver guards while the grey ribbed suit stays matte against a plain white background.",
+     "negative": "",
+     "negative_reserve": "helmet, mask, multiple boys, clone, claws, extra fingers, wings, sword",
+     "notes_ko": "고른 이유: 가족을 잃고 복수로 싸우는 혈기 에이스는 변신 히어로의 복수 서사와 같고, 팔찌형 CAD가 그대로 변신 팔찌가 된다. 잿빛 바탕 슈트 = 아직 색이 들지 않은 위상 장갑, 진홍 판 = 마력이 흘러 색이 든 장갑, 분신 잔상 = 뒤에 겹친 반투명 진홍 잔상. 날개와 칼을 빼고 목도리로 실루엣을 A01·A02와 갈랐다. N02(붉은 바디슈트)·N15(검은 테크웨어)·X04(검은 바디슈트)와 겹치지 않게 바탕을 잿빛으로 했다. 원작 이름 없음. 잔상이 사람 여럿으로 읽히면 예비 부정 multiple boys, clone. 바탕이 붉게 나오면 부정을 쓰지 않고 grey bodysuit를 문장 첫머리로 더 당긴다. 검수 고침: 장르 낱말 tokusatsu, superhero가 갑주 태그 맨 앞에서 특촬 전면 투구를 끌 수 있어 갑주 태그 끝으로 옮겼고, grey bodysuit·crimson chest armor·scarf·belt를 앞으로 당겼다. 예비 부정 red bodysuit는 긍정의 bodysuit, 정체 태그 red eyes와 낱말이 겹쳐(꺼내면 바디슈트와 붉은 눈을 함께 누름) 뺐고, 특촬 투구 다음으로 나올 만한 mask를 예비 둘째에 두었다."
+    }
+   ],
+   "review": {
+    "issues": [
+     {
+      "slot": "A01",
+      "problem_ko": "'a folded blade along his right forearm'에 칼끝 방향이 없다. forearm blade 태그 그림은 흔히 칼날이 손 너머로 뻗는 꼴이라, 허벅지 옆 오른 주먹 앞으로 칼날이 나와 손과 엉기면 PC 기록의 갈퀴 손이 될 자리다.",
+      "fix_ko": "'one folded blade lying flat along the outside of his right forearm with its tip pointing back to his elbow'로 바꿔 칼끝이 팔꿈치를 향하게 한다."
+     },
+     {
+      "slot": "A01",
+      "problem_ko": "tags의 'white accents'를 받쳐 주는 문장이 없다. 흰 줄이나 흰 판이 아무 데나 붙을 수 있고, 흰색은 가슴 노심 하나뿐이어야 한다. 단어 수도 220 가까이 차 있다.",
+      "fix_ko": "'white accents'를 빼고, 빛 문장의 'black panel lines'를 덜어 단어 수를 맞춘다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "A01과 달리 sentence에 얼굴이 보인다는 말(face visible, head bare)이 없다. 'Destiny Gundam' 이름이 건담 머리(V핀 투구, 면갑)를 통째로 씌울 수 있다. 'white headband'는 끈이 늘어진 천 머리띠로도 읽힌다.",
+      "fix_ko": "문장을 'face visible under a white metal headband crest with a yellow V-fin above his forehead'로 바꾼다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "'red wings, folded wings'만 있어 이 모델이 깃털 날개(천사 날개)를 그리기 쉽다.",
+      "fix_ko": "tags에 'mechanical wings', 문장에 'two folded red mechanical wings on his upper back'를 넣고 예비 부정 끝에 feathers를 둔다(긍정에 없는 낱말)."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "칼과 포가 둘 다 '날개를 따라 붙은 긴 것'인데 위아래 방향이 없다. 포가 둘째 칼로 읽히거나 날개 뒤에서 칼이 갈라질 여지가 있다.",
+      "fix_ko": "'one long sword hilt-up along the wing on the picture right and one long cannon barrel-up along the wing on the picture left'로 한 자루씩 방향을 정한다. 단어 수에 맞춰 'white leg armor' 태그(문장의 white arm and leg plates가 맡음)와 빛 문장의 navy chest를 덜었다."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "갑주 핵심 태그 자리 맨 앞에 장르 낱말 'tokusatsu, superhero'가 있다. 특촬 그림은 대개 전면 투구를 쓴 히어로라 문장의 head bare보다 먼저 투구를 끌 수 있고, '꼭 나와야 할 것을 앞에' 규칙과도 어긋난다.",
+      "fix_ko": "grey bodysuit, ribbed bodysuit, crimson chest armor, crimson shoulder pads, crimson scarf, belt를 앞으로 당기고 tokusatsu, superhero는 갑주 태그 끝(afterimage 뒤)으로 옮긴다."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "예비 부정 'red bodysuit'가 긍정의 'grey bodysuit, ribbed bodysuit'와 bodysuit를 같이 쓰고, 정체 태그 'red eyes'와 red를 같이 쓴다. 꺼내면 바디슈트와 붉은 눈을 함께 누른다(긍정 우선 규칙 5).",
+      "fix_ko": "예비 부정에서 red bodysuit를 빼고, 바탕이 붉게 나오면 grey bodysuit를 더 앞으로 당기는 긍정 고침을 먼저 쓴다. 특촬 투구 다음으로 나올 만한 mask를 예비 둘째에 둔다."
+     }
+    ],
+    "english_only_reading": [
+     {
+      "slot": "A01",
+      "english_only_reading_ko": "뾰족한 검푸른 머리, 붉은 눈, 짙은 눈썹의 성인 남자가 투구 없이 맨얼굴로 정면을 보고 서 있다. 아이언맨풍으로 몸에 꼭 맞는 진홍·남색 파워 아머를 입었는데, 어느 판이 진홍이고 어느 판이 남색인지는 정해지지 않아 섞여 나온다. 'white accents' 때문에 흰 줄이나 흰 판이 어딘가에 붙는다. 가슴 한가운데에 흰 노심이 빛나고, 오른팔뚝을 따라 접힌 칼날이 있지만 칼끝 방향이 없어 손목 너머로 뻗을 수 있다. 등 위쪽 작은 발생기 둘에서 반투명 진홍 빛날개가 어깨 뒤로 펼쳐진다. 두 주먹은 허벅지 옆에 있다(그림 왼쪽이 오른 주먹). 흰 배경에 스튜디오 빛이 진홍 판, 검은 이음선, 노심, 날개 끝에 닿는다. 'Destiny Gundam'과 'Iron Man' 두 이름이 투구나 금색을 끌 수 있다."
+     },
+     {
+      "slot": "A02",
+      "english_only_reading_ko": "같은 얼굴의 남자가 데스티니 건담을 사람 크기 갑주로 옮긴 차림을 했다. 이마 위 흰 머리띠에 노란 V핀이 섰는데, 머리띠가 천 띠로 나올 수 있다. 남색 가슴판, 흰 팔·다리 판, 붉은 허리가 있고, 각진 어깨 위에 흰 부메랑 날이 얹혔다. 등에는 크고 접힌 붉은 날개 둘이 붙었는데 태그가 red wings뿐이라 깃털 날개로 그려질 수 있다. 그림 오른쪽 날개를 따라 긴 칼, 왼쪽 날개를 따라 긴 포가 있다. 둘 다 방향 없는 긴 것이라 포가 둘째 칼로 읽힐 여지가 있다. 두 주먹은 허벅지 옆에 있다. 얼굴이 보인다는 말이 없어서 건담 이름이 V핀 투구와 면갑을 씌울 수 있다. 흰 배경에 흰 판과 남색 가슴이 빛나고 날개 끝이 진홍으로 빛난다."
+     },
+     {
+      "slot": "A03",
+      "english_only_reading_ko": "같은 얼굴의 남자가 맨머리로 서 있다. 옷 태그 맨 앞이 'tokusatsu, superhero'라 먼저 특촬 히어로(대개 전면 투구)로 잡힌다. 잿빛 골지 바디슈트 위에 진홍 가슴판과 어깨판, 은빛 팔뚝·정강이 보호대를 댔다. 둥글게 빛나는 진홍 버클의 넓은 검은 띠를 매고, 왼손목에 진홍 보석이 박힌 검은 팔찌를 찼다. 긴 진홍 목도리가 그림 오른쪽으로 날리고, 뒤에 반투명 진홍 잔상 둘이 겹친다(사람 셋으로 읽힐 여지가 있다). 진홍 장갑을 낀 두 주먹은 허벅지 옆에 있고 진홍 부츠를 신었다. 흰 배경에 빛이 가슴판과 보호대에 닿고, 회색 슈트는 무광이다."
+     }
+    ]
+   }
+  },
+  {
+   "name": "프론탈",
+   "gender_prefix": "1boy, adult, mature male, male focus",
+   "motif_mecha": "Sinanju (MSN-06S, 기동전사 건담 UC)",
+   "setting_basis_ko": "설정집 v5.2 26번 기동대장 프론탈: 외형(키 큰 성인 남성, 짧고 곧은 금발을 뒤로 넘김, 이마 한가운데 비스듬한 흉터, 깃 높은 검은 제복, 눈가만 가리는 붉은 금속 반가면은 출격할 때만 씀, 제복 위에 바로 두르는 심홍색 갑주, 금장 없음, 이음매가 검음, 싸움이 길어지면 장갑에 고대 문양, 왼손바닥 문양), 갑주 『시난주 프레임』(유적의 술식을 옮긴 심홍색 하이브리드 갑주), 무장(검형 CAD와 장총형 CAD), 석판 『공기』(술식을 담는 동안 왼손을 쥐고 있음), 고유 술식(붉은 궤적이 직각으로 꺾이는 기동). 오르비스 = 유적 기반 하이브리드 갑주, 대수장의 기모노·하카마 같은 동양풍 결.",
+   "identity_source_ko": "PC 통과본 P01·P02(PC_일곱사람_디자인_1209.md)의 태그 원문은 PC T5 폴더 designs_p7.json에 있어 이 저장소에서는 읽지 못함. 그래서 설정집 26번 외형과 9나 답신 26번 외형 줄(짧고 곧은 금발 뒤로 넘김, 이마의 비스듬한 흉터, 붉은 반가면, 깃 높은 검은 제복, 심홍 갑주와 검은 이음매)을 기준으로, designs_새인물_넷.json 무색왕후보의 gender_prefix 꼴 '1boy, adult, mature male, male focus'와 4칸 'blonde hair, short hair, straight hair, hair slicked back, forehead', 3칸 'scar on forehead, blue eyes', 공통 'tall male, broad shoulders, handsome'을 글자 그대로 가져옴. 1·2칸의 wavy hair는 설정집의 '곧은 금발'과 어긋나 쓰지 않음. blue eyes는 설정집에 없는 값(무색왕후보 3칸 출처).",
+   "designs": [
+    {
+     "slot": "A01",
+     "label_ko": "아이언 시난주",
+     "file_name": "프론탈_A01_아이언_시난주.png",
+     "approach_ko": "아이언맨식",
+     "concept_ko": "프론탈을 아이언맨 슈트처럼 몸에 꼭 맞는 심홍 파워드 수트로 시난주에서 옮겼다. 금장 없는 민 심홍 판에 검은 이음선, 가슴의 흰 노심, 목에 보이는 검은 제복 깃, 오른팔뚝에 팔꿈치 쪽으로 붙인 검형 CAD 자루, 등 위쪽 추진 핀 둘과 거기서 나와 왼어깨 위에서 직각으로 꺾이는 가는 진홍 빛줄기, 맨머리.",
+     "uses_origin_name": true,
+     "tags": "1boy, adult, mature male, male focus, handsome, tall male, broad shoulders, blonde hair, short hair, straight hair, hair slicked back, forehead, scar on forehead, blue eyes, power armor, sleek armor, form-fitting armor, crimson armor, black seams, glowing chest core, black high collar, smooth plate gauntlets, back thrusters, light trail, armored boots, standing, arms at sides, clenched hands, full body, front view, looking at viewer, simple background, white background, studio lighting, rim light",
+     "sentence": "A tall adult man with short straight blond hair combed back, a slanted scar across the center of his forehead and blue eyes stands facing the viewer in a Sinanju inspired armored suit in the style of an Iron Man suit, sleek plain crimson power armor with black seams fitted to his human proportions, his head bare, a black uniform collar at his neck, a glowing white core in his chest, one sword hilt clipped to his right forearm, pointing back to the elbow, two thruster fins on his upper back trailing a thin crimson light streak bent at a right angle above his left shoulder, his right fist beside his right thigh on the picture left and his left fist beside his left thigh on the picture right in smooth plate gauntlets. Studio light runs along the polished crimson plates against a plain white background.",
+     "negative": "",
+     "negative_reserve": "gold trim, gold ornaments, helmet, mask, mecha, robot, claws, extra fingers, wavy hair",
+     "notes_ko": "설정집의 '금장 없음·검은 이음매'를 지켜 아이언맨과 시난주 둘 다의 금색을 빼고 plain crimson과 black seams로 썼다(금이 끼면 예비 부정 gold trim, gold ornaments). 가면은 출격 때만 쓰는 설정이지만 얼굴이 보이게 이 칸에서는 쓰지 않았다. 왼손은 『공기』로 술식을 담는 손이라 쥔 주먹으로 둔다. 장총형 CAD는 A02·A03에 두고 여기서는 팔뚝의 검형 CAD만 둔다. '제복 위에 두르는 갑주'는 목의 검은 깃으로 남겼다. sentence에 'Sinanju inspired'와 'in the style of an Iron Man suit'를 함께 쓴다. 검수 고침: 'a sword-shaped hilt housed along his right forearm'은 방향이 없어 자루가 오른 주먹 쪽으로 오면 칼을 쥔 손으로 그려질 수 있었다. 그래서 'one sword hilt clipped to his right forearm, pointing back to the elbow'로 바꿨다. 세 칸 모두 설정 고리 '붉은 직각 궤적'이 없고 이 칸이 렌 A01과 부품 배치까지 거의 같아, 등 추진 핀에서 나와 왼어깨 위에서 직각으로 꺾이는 가는 진홍 빛줄기 하나와 light trail 태그를 더했다(흰 배경에 줄이 엉뚱하게 번지면 이 구절부터 뺀다). 단어 수에 맞춰 panel lines 태그, calm, 핀의 short crimson, 빛 문장의 이음선·노심 구절을 덜었다."
+    },
+    {
+     "slot": "A02",
+     "label_ko": "착용형 시난주",
+     "file_name": "프론탈_A02_착용형_시난주.png",
+     "approach_ko": "원작 기체 착용형 직역",
+     "concept_ko": "시난주를 사람 크기 갑주로 그대로 옮겼다. 눈가만 가리고 코와 입은 드러낸 붉은 금속 반가면과 그 왼쪽 관자놀이에서 솟은 가는 날 크레스트, 크고 둥근 어깨갑, 등에서 망토처럼 늘어진 추진 바인더 둘, 그 사이에 오른어깨 뒤에서 오른엉덩이 뒤까지 세운 장총형 CAD, 왼팔뚝 바깥의 타원 방패.",
+     "uses_origin_name": true,
+     "tags": "1boy, adult, mature male, male focus, handsome, tall male, broad shoulders, blonde hair, short hair, straight hair, hair slicked back, forehead, scar on forehead, crimson armor, half mask, red mask, covered eyes, blade crest, rounded shoulder armor, thruster binders, oval shield, rifle on back, black joints, smooth plate gauntlets, standing, arms at sides, clenched hands, full body, front view, looking at viewer, simple background, white background, studio lighting, rim light",
+     "sentence": "A tall adult man with short straight blond hair combed back and a slanted scar across the center of his forehead wears a crimson metal half mask over only his eyes with a slim blade crest rising from its left temple, his nose and mouth uncovered, and stands facing the viewer in a wearable human-sized armor version of the Sinanju, plain crimson plates with black joints, large rounded shoulder armor, two thruster binders hanging from his back like a cape, one long rifle upright between them from behind his right shoulder to behind his right hip, an oval crimson shield on the outside of his left forearm, his right fist beside his right thigh on the picture left and his left fist beside his left thigh on the picture right in smooth plate gauntlets. Studio light gleams on the rounded shoulders and shield against a plain white background.",
+     "negative": "",
+     "negative_reserve": "gold trim, gold ornaments, mecha, robot, helmet, face guard, horns, claws, extra fingers, holding gun",
+     "notes_ko": "이름 시험 칸: sentence에 'the Sinanju'를 한 번. 원작의 외눈 바이저는 설정의 붉은 반가면으로 옮겼다(출격 갑주라 이 칸만 가면을 쓴다). 머리 외뿔은 이마 흉터를 가리지 않게 가면 왼쪽 관자놀이에서 솟는 날 크레스트로 옮겼다. 원작의 금장(아라베스크 장식)은 설정집 '금장 없음'에 따라 민 심홍 판으로 바꿨다. 이름 때문에 금이 끼면 예비 부정 첫 둘. 원작 빔 라이플 = 장총형 CAD(바인더 사이 세로), 원작 방패 = 왼팔뚝 타원 방패, 검형 CAD는 방패 안에 든 것으로 보고 그리지 않았다. 원작 모습은 기억으로 적었다. 가면이 눈을 덮어 blue eyes 태그는 빼고 covered eyes를 썼다. 외뿔이 머리에 난 뿔로 나오면 horns. 검수 고침: 장총을 'barrel above his right shoulder'로 쓰면 세키 1처럼 총이 총신·부품·개머리판으로 갈라지는 꼴이었다. 그래서 세키에서 통한 'one long rifle upright between them from behind his right shoulder to behind his right hip'로 바꿨고, 모델이 모르는 'CAD' 낱말을 영어에서 뺐다. P01에서 가면이 코까지 덮인 것은 예비 부정(face guard)보다 먼저 긍정으로 'his nose and mouth uncovered'를 적었다. 단어 수에 맞춰 바인더의 large·folded, 빛 문장의 black joints를 덜었다."
+    },
+    {
+     "slot": "A03",
+     "label_ko": "붉은 갖춤 갑주",
+     "file_name": "프론탈_A03_붉은_갖춤_갑주.png",
+     "approach_ko": "자유 시도: 붉은 갖춤 무사 갑주와 마공학 융합",
+     "concept_ko": "선봉에서 적장의 머리를 치던 붉은 갖춤(아카조나에) 무사 갑주를 마공학과 섞었다. 검은 끈으로 엮은 심홍 옻칠 미늘판과 강철 관절, 큰 네모 어깨판과 퍼진 허리 드리개 아래 검은 높은 깃 제복, 판 위에 희게 떠오르는 고대 문양을 갖췄다. 드리개 바깥 왼허리에서 허벅지 뒤로 비스듬히 빠지는 칼 한 자루와, 오른어깨 뒤에서 오른엉덩이 뒤까지 세운 장총형 CAD를 찼다.",
+     "uses_origin_name": false,
+     "tags": "1boy, adult, mature male, male focus, handsome, tall male, broad shoulders, blonde hair, short hair, straight hair, hair slicked back, forehead, scar on forehead, blue eyes, samurai armor, crimson lacquered armor, lamellar armor, black lacing, large square shoulder guards, flared tassets, glowing glyphs, black high collar, smooth plate gauntlets, sheathed sword, rifle on back, standing, arms at sides, clenched hands, full body, front view, looking at viewer, simple background, white background, studio lighting, rim light",
+     "sentence": "A tall adult man with short straight blond hair combed back, a slanted scar across the center of his forehead and blue eyes stands facing the viewer with his head bare in red-lacquered samurai armor fused with magitech, crimson lamellar plates laced with black cords over steel joints, large square shoulder guards and a flared skirt of crimson tassets over his black high-collared uniform, white glyphs glowing on the plates, one sword in one black scabbard at his left hip, outside the tassets and angled back behind his left thigh, one long rifle upright from behind his right shoulder to behind his right hip, his right fist beside his right thigh on the picture left and his left fist beside his left thigh on the picture right in smooth plate gauntlets. Studio light glosses the lacquered plates against a plain white background.",
+     "negative": "",
+     "negative_reserve": "kabuto, helmet, gold trim, horns, mecha, robot, claws, extra fingers, holding weapon, two swords, mask",
+     "notes_ko": "고른 이유: 오르비스에는 대수장의 기모노·하카마 같은 동양풍 결이 있고, 붉은 갑주로 맨 먼저 나가 넘어온 무리의 머리를 치는 창은 선봉에서 적장을 노리던 붉은 갖춤 정예와 같은 자리라서. 설정 고리: 검은 이음매 = 검은 끈 엮음, 장갑에 떠오르는 고대 문양 = 판 위의 흰 문양, 유적 술식을 옮긴 하이브리드 = 옻칠 판과 강철 관절의 융합, 제복 위에 두르는 갑주 = 드리개 아래 검은 높은 깃 제복. 투구(가부토)와 금 장식은 쓰지 않아 맨머리와 흉터가 보인다. PC 통과본 P02(제복 위 심홍 갑주와 가면)와 겹치지 않게 큰 네모 어깨판과 퍼진 드리개의 무사 실루엣으로 갈랐다. 원작 이름 없음. 검수 고침: 칼집이 퍼진 드리개 밑으로 들어갔다 나오면 시즈카 하오리 때처럼 두 갈래로 갈라질 자리였고, 왼 주먹 바로 옆이라 칼집을 쥘 여지도 있었다. 그래서 'one sword in one black scabbard at his left hip, outside the tassets and angled back behind his left thigh'로 바꿔 드리개 바깥에서 허벅지 뒤로 한 줄로 빠지게 했다. 장총은 'rifle-shaped CAD'를 'one long rifle'로 바꾸고, 끝을 세키 통과 꼴대로 'to behind his right hip'으로 했다. 단어 수에 맞춰 sleek, faint, slung, 빛 문장의 black cords를 덜었다."
+    }
+   ],
+   "review": {
+    "issues": [
+     {
+      "slot": "A01",
+      "problem_ko": "'a sword-shaped hilt housed along his right forearm'에 방향이 없다. 자루가 오른 주먹 쪽으로 내려오면 칼을 쥔 손으로 그려질 수 있다(손에 아무것도 쥐지 않는 규칙에 어긋남). 'sword-shaped hilt'라는 말도 어색하다.",
+      "fix_ko": "'one sword hilt clipped to his right forearm, pointing back to the elbow'로 바꾼다."
+     },
+     {
+      "slot": "A01",
+      "problem_ko": "세 칸 어디에도 설정 고리 '붉은 직각 궤적'이 없다. 이 칸은 렌 A01과 부품 배치(흰 가슴 노심, 오른팔뚝 장비, 등 위 장치)까지 거의 같아 두 인물이 그림으로 갈리지 않는다.",
+      "fix_ko": "'two thruster fins on his upper back trailing a thin crimson light streak bent at a right angle above his left shoulder'와 'light trail' 태그를 더한다. 단어 수에 맞춰 'panel lines' 태그, calm, 핀의 short crimson, 빛 문장의 이음선·노심 구절을 덜었다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "장총형 CAD를 'barrel above his right shoulder'로 쓴 것은 PC 기록 세키 1에서 총이 총신·부품·개머리판으로 갈라진 꼴과 같다. 'CAD'는 모델이 모르는 낱말이라 글자나 기계 덩어리로 나올 여지가 있다.",
+      "fix_ko": "세키에서 통한 꼴대로 'one long rifle upright between them from behind his right shoulder to behind his right hip'로 바꾼다. 영어에서 CAD는 뺀다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "P01에서 가면이 코까지 덮였는데, 초안은 이것을 예비 부정 face guard로만 막았다. 긍정 우선 순서(긍정 문장 먼저)에 어긋난다.",
+      "fix_ko": "'with a slim blade crest rising from its left temple, his nose and mouth uncovered'로 코와 입이 드러난다고 긍정으로 적는다. 단어 수에 맞춰 바인더의 large·folded와 빛 문장의 black joints를 덜었다."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "'one sword in a black scabbard at his left hip'만으로는 칼집이 퍼진 드리개(tassets) 밑으로 들어갔다 나오는지 정해지지 않는다. 시즈카 하오리 때처럼 두 갈래로 갈라질 자리이고, 바로 옆의 왼 주먹이 칼집을 쥘 여지도 있다.",
+      "fix_ko": "'one sword in one black scabbard at his left hip, outside the tassets and angled back behind his left thigh'로 바꿔 칼집이 드리개 바깥에서 허벅지 뒤로 한 줄로 빠지게 한다."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "'rifle-shaped CAD'는 모델이 모르는 낱말이다. 끝을 'to his right hip'으로 써서 세키 통과 문장('같은 쪽 엉덩이 뒤까지')과도 다르다.",
+      "fix_ko": "'one long rifle upright from behind his right shoulder to behind his right hip'으로 바꾼다. 단어 수에 맞춰 sleek, faint, slung, 빛 문장의 black cords를 덜었다."
+     }
+    ],
+    "english_only_reading": [
+     {
+      "slot": "A01",
+      "english_only_reading_ko": "키 크고 어깨 넓은 성인 남자가 짧고 곧은 금발을 뒤로 넘기고 정면을 보고 서 있다. 이마 가운데에 비스듬한 흉터가 있고 눈은 푸르며, 투구 없이 맨머리다. 시난주풍과 아이언맨풍이 섞인, 몸에 꼭 맞는 민 진홍 파워 아머에 검은 이음선이 있다. 목에는 검은 높은 깃이 보이고 가슴 한가운데에 흰 노심이 빛난다. 오른팔뚝을 따라 '칼 꼴 자루'가 들어 있는데 무엇인지와 방향이 흐려, 손 가까이 그려지면 칼을 쥔 손이 될 수 있다. 등 위쪽에 짧은 진홍 추진 핀 둘이 있다. 두 주먹은 허벅지 옆에 있다. 흰 배경에 빛이 진홍 판을 따라 흐르고 검은 이음선에서 어두워진다. 렌 A01과 구도·부품이 거의 같고, 프론탈만의 붉은 직각 궤적은 보이지 않는다."
+     },
+     {
+      "slot": "A02",
+      "english_only_reading_ko": "같은 금발과 흉터의 남자가 눈만 가리는 붉은 금속 반가면을 썼다. 문장에 코와 입이 드러난다는 말이 없어 가면이 코까지 내려올 수 있다. 가면 왼쪽 관자놀이에서 가는 날 모양 크레스트가 솟는다. 시난주를 사람 크기로 옮긴 민 진홍 판에 검은 관절이 있고, 어깨갑은 크고 둥글다. 등에서 큰 추진 바인더 둘이 접힌 망토처럼 늘어지고, 그 사이에 'rifle-shaped CAD'가 서 있다. 총신이 오른어깨 위로 솟는 꼴이라 세키 1처럼 총이 갈라질 수 있고, CAD라는 낱말은 무엇을 그릴지 흐리다. 왼팔뚝 바깥에 타원 방패가 있고 두 주먹은 허벅지 옆에 있다. 흰 배경에 빛이 둥근 어깨와 방패에 닿는다."
+     },
+     {
+      "slot": "A03",
+      "english_only_reading_ko": "같은 얼굴의 남자가 맨머리로 서 있고 눈은 푸르다. 붉은 옻칠 무사 갑주에 마공학이 섞였다. 검은 끈으로 엮은 진홍 미늘판, 매끈한 강철 관절, 큰 네모 어깨판이 있고, 퍼진 진홍 드리개 치마 밑으로 검은 높은 깃 제복이 보인다. 판 위에 희미한 흰 문양이 빛난다. 왼허리에 검은 칼집의 칼 한 자루가 있는데, 드리개 밑을 지나는지 정해지지 않아 칼집이 갈라질 자리다. 바로 옆의 왼 주먹이 칼집을 쥘 여지도 있다. 오른어깨 뒤에서 오른엉덩이까지 'rifle-shaped CAD'가 세워져 있다. 두 주먹은 허벅지 옆에 있다. 흰 배경에 빛이 옻칠 판과 검은 끈을 비춘다."
+     }
+    ]
+   }
+  },
+  {
+   "name": "리본즈",
+   "gender_prefix": "1boy, adult, male focus",
+   "motif_mecha": "Reborns Gundam (CB-0000G/C 리본즈 건담, 기동전사 건담 00)",
+   "setting_basis_ko": "설정집 v5.2 11번 국방위원장 리본즈. 외형: '연녹색 짧은 머리, 보랏빛 눈, 가는 체구의 중성적인 청년. 연산망에 접속하면 눈이 금빛으로 빛난다. 흰색과 보라색의 고위직 예복'. 수단: '연합 전술 연산망의 최상위 권한, 아군 갑주의 하이퍼 CAD에 개입, 본인도 갑주를 입고 싸울 수 있는 최상급 조정자'. 전력표: '지휘급(직접 갑주를 입으면 결전급)', 무대는 '직접 갑주를 입은 공중전'. 한계: '재밍·술식 간섭에 연산망이 끊긴다'. 입는 갑주의 이름과 꼴은 설정집에 없다(9가 답신 5번, 작가가 고를 몫). 그래서 꼴은 원작 기체로 채우고, 고유색은 예복의 흰·보라와 연산망 접속 때의 금빛으로 잡았다.",
+   "identity_source_ko": "designs_15칸.json 리본즈 slot 1(원작풍 백의)에서 가져왔다. 이 칸은 V9 N01에서 짝짝이 눈이 나왔지만, 부정의 heterochromia를 빼고 같은 seed로 다시 그려 통과했다(PC_X02_디자인_1209.md). 얼굴·머리·눈 태그 'bishounen, androgynous, slender, beautiful face, light green hair, short hair, layered hair, bangs, purple eyes, pale skin, long eyelashes'와 문장 구절 'short layered light green hair, purple eyes and fine androgynous features'를 글자 그대로 옮겼다. 설정집 v5.2 외형(연녹색 짧은 머리, 보랏빛 눈, 중성적인 청년)과 어긋나지 않는다.",
+   "designs": [
+    {
+     "slot": "A01",
+     "label_ko": "아이언 리본즈",
+     "file_name": "리본즈_A01_아이언_리본즈.png",
+     "approach_ko": "아이언맨식 정밀 파워드 수트",
+     "concept_ko": "리본즈 건담을 아이언맨 슈트처럼 몸에 꼭 맞는 흰·보라 파워드 수트로 어레인지했다. 원작의 GN 드라이브를 가슴 한가운데 금빛 노심으로 옮겼다. 투구는 두꺼운 마디 목깃 속으로 접혀 머리와 얼굴이 드러난다.",
+     "uses_origin_name": true,
+     "tags": "1boy, adult, male focus, bishounen, androgynous, slender, beautiful face, light green hair, short hair, layered hair, bangs, purple eyes, pale skin, long eyelashes, power armor, form-fitting armor suit, sleek white armor plates, violet accent plates, glowing gold chest core, segmented abdomen plates, segmented metal collar, glowing forearm ports, smooth plate gauntlets, white armored boots, human proportions, face visible, clenched fists, arms at sides, full body, standing, front view, simple background, white background, studio lighting",
+     "sentence": "An adult man with short layered light green hair, purple eyes and fine androgynous features stands facing the viewer in a sleek form-fitting white and violet power armor suit in the style of an Iron Man suit, metal plates covering his arms and legs, a round gold core glowing in his chest, his head and face uncovered above a thick segmented metal collar, two small cone thrusters between his shoulder blades, his right fist clenched beside his right thigh on the left of the image and his left fist beside his left thigh on the right of the image. Soft studio light slides along the polished white enamel plates and fine seams while the gold core glows warm on the violet chest panels, against a plain white background.",
+     "negative": "",
+     "negative_reserve": "helmet, claws, red, robot, mecha, bulky, extra fingers",
+     "notes_ko": "이름은 문장에 'Iron Man'만 한 번 쓰고 건담 기체 이름은 뺐다(A02와 견주기 위해). 배색은 리본즈 예복의 흰·보라로 했고, 가슴 노심의 금빛은 설정집의 '연산망에 접속하면 금빛으로 빛나는 눈'에서 땄다. 원작 표식은 GN 드라이브를 아크 원자로 자리(가슴 노심)로 옮기고, 등의 작은 원뿔 추진기 둘로 줄였다. PC 기록에서 갑주 손이 갈퀴로 뭉개진 일이 있어 손바닥 발사구를 팔뚝 발사구로 옮겼고, 두 손은 허벅지 옆 주먹으로 두었다. 투구는 목깃 속으로 접힌 꼴이라 tags·sentence 어디에도 helmet을 쓰지 않았다. heterochromia는 부정에 넣었을 때 오히려 그려졌던 낱말이라 예비에도 넣지 않았다. 예비의 red는 이름 때문에 아이언맨의 빨강·금 배색이 덮칠 때 꺼낸다. 15칸 slot 4(검은 판·회색 바디슈트·레이피어), X04(금 육각판 흰 바디슈트·하네스)와 겹치지 않게 금은 노심에만 썼다. 태그+문장 약 200단어. 검수 고침: A02와 똑같던 노란 V자 크레스트·머리띠를 빼고 머리를 드러낸 채 두꺼운 마디 금속 목깃으로 바꿨다. 15칸 slot 2(흰·보라 밀착 전투복)와 갈리게 'metal plates covering his arms and legs'를 더했고, 등 추진기는 GN 드라이브 고리인 작은 원뿔 추진기로 바꿨다."
+    },
+    {
+     "slot": "A02",
+     "label_ko": "착용형 리본즈 건담",
+     "file_name": "리본즈_A02_착용형_리본즈_건담.png",
+     "approach_ko": "원작 기체 착용형 직역",
+     "concept_ko": "리본즈 건담의 흰 판·붉은 장식·회색 관절, 이마 띠의 노란 V자 크레스트와 붉은 보석, 등 한가운데 원뿔 추진기에서 펼친 큰 흰 핀 넷, 왼팔 방패를 사람 크기 갑주로 그대로 옮겼다.",
+     "uses_origin_name": true,
+     "tags": "1boy, adult, male focus, bishounen, androgynous, slender, beautiful face, light green hair, short hair, layered hair, bangs, purple eyes, pale skin, long eyelashes, wearable armor suit, human-sized armor, white armor plates, red accents, yellow v-shaped crest, crest headband, four large white fin units on back, glowing cone thruster on back, white shield on forearm, smooth plate gauntlets, human proportions, face visible, clenched fists, arms at sides, full body, standing, front view, simple background, white background, soft studio lighting",
+     "sentence": "An adult man with short layered light green hair, purple eyes and fine androgynous features stands facing the viewer in a wearable human-sized armor version of the Reborns Gundam, white plates with red accents and grey joints, a yellow V-shaped crest with a small red gem on a white headband above his uncovered face, four long white fin units fanned outward from a glowing cone thruster at the center of his back, a white shield strapped to his left forearm, his right fist clenched beside his right thigh on the left of the image and his left fist beside his left thigh on the right of the image. Soft studio light gleams on the white enamel plates and the yellow crest while the cone glows pale gold between the fins, against a plain white background.",
+     "negative": "",
+     "negative_reserve": "robot, mecha, helmet, giant, claws, rifle, feathered wings, extra fingers",
+     "notes_ko": "원작 기체 이름이 통하는지 보는 칸이라, 문장에 'Reborns Gundam'을 한 번 썼다. 옮긴 것은 원작 배색(흰·빨강·노랑·회색, 판매처 설명 기준), 노란 V자 크레스트와 이마의 붉은 센서, 등의 대형 GN 핀 팽 넷, GN 드라이브 원뿔, 방패다. 손에는 아무것도 쥐지 않게 하려고 GN 버스터 라이플을 뺐다(등에 걸면 핀과 엉킨다). 원뿔 빛은 원작의 초록 대신 연산망의 금빛으로 했다. 초록은 다른 인물의 고유색과도 겹친다. 방패는 인물의 왼팔에 있으니 그림에서는 오른쪽에 온다. 이름 때문에 사람 없는 기계가 그려질 위험이 가장 커서 예비 맨 앞에 robot, mecha를 두었다. 원작 그림은 직접 열어 보지 못했다(gundam.fandom.com이 이 세션 네트워크에서 막힘). 생김새는 알고 있는 것과 웹 검색 요약으로 맞췄다. 태그+문장 약 213단어. 검수 고침: 'above his bare face'를 'above his uncovered face'로 바꿨다(bare가 노출 태그와 이어질 여지를 없앰). A01의 크레스트를 빼서 V자 크레스트·붉은 보석 머리띠는 이제 이 칸에만 있다."
+    },
+    {
+     "slot": "A03",
+     "label_ko": "군주 법의 갑주",
+     "file_name": "리본즈_A03_군주_법의_갑주.png",
+     "approach_ko": "자유 시도: 판금·장의 융합 군주 법의 갑주",
+     "concept_ko": "상아빛 판금과 흰·보라 장의를 합친 발목 길이의 법의 갑주다. 머리 뒤로 부채꼴 깃판이 솟고, 가슴판의 금 보석을 보라 회로선이 감싼다.",
+     "uses_origin_name": false,
+     "tags": "1boy, adult, male focus, bishounen, androgynous, slender, beautiful face, light green hair, short hair, layered hair, bangs, purple eyes, pale skin, long eyelashes, ivory plate armor, armored robe, tall fan-shaped collar plate, sculpted ivory breastplate, round gold gem on breastplate, glowing violet circuit lines, long tapered shoulder plates, layered white and purple robe panels, ankle-length robe, smooth plate gauntlets, human proportions, face visible, clenched fists, arms at sides, full body, standing, front view, simple background, white background, soft studio lighting",
+     "sentence": "An adult man with short layered light green hair, purple eyes and fine androgynous features stands upright facing the viewer in ivory plate armor fused with long robes, a tall fan-shaped collar plate rising behind his head, a sculpted breastplate traced with thin violet circuit lines around a round gold gem, long tapered shoulder plates, and layered white and purple robe panels falling from his armored waist to his ankles, his right fist clenched beside his right thigh on the left of the image and his left fist beside his left thigh on the right of the image. Cool even light catches the polished ivory plates and the satin sheen of the purple robe while the violet lines glow faintly, against a plain white background.",
+     "negative": "",
+     "negative_reserve": "cape, halo, helmet, claws, wings, extra fingers",
+     "notes_ko": "고른 이유: 리본즈는 흰·보라 고위직 예복을 입고 앉아서 내려다보며, 자신을 진화의 완성형이라 믿는 사람이다. 그래서 몸에 붙는 수트보다 발목까지 내려오는 법의 실루엣과 머리 뒤 부채꼴 깃판이 그 오만을 가장 잘 보여 준다. 보라 회로선과 가슴의 금 보석이 전술 연산망 고리다. 원작 이름은 쓰지 않았다. A01(몸에 붙는 수트)·A02(등의 큰 핀 넷)와는 기둥꼴 실루엣으로 갈린다. 15칸 slot 14(성기사: 사슬갑·휘장·망토·금 서클릿), slot 11(반투명 로브·은 서클릿), slot 4, X04와 겹치지 않게 망토·서클릿 없이 깃판과 판금 장의로 했다. 예비의 halo는 부채꼴 깃판이 머리 위 고리로 바뀔 때 쓴다. 태그+문장 약 205단어."
+    }
+   ],
+   "review": {
+    "issues": [
+     {
+      "slot": "A01",
+      "problem_ko": "A01과 A02가 같은 머리 장식을 쓴다. tags의 'yellow v-shaped crest, crest headband'가 글자까지 똑같고, 문장도 둘 다 이마 머리띠 위의 노란 V자 크레스트다. 검수 7번(세 갈래가 투구에서 갈리는가)에 걸린다. 그려 놓으면 A01과 A02가 배색과 등 핀으로만 갈린다.",
+      "fix_ko": "A01에서 크레스트·머리띠 태그와 문장을 뺐다. 아이언맨 투구가 목으로 접혀 들어간 꼴로 머리와 얼굴을 드러내고 두꺼운 마디 금속 목깃('segmented metal collar', 'his head and face uncovered above a thick segmented metal collar')을 달았다. 원작 고리는 GN 드라이브를 가슴 노심 자리로 옮긴 것과 등의 작은 원뿔 추진기 둘로 남겼다."
+     },
+     {
+      "slot": "A01",
+      "problem_ko": "크레스트를 빼고 나면 15칸 slot 2(흰·보라 밀착 전투복, 금 장식, 가슴판, 높은 깃)와 가까워진다. 'form-fitting armor suit'와 'high armored collar'만으로는 갑주가 아니라 가슴판 붙은 바디슈트로 그려질 수 있다.",
+      "fix_ko": "문장에 'metal plates covering his arms and legs'를 더해 팔다리까지 판으로 덮인 갑주로 읽히게 했다. 'high armored collar'는 'segmented metal collar'로 바꿨다."
+     },
+     {
+      "slot": "A01",
+      "problem_ko": "'two compact thrusters between his shoulder blades'는 정면 구도에서 안 보인다. 어깨 위로 엉뚱하게 튀어나올 수 있고, 원작 고리로도 약하다.",
+      "fix_ko": "'two small cone thrusters between his shoulder blades'로 바꿨다. 정면에서 안 보이는 것은 그대로지만, 원작의 GN 드라이브 원뿔을 잇는 고리가 된다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "'above his bare face'의 bare가 bare shoulders·bare chest 같은 노출 태그와 이어질 여지가 있다. 노출 없는 인물이다. 또 등 가운데 원뿔은 정면에서 안 보여서 빛나는 원뿔이 가슴 쪽으로 옮겨 그려질 수 있다(작은 흠).",
+      "fix_ko": "'above his uncovered face'로 바꿨다. 원뿔 자리는 문장에 'at the center of his back'으로 이미 정해져 있어 그대로 두었다."
+     }
+    ],
+    "english_only_reading": [
+     {
+      "slot": "A01",
+      "english_only_reading_ko": "(초안) 가는 체구에 중성적인 얼굴의 성인 남자다. 층진 짧은 연녹색 머리에 앞머리, 보라 눈, 흰 피부, 긴 속눈썹. 몸에 붙는 흰 판 파워 아머에 보라 덧판을 댔고, 가슴 가운데 둥근 금빛 노심, 마디진 배판, 높은 갑주 목깃, 팔뚝에 빛나는 구멍, 매끈한 판금 건틀릿, 흰 갑주 장화를 갖췄다. 이마에는 가는 머리띠와 노란 V자 크레스트가 앞머리 위에 얹혀 있다. 오른주먹은 그림 왼쪽 허벅지 옆, 왼주먹은 그림 오른쪽 허벅지 옆이다. 등의 작은 추진기 둘은 정면이라 거의 안 보인다. 흰 배경에 스튜디오 빛. 'Iron Man'이라는 이름이 빨강·금 배색이나 얼굴을 덮는 면갑을 끌어올 수 있지만, face visible 태그와 hair uncovered가 이를 누른다. 머리 장식이 A02와 똑같아 보인다."
+     },
+     {
+      "slot": "A02",
+      "english_only_reading_ko": "(초안) 같은 얼굴의 남자가 흰 판에 붉은 장식, 회색 관절의 착용형 갑주를 입고 정면으로 선다. 이마의 흰 머리띠에 노란 V자 크레스트와 작은 붉은 보석이 있다. 등 가운데 빛나는 원뿔에서 흰 긴 핀 넷이 바깥으로 펼쳐져 어깨 뒤로 날개처럼 보인다. 왼팔뚝에 묶인 흰 방패가 그림 오른쪽 허벅지 옆을 가리고, 두 주먹은 허벅지 옆이다. 모델이 'Reborns Gundam'을 알면 원작 배색과 핀 꼴이 끌려오고, 모르면 흔한 건담풍 흰·빨강 갑주가 된다. 원뿔은 정면에서 안 보이므로 금빛이 핀 사이, 곧 머리 뒤에 번지는 꼴이 된다."
+     },
+     {
+      "slot": "A03",
+      "english_only_reading_ko": "(초안) 같은 얼굴의 남자가 상아빛 판금 흉갑과 길고 끝이 가는 어깨판을 입고, 허리에서 발목까지 겹친 흰·보라 장의 자락을 늘어뜨린 채 곧게 선다. 머리 뒤로 높은 부채꼴 깃판이 솟는데, 후광처럼 보일 수 있다(예비 halo로 대비했다). 흉갑 가운데 둥근 금 보석을 가는 보라 빛선이 감싸고, 두 주먹은 허벅지 옆 자락 앞에 있다. 흰 배경에 차분하고 고른 빛, 보라 자락에 비단 윤이 돈다. concept_ko와 어긋나는 곳이 없다."
+     },
+     {
+      "slot": "A01 고친 판",
+      "english_only_reading_ko": "같은 얼굴의 남자다. 머리와 얼굴은 모두 드러나 있고, 목에는 두꺼운 마디 금속 목깃이 있다. 몸에 붙는 흰 판 수트에 보라 덧판을 댔고, 팔다리까지 금속 판이 덮는다. 가슴에 금빛 노심이 있고 두 주먹은 허벅지 옆이다. A02(머리띠 V자 크레스트, 등 핀 넷, 방패)와 A03(긴 장의, 부채꼴 깃판)과 머리·실루엣이 갈린다."
+     }
+    ]
+   }
+  },
+  {
+   "name": "크루제",
+   "gender_prefix": "1boy, male focus, adult, mature male",
+   "motif_mecha": "Providence Gundam (ZGMF-X13A 프로비던스 건담, 기동전사 건담 SEED, 드라군 시스템)",
+   "setting_basis_ko": "설정집 v5.2 17번 특무사령관 크루제. 외형: '구불거리는 금발, 이마와 눈가를 가린 흰 가면, 검정과 금 장식이 들어간 백색 지휘관복. 가려진 눈과 드러난 입가의 미소'. 병기: '무선 유도 마력 포대 『드라군 시스템』 & 초고감응 공간 인지'. 한계: '억제제가 끊기면 전투를 지속하지 못한다'. 전력표는 결전급으로 다방향 원거리 포격과 기습 감지, 무대는 공중. 설정집에 갑주 줄이 없어서 드라군은 등 포드로, 공간 인지는 이마 보석으로 옮겼다. 배색은 지휘관복의 흰·검정·금에 기존 크루제 통과본이 이어 온 호박색 장식을 더했다.",
+   "identity_source_ko": "designs_15칸.json 크루제 slot 2(원작풍 밀착 전투복)에서 가져왔다. 얼굴·머리 태그 'handsome, tall, blonde hair, medium hair, wavy hair, voluminous hair, white mask, mask covering forehead, covered eyes, pale skin, sharp jawline'와 문장 구절 'voluminous wavy blonde hair and a white mask over his forehead and eyes'를 글자 그대로 옮겼다. slot 2의 V9 그림은 흰 장갑 얼룩 때문에 세 번째에서 멈췄지만, 얼굴·머리·가면에는 탈이 없었다. slot 1(N01 통과)은 은 가면이라, 설정집의 '흰 가면'에 맞는 slot 2 블록을 골랐다. 'smile, closed mouth'는 설정집의 '드러난 입가의 미소'에서 더했다. 가면은 15칸 원칙대로 늘 쓴다.",
+   "designs": [
+    {
+     "slot": "A01",
+     "label_ko": "아이언 프로비던스",
+     "file_name": "크루제_A01_아이언_프로비던스.png",
+     "approach_ko": "아이언맨식 정밀 파워드 수트",
+     "concept_ko": "프로비던스를 아이언맨식 진주빛 흰 파워드 수트로 어레인지했다. 건메탈 관절과 금 이음선, 가슴의 호박빛 노심을 달았다. 등의 납작한 판에 작은 바늘꼴 포드 여덟(드라군)을 붙여 넣어 끝만 어깨 옆으로 보이고, 흰 가면 아래로 미소 띤 입가가 드러난다.",
+     "uses_origin_name": true,
+     "tags": "1boy, male focus, adult, mature male, handsome, tall, blonde hair, medium hair, wavy hair, voluminous hair, white mask, mask covering forehead, covered eyes, pale skin, sharp jawline, smile, closed mouth, power armor, form-fitting armor suit, sleek pearl white armor plates, gunmetal grey joints, glowing amber chest core, high armored collar, compact armored back plate, small pointed pods, smooth gunmetal plate gauntlets, human proportions, clenched fists, arms at sides, full body, standing, front view, simple background, white background, studio lighting",
+     "sentence": "An adult man with voluminous wavy blonde hair and a white mask over his forehead and eyes, his smiling mouth uncovered, stands facing the viewer in a sleek form-fitting pearl white power armor suit in the style of an Iron Man suit, gunmetal joints and thin gold seams, a round amber core glowing in his chest, his hair uncovered above a high armored collar, a compact flat armored back plate with eight small pointed pods docked tightly against it, only their short tips showing beside his shoulders, his right fist clenched beside his right thigh on the left of the image and his left fist beside his left thigh on the right of the image. Studio light slides along the glossy white enamel plates and gold seams while the amber core glows warm, against a plain white background.",
+     "negative": "",
+     "negative_reserve": "helmet, unmasked, claws, red, stains, robot, mecha, bulky",
+     "notes_ko": "설정집에 갑주 줄이 없어 작가 판단이다. 이름은 'Iron Man'만 한 번 쓰고 건담 기체 이름은 뺐다. 배색은 설정집 백색 지휘관복(흰·검정·금)을 갑주로 옮겨 진주빛 흰 판, 건메탈 관절, 금 이음선으로 했다. 노심의 호박빛은 기존 크루제 통과본의 호박 장식을 이었다. 프로비던스 표식은 등의 납작한 판에 붙여 넣은 작은 포드 여덟(드라군)으로 줄였다. PC 기록에서 흰 장갑으로 쥔 손가락 안쪽에 검은 얼룩이 세 번 남았으므로, 손은 흰색이 아닌 건메탈 판금 건틀릿 주먹으로 했다(예비의 stains가 그 대비다). 빨강은 렌의 진홍과 겹치지 않게 쓰지 않았다. 손 뭉개짐을 피하려고 손바닥 발사구는 뺐다. 15칸 slot 4(검은 전투복·흰 흉갑·호박 선·권총), slot 15(어깨 드론 포드 흰 코트)와는 몸에 붙는 전신 판과 등판의 작은 포드로 갈린다. 태그+문장 약 217단어. 검수 고침: 등의 가는 고리 틀(ring frame)은 정면에서 머리 뒤 후광 고리로 읽혀 A02의 방사형 포드와 실루엣이 겹쳤다. 그래서 'compact armored back plate'에 포드를 붙여 넣고 끝만 어깨 옆에 보이게 했다(backpack은 가방으로 그려질 수 있어 쓰지 않음). 'Iron Man'이 얼굴 전체 면갑을 부를 수 있어 문장에 'his smiling mouth uncovered'를 더했다."
+    },
+    {
+     "slot": "A02",
+     "label_ko": "착용형 프로비던스",
+     "file_name": "크루제_A02_착용형_프로비던스.png",
+     "approach_ko": "원작 기체 착용형 직역",
+     "concept_ko": "프로비던스 건담의 짙은·밝은 회색 판과 가슴의 작은 붉은 장식을 옮겼다. 흰 가면 위로 금 V자 크레스트가 솟고, 등의 큰 원판에서 회색 바늘 포드 열하나가 어깨 뒤로 넓게 퍼지며, 왼팔에 긴 회색 방패를 찼다. 가면 아래로 금발과 미소 띤 입가가 드러난다.",
+     "uses_origin_name": true,
+     "tags": "1boy, male focus, adult, mature male, handsome, tall, blonde hair, medium hair, wavy hair, voluminous hair, white mask, mask covering forehead, covered eyes, pale skin, sharp jawline, smile, closed mouth, wearable armor suit, human-sized armor, dark grey armor plates, small red chest accents, gold v-shaped crest, large round disc on back, long grey spike pods, long grey shield on forearm, smooth plate gauntlets, human proportions, clenched fists, arms at sides, full body, standing, front view, simple background, white background, soft studio lighting",
+     "sentence": "An adult man with voluminous wavy blonde hair and a white mask over his forehead and eyes, his hair and smiling mouth uncovered, stands facing the viewer in a wearable human-sized armor version of the Providence Gundam, dark grey and light grey plates with small red accents on the chest, a gold V-shaped crest rising from the top of his white mask, a large round armored disc on his back with eleven long grey spike pods fanned out wide behind his shoulders, a long grey shield strapped to his left forearm, his right fist clenched beside his right thigh on the left of the image and his left fist beside his left thigh on the right of the image. Soft studio light falls across the matte grey plates and the gold crest, against a plain white background.",
+     "negative": "",
+     "negative_reserve": "robot, mecha, helmet, unmasked, giant, halo, claws, rifle, extra fingers",
+     "notes_ko": "설정집에 갑주 줄이 없어 작가 판단이다. 원작 기체 이름이 통하는지 보는 칸이라, 문장에 'Providence Gundam'을 한 번 썼다. 옮긴 것은 원작 배색(회색이 주조, 가슴의 작은 붉은 장식), 등의 크고 둥근 드라군 원판(바늘꼴 포드가 어깨 뒤로 넓게 퍼짐), 왼팔의 긴 복합 방패다. V자 크레스트는 흰 가면 위에서 솟게 해 가면을 투구 장식으로 삼았다(얼굴 아래쪽과 입가가 보임). 손에 쥐지 않게 유디키움 빔 라이플은 뺐다. 빨강은 렌의 고유색 진홍과 겹치지 않게 가슴의 작은 장식으로만 썼다. 원작 배색은 출처마다 '회색'과 '짙은 회색·붉은색'으로 갈렸다(웹 검색 요약). 원작 그림은 직접 열지 못했다(gundam.fandom.com이 이 세션 네트워크에서 막힘). 15칸 slot 4, slot 15(어깨 드론 포드), X04(호박 법랑 흰 갑주)와는 등의 큰 원판 실루엣과 회색 배색으로 갈린다. 태그+문장 약 219단어. 검수 고침: 'like a halo'는 머리 위 빛 고리를 따로 그릴 수 있어 'fanned out wide behind his shoulders'로 바꾸고 예비에 halo를 더했다. 'large round backpack'은 가방으로 그려질 수 있어 'large round disc on back'과 'a large round armored disc on his back'으로 바꿨다. 이름과 V자 크레스트가 건담 머리 투구를 부를 위험이 가장 큰 칸인데 머리를 드러내는 말이 없어서 'his hair and smiling mouth uncovered'를 더했다."
+    },
+    {
+     "slot": "A03",
+     "label_ko": "특촬 악역 간부 수트",
+     "file_name": "크루제_A03_특촬_악역_간부_수트.png",
+     "approach_ko": "자유 시도: 특촬 악역 간부 전신 수트",
+     "concept_ko": "광택 나는 흰 조형 전신 수트에 금 테를 두른 검은 흉갑, 귀 옆까지 솟은 높은 어깨갑, 호박 보석을 박은 금 버클, 등 뒤로 내린 검은 안감 흰 망토를 갖췄다. 가면 한가운데에도 호박 보석이 박혀 있고, 가면 아래로 금발과 미소 띤 입가가 드러난다.",
+     "uses_origin_name": false,
+     "tags": "1boy, male focus, adult, mature male, handsome, tall, blonde hair, medium hair, wavy hair, voluminous hair, white mask, mask covering forehead, covered eyes, pale skin, sharp jawline, smile, closed mouth, round amber gem on mask, sculpted full-body suit, glossy white suit, black chest armor, gold trim, tall flared shoulder armor, ornate gold belt buckle, long white cape, smooth black plate gauntlets, white armored boots, human proportions, clenched fists, arms at sides, full body, standing, front view, simple background, white background, dramatic lighting",
+     "sentence": "An adult man with voluminous wavy blonde hair and a white mask over his forehead and eyes, a round amber gem set in the mask, his hair and smiling mouth uncovered, stands facing the viewer in a glossy white sculpted full-body suit in the style of a tokusatsu villain general, a gold-trimmed black chest armor, tall flared shoulder armor rising beside his ears, an ornate gold belt buckle set with a large amber gem, a long white cape lined in black hanging behind his back from the shoulder armor, his right fist clenched beside his right thigh on the left of the image and his left fist beside his left thigh on the right of the image. Light from the upper left glints on the gold trim and the glossy white suit, against a plain white background.",
+     "negative": "",
+     "negative_reserve": "helmet, unmasked, claws, horns, extra fingers, bulky",
+     "notes_ko": "설정집에 갑주 줄이 없어 작가 판단이다. 고른 이유: 크루제는 늘 가면을 쓰고 온화한 얼굴 뒤에서 판을 키우는 흑막이다. 그래서 가면·망토·장식 흉갑·변신 벨트를 갖춘 특촬 악역 간부가 설정에 가장 가깝다. 가면 이마의 호박 보석은 초고감응 공간 인지를 뜻한다. 배색은 설정집 백색 지휘관복의 흰·검정·금이다. 원작 이름은 쓰지 않았다('tokusatsu'는 장르를 가리키는 낱말이다). 드라군은 A01·A02에 실었으므로 여기서는 높은 어깨갑과 망토로 실루엣을 갈랐다. 망토 테두리가 손을 꿰뚫은 기록(PC C01 아우렐리우스)이 있어 망토는 등 뒤로 내렸고, 장갑은 얼룩 기록을 피해 검은 판금 건틀릿으로 했다. 15칸 slot 4(검은 수트에 흰 흉갑)와 배색이 뒤집힌 꼴이라 망토·높은 어깨갑·금 버클로 갈라 두었다. 예비의 horns는 높은 어깨갑이 뿔로 바뀔 때 쓴다. 태그+문장 약 219단어. 검수 고침: 버클의 'holding a large amber gem'은 손에 쥐는 말로 읽혀 주먹에 보석을 쥐일 여지가 있어 'set with'로 바꿨다. 특촬 전신 수트가 머리까지 덮는 탈을 부를 수 있어 'his hair and smiling mouth uncovered'를 더했고, 220단어를 넘지 않게 둘째 문장의 'the amber gems'를 뺐다."
+    }
+   ],
+   "review": {
+    "issues": [
+     {
+      "slot": "A01",
+      "problem_ko": "등의 'ring frame on back'과 'a slim ring frame ... with eight small pointed pods docked around it'은 정면 구도에서 머리·어깨 뒤의 둥근 후광 고리로 그려진다. ring 낱말이 후광 고리를 부르기도 한다. 그러면 A02(큰 원판에서 바늘 포드 열하나가 후광처럼 퍼짐)와 실루엣이 같아져 검수 7번에 걸린다.",
+      "fix_ko": "고리를 빼고 'compact armored back plate'로 바꿨다. 문장은 'a compact flat armored back plate with eight small pointed pods docked tightly against it, only their short tips showing beside his shoulders'다. A01은 몸에 붙는 가는 실루엣에 포드 끝만 보이고, A02는 크게 펼친 부채꼴로 갈린다. backpack은 가방으로 그려질 수 있어 쓰지 않았다."
+     },
+     {
+      "slot": "A01",
+      "problem_ko": "'Iron Man suit'라는 이름은 얼굴 전체를 덮는 면갑을 부르기 쉽다. 크루제는 가면 때문에 face visible 태그를 쓸 수 없는데, 문장에서 얼굴을 드러내는 말은 'his hair uncovered' 하나뿐이다. 설정집의 '드러난 입가의 미소'가 면갑에 덮일 수 있다.",
+      "fix_ko": "첫 문장의 외형 구절 바로 뒤에 'his smiling mouth uncovered'를 넣었다. 기존 통과 구절은 글자 그대로 두었다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "'fanned out around it like a halo behind his shoulders'의 halo가 머리 위 천사 고리를 따로 그릴 수 있다. 또 'large round backpack'은 둥근 가방(배낭)으로 그려질 여지가 있다.",
+      "fix_ko": "'a large round armored disc on his back with eleven long grey spike pods fanned out wide behind his shoulders'로, 태그는 'large round disc on back'으로 바꿨다. 예비 부정에 halo를 더했다(이제 tags·sentence에는 halo가 없다)."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "머리를 드러내는 말이 한 군데도 없다(hair uncovered도 face visible도 없음). 'Providence Gundam'이라는 이름과 가면 위 V자 크레스트가 건담 머리 투구를 부를 위험은 이 칸이 가장 크다. 투구가 씌워지면 금발과 입가가 다 사라진다.",
+      "fix_ko": "외형 구절 뒤에 'his hair and smiling mouth uncovered'를 넣었다."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "'an ornate gold belt buckle holding a large amber gem'의 holding은 손에 쥔다는 말로 읽힌다. 허벅지 옆 주먹에 호박 보석을 쥐여 줄 여지가 있다(PC 기록: 손에 쥐게 하는 낱말을 빼서 고친 히자쿠라·아글라이아). 또 특촬 전신 수트는 머리까지 덮는 탈을 부르기 쉬운데, 머리를 드러내는 말이 없다.",
+      "fix_ko": "'an ornate gold belt buckle set with a large amber gem'으로 바꾸고, 외형 구절 뒤에 'his hair and smiling mouth uncovered'를 넣었다. 220단어를 넘지 않게 둘째 문장에서 'the amber gems'를 뺐다(가면과 버클의 보석은 태그와 첫 문장에 남아 있다)."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "설정 고리 가운데 드라군이 이 칸에는 없다. 남은 고리는 가면 이마의 호박 보석(초고감응 공간 인지)인데, 그림만 보고 읽히는 고리는 아니다. 그래도 설정집 병기 줄의 둘째 항목이라 검수 10번은 넘는다.",
+      "fix_ko": "고치지 않았다. 드라군을 어깨에 얹으면 15칸 slot 15(어깨 드론 포드)와 겹치기 때문이다. 공간 인지 보석을 이 칸의 고리로 둔다."
+     }
+    ],
+    "english_only_reading": [
+     {
+      "slot": "A01",
+      "english_only_reading_ko": "(초안) 볼륨 있는 웨이브 금발에 이마와 눈을 덮은 흰 가면, 날카로운 턱, 입을 다문 채 미소 짓는 성숙한 장신 남자다. 몸에 붙는 진주빛 흰 파워 아머에 건메탈 관절과 가는 금 이음선을 댔고, 가슴에 둥근 호박빛 노심, 높은 목깃이 있다. 건메탈 판금 건틀릿 주먹은 허벅지 옆에 있다(오른주먹이 그림 왼쪽). 등 뒤 어깨 너머로 가는 둥근 고리 틀과 그 둘레에 붙은 작은 바늘 포드 여덟이 정면에서 머리 뒤 둥근 후광처럼 보인다. 흰 배경. 'Iron Man'이 얼굴 전체를 덮는 면갑을 부를 수 있는데, 얼굴을 드러내라는 말은 머리카락뿐이다."
+     },
+     {
+      "slot": "A02",
+      "english_only_reading_ko": "(초안) 같은 가면 얼굴의 남자가 짙은·밝은 회색 판의 착용형 갑주를 입었고, 가슴에 작은 붉은 장식이 있다. 흰 가면 위로 금 V자 크레스트가 솟아 건담 머리 투구로 굳기 쉽다. 등의 큰 둥근 배낭에서 회색 긴 바늘 포드 열하나가 펼쳐지는데, 'like a halo' 때문에 머리 위에 빛 고리가 따로 생길 수 있고 배낭이 가방으로 그려질 수 있다. 왼팔뚝의 긴 회색 방패는 그림 오른쪽에 있고, 두 주먹은 허벅지 옆이다. 머리나 입이 드러나 있다는 문장이 없다. 등 뒤 둥근 방사형 실루엣이 A01과 겹친다."
+     },
+     {
+      "slot": "A03",
+      "english_only_reading_ko": "(초안) 같은 얼굴의 남자다. 가면 이마에 둥근 호박 보석이 박혔다. 광택 나는 흰 조형 전신 수트(특촬 악역 간부풍)에 금 테 검은 흉갑, 귀 옆까지 솟아 벌어진 어깨갑, 큰 호박 보석의 화려한 금 버클, 흰 갑주 장화를 갖췄다. 검은 안감의 흰 긴 망토가 어깨갑에서 등 뒤로 내려온다. 검은 판금 건틀릿 주먹은 허벅지 옆이고, 빛은 왼쪽 위에서 온다. 'buckle holding a large amber gem'의 holding 때문에 손에 보석을 쥐일 수 있고, 'tokusatsu'와 'full-body suit'가 머리까지 덮는 탈을 부를 수 있다."
+     },
+     {
+      "slot": "A01·A02·A03 고친 판",
+      "english_only_reading_ko": "세 장 모두 흰 가면 아래로 금발과 미소 띤 입가가 드러난다. A01은 몸에 붙는 진주빛 흰 수트로, 등판에 붙여 넣은 포드 끝만 어깨 옆에 보인다. A02는 회색 갑주에 가면 위 금 V자 크레스트가 있고, 등의 큰 원판에서 바늘 포드가 어깨 뒤로 넓게 펼쳐진다. A03은 흰 수트에 검은 흉갑, 높은 어깨갑, 흰 망토를 둘렀다. 세 갈래가 배색(진주 흰, 회색, 흰·검정·금), 머리(맨 가면, V자 크레스트, 호박 보석 가면), 실루엣(가는 몸, 큰 부채꼴, 망토와 높은 어깨)에서 갈린다."
+     }
+    ]
+   }
+  },
+  {
+   "name": "랜슬롯",
+   "gender_prefix": "1boy, male focus, adult",
+   "motif_mecha": "Lancelot Albion (Code Geass): white armor with gold trim over a black inner frame, gold crown crest, energy wing units on the back, forearm shield emitters, heel landspinners, MVS swords at the hips",
+   "setting_basis_ko": "설정집 v5.2의 22번 백기사 랜슬롯. 외형은 '짙은 보랏빛 짧은 머리, 단정한 얼굴의 장신 기사. 은백색 갑주에 푸른 겉옷'. 무장은 '검형 하이브리드 CAD & 초고속 백병전 갑주 『란슬롯 알비온 프레임』'. 조짐은 '흰 갑주가 일직선으로 내려꽂히며 남기는 빛의 궤적'이고, 한계는 기습과 기만책을 쓰지 못한다는 것이다. 오르비스의 유적 기반 하이브리드 갑주다. 고유색은 흰빛 일직선 궤적이다. 디자인_후보_목록 22번에 따라 초록은 제리에·우르키오라 몫이라 쓰지 않는다.",
+   "identity_source_ko": "designs_15칸.json의 랜슬롯(1boy, male focus, adult)에서 V9로 통과한 얼굴 줄을 글자 그대로 가져왔다. A01은 slot 3(N03 통과) 'dark purple hair, short hair, parted bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male'. A02는 slot 4(N04 통과) '…slicked back hair… sharp eyes…'. A03은 slot 2(N02 통과) '…fluffy hair… serious…'. 눈색은 설정집에 없어 통과본의 grey eyes를 따랐다.",
+   "designs": [
+    {
+     "slot": "A01",
+     "label_ko": "아이언 알비온",
+     "file_name": "랜슬롯_A01_아이언_알비온.png",
+     "approach_ko": "아이언맨식 밀착 파워드 수트",
+     "concept_ko": "알비온의 은백·금 배색과 등의 날개 유닛을 아이언맨식 곡면 셸 수트로 줄이고, 설정의 푸른 겉옷은 짙은 푸른 옆판으로 옮겼다. 투구는 목깃 속으로 접혀 보라 머리와 얼굴이 드러나고, 가슴에는 흰빛 원형 노심, 등에는 검형 CAD 한 자루를 오른어깨에서 왼엉덩이까지 사선 한 줄로 멨다.",
+     "uses_origin_name": false,
+     "tags": "1boy, male focus, adult, dark purple hair, short hair, parted bangs, grey eyes, straight eyebrows, handsome, tall, slim, toned male, armored suit, form-fitting armor, silver-white armor, smooth curved plates, panel lines, thin gold edges, deep blue side panels, glowing white chest core, armored high collar, bare head, face visible, wing thrusters on back, sword on back, smooth plate gauntlets, clenched fists, human proportions, standing, arms at sides, solo, full body, front view, looking at viewer, white background, studio lighting, rim light",
+     "sentence": "An adult man with short dark purple hair, grey eyes and a tall slim build stands facing the viewer, head bare above a high armored collar, in a form-fitting silver-white armored suit in the style of an Iron Man suit with fine panel lines, thin gold edges and deep blue side panels, a round white core glowing in his chest, two compact wing thrusters on his shoulder blades and one sword in a single sheath strapped diagonally across his back from the hilt above his right shoulder on the picture's left to the tip behind his left hip, both gauntlets closed into fists beside his thighs, right fist on the picture's left and left fist on the picture's right. Cool studio light slides along the glossy silver-white plates and catches the gold edges, plain white background.",
+     "negative": "",
+     "negative_reserve": "helmet, mask, claws, fused fingers, holding weapon, red, mecha, robot, green",
+     "notes_ko": "원작 이름(랜슬롯 알비온)은 쓰지 않고 'Iron Man'만 써서 A02(원작 이름)·A03(이름 없음)과 견주게 했다. 면갑 투구는 우르키오라 A01에서 시험하고, 여기서는 투구를 목깃에 접어 머리를 드러냈다. 빛은 흰빛만 쓴다. PC 기록에 따라 손은 매끈한 판금 건틀릿으로 허벅지 옆에서 주먹을 쥐고 아무것도 들지 않는다. 칼은 한 자루를 칼집째 등에 사선으로 멨다. N04(흰 유선 판금·청록 선·허리 칼)와는 곡면 셸·푸른 옆판·가슴 노심·등의 칼로 갈랐다. 배경은 PC 문장 검사 금지어인 simple background를 피해 white background로 썼다. 합계 217단어. 검수 고침: 등 칼집이 날개 추진기와 겹쳐 갈라지지 않게, 자루(오른어깨 위, 그림 왼쪽)에서 끝(왼엉덩이 뒤)까지 한 대각선으로 문장에 적음(PC 헤르타·세키 고침과 같은 꼴)."
+    },
+    {
+     "slot": "A02",
+     "label_ko": "착용형 알비온",
+     "file_name": "랜슬롯_A02_착용형_알비온.png",
+     "approach_ko": "원작 기체 착용형 직역",
+     "concept_ko": "랜슬롯 알비온을 사람 크기 갑주로 그대로 옮겼다. 금 테를 두른 흰 판, 검은 속 프레임, 이마의 금 왕관 크레스트, 팔뚝 발생기, 뒤꿈치 바퀴, 등 날개 유닛에서 펼친 흰 빛날개, 왼쪽 허리의 흰 칼집 칼 한 자루를 갖췄다. 설정의 푸른 겉옷은 허리에서 무릎까지 늘어진 푸른 천으로 했고, 흰 날개가 보이게 회색 배경에 세웠다.",
+     "uses_origin_name": true,
+     "tags": "1boy, male focus, adult, dark purple hair, short hair, slicked back hair, grey eyes, straight eyebrows, handsome, sharp eyes, tall, slim, toned male, white armor, gold trim, black inner frame, gold crown crest, forehead crest, white pauldrons, light wings, wing units on back, forearm emitters, deep blue waist cloth, heel wheels, sheathed sword at hip, smooth plate gauntlets, clenched fists, human proportions, face visible, standing, arms at sides, solo, full body, front view, looking at viewer, grey background, backlighting",
+     "sentence": "An adult man with short slicked back dark purple hair, sharp grey eyes and a tall slim build stands facing the viewer in a wearable human-sized armor version of Lancelot Albion from Code Geass: gold-edged white plates over a black inner frame, a gold crown-shaped crest on his forehead sweeping back over his hair, round emitters on his forearms, small wheels in his boot heels, a deep blue cloth hanging from his belt to his knees, two wing units on his upper back spreading thin white light wings, and one sword in a single white sheath along his left hip on the picture's right, both gauntlets closed into fists beside his thighs, right fist on the picture's left and left fist on the picture's right. White backlight shines through the light wings and along the gold-edged plates, plain grey background.",
+     "negative": "",
+     "negative_reserve": "mecha, robot, helmet, mask, pilot suit, green, emerald, brown hair, shield, claws, fused fingers, dual wielding, roller skates",
+     "notes_ko": "원작 이름은 문장에 'Lancelot Albion from Code Geass'로 한 번만 적었다. 이름이 거대 로봇 몸을 부르면 mecha, robot부터 꺼낸다. 원작의 초록 에너지 날개는 이 작품에서 우르키오라·제리에의 고유색이라 흰 빛날개로 바꿨다. 이름 때문에 초록이 끌려오면 green, emerald를 꺼낸다. 원작의 쌍검은 칼 한 자루 규칙에 따라 왼쪽 허리의 칼집 하나로 줄였다. 블레이즈 루미너스는 'shield'가 방패를 들게 할 수 있어 forearm emitters로 썼다. 랜드스피너는 heel wheels로 옮겼다. slot 4 얼굴 줄의 넘긴 머리를 고른 것은 크레스트가 이마에 앉게 하려는 것이다. 합계 219단어. 검수 고침: 흰 빛날개·흰 역광이 흰 배경에 묻혀 N04와 같아 보이지 않게 배경을 grey background·plain grey background로 바꿈. 허리 칼을 'one sword in a single white sheath'로 칼집 하나·흰색으로 정함(X04 랜슬롯 흰 칼집이 검게 나온 기록). 'the'와 끝 문장을 덜어 219단어 유지. 이름이 원작의 갈색 머리 인물·파일럿 슈트를 끌어올 때를 대비해 예비에 pilot suit, brown hair를 더함."
+    },
+    {
+     "slot": "A03",
+     "label_ko": "특촬 백기사",
+     "file_name": "랜슬롯_A03_특촬_백기사.png",
+     "approach_ko": "자유 시도: 특촬 히어로 전신 수트",
+     "concept_ko": "특촬 변신 히어로 전신 수트로 옮겼다. 결 있는 흰 수트에 기사 흉갑 꼴 은 가슴 장갑, 흰빛 버클의 넓은 은 벨트를 두르고, 목에 감은 긴 짙은 푸른 머플러는 등 뒤로 늘어진다. 투구 없이 얼굴과 짧은 보라 머리를 드러낸다.",
+     "uses_origin_name": false,
+     "tags": "1boy, male focus, adult, dark purple hair, short hair, fluffy hair, grey eyes, straight eyebrows, handsome, serious, tall, slim, toned male, bare head, face visible, tokusatsu, hero suit, white full bodysuit, ribbed suit texture, silver chest armor, knight breastplate, silver shoulder guards, wide silver belt, round glowing white buckle, long deep blue scarf, smooth silver plate gauntlets, clenched fists, silver shin guards, white boots, human proportions, standing, arms at sides, solo, full body, front view, looking at viewer, white background, soft lighting",
+     "sentence": "An adult man with short fluffy dark purple hair, grey eyes and a tall slim build stands facing the viewer, head bare, in a white tokusatsu hero bodysuit with a fine ribbed texture, silver chest armor shaped like a knight's breastplate, small silver shoulder and shin guards, a wide silver belt with a round white glowing buckle, and a long deep blue scarf wound around his neck with both ends hanging behind his left shoulder on the picture's right, both gauntlets closed into fists beside his thighs, right fist on the picture's left and left fist on the picture's right. Soft white light falls on the silver breastplate and the glowing buckle and leaves a quiet sheen on the ribbed white suit, plain white background.",
+     "negative": "",
+     "negative_reserve": "helmet, mask, red, claws, fused fingers, insect, cape, mecha",
+     "notes_ko": "고른 이유: 조짐 '흰 갑주가 일직선으로 내려꽂히는 빛의 궤적'이 특촬 히어로의 일직선 킥과 겹친다. 남부터 구하는 성격이 변신 히어로와 맞고, 설정의 '푸른 겉옷'을 히어로의 긴 머플러로 옮길 수 있다. tokusatsu 낱말이 투구나 가면을 부를 수 있어 bare head, face visible을 태그와 문장에 함께 적었다. 어긋나면 helmet, mask를 꺼낸다. 칼은 수트 실루엣을 깔끔하게 두려고 뺐고(검형 CAD는 A01·A02에 있다), 흰빛 버클이 CAD 노심 구실을 한다. 합계 207단어. 검수 고침: 특촬 낱말이 투구·가면을 먼저 부르지 않게 bare head, face visible을 얼굴·몸 태그 바로 뒤(tokusatsu 앞)로 옮김. 태그 long blue scarf를 문장과 같은 long deep blue scarf로 맞춤."
+    }
+   ],
+   "review": {
+    "issues": [
+     {
+      "slot": "A01",
+      "problem_ko": "등에 멘 칼집은 자루 자리(오른어깨 위, 그림 왼쪽)만 적혀 있고 칼집 끝이 어디인지 없다. 같은 등에 날개 추진기 둘이 붙어 있어 칼집이 추진기 뒤에서 끊기거나 두 갈래로 갈라져 칼이 두 자루로 읽힐 수 있다. PC 기록에 시즈카·아이젠의 칼집 갈라짐이 있고, 헤르타·세키는 '어깨 위에서 반대쪽 엉덩이까지 한 줄'로 적어 풀렸다.",
+      "fix_ko": "문장을 'one sword in a single sheath strapped diagonally across his back from the hilt above his right shoulder on the picture's left to the tip behind his left hip'로 바꿔, 대각선 한 줄을 끝점까지 정했다. 208→217단어."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "흰 빛날개에 흰 역광(backlighting)을 주고 흰 배경에 세웠다. A02를 N04(흰 판금, 허리 칼, 넘긴 머리)와 가르는 가장 큰 실루엣이 날개인데, 날개가 바탕에 묻히면 그림이 N04와 거의 같아진다.",
+      "fix_ko": "태그 white background를 grey background로, 문장 끝을 'plain grey background'로 바꿨다. 흰 날개와 흰 판의 윤곽이 살아난다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "'one sheathed sword along his left hip'만으로는 칼집의 색과 한 줄 꼴이 정해지지 않는다. PC 기록에 허리 칼집이 두 갈래로 갈라진 일이 있고, X04 랜슬롯은 흰 칼집이 검게 나왔다.",
+      "fix_ko": "'one sword in a single white sheath along his left hip on the picture's right'로 바꿨다. 'the'와 'gold edges of the plates'를 덜어 219단어를 지켰다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "이름 'Lancelot Albion from Code Geass'는 원작에서 그 기체를 입은 인물의 갈색 머리와 몸에 붙는 슈트까지 끌어올 수 있다. 그런데 예비 부정에 이를 막을 낱말이 없다.",
+      "fix_ko": "negative_reserve에 pilot suit와 brown hair를 가능성 순서 자리에 넣었다. 태그와 문장에는 두 낱말이 없다."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "tokusatsu, hero suit는 태그 앞쪽에 있고 bare head, face visible은 신발 태그 뒤 늦은 자리에 있다. 그래서 특촬의 전면 투구나 가면이 먼저 잡힐 수 있다. 태그는 'long blue scarf'인데 문장은 'deep blue'라 색도 조금 어긋난다.",
+      "fix_ko": "bare head, face visible을 얼굴·몸 태그 바로 뒤, tokusatsu 앞으로 옮겼다(PC 기록대로 꼭 나와야 할 태그를 앞으로). 머플러 태그는 'long deep blue scarf'로 문장과 맞췄다. 207단어."
+     },
+     {
+      "slot": "A01·A03",
+      "problem_ko": "두 갈래 모두 투구 없는 맨머리다. 배색도 설정색이라 은백·푸름으로 같다.",
+      "fix_ko": "고치지 않았다. A01은 높은 장갑 깃, 셸 수트, 등 추진기, 등의 칼이고, A03은 긴 머플러, 바디슈트, 흰빛 버클이라 목과 몸의 실루엣이 갈린다. 면갑 투구 시험은 우르키오라 A01이 맡는다."
+     }
+    ],
+    "english_only_reading": [
+     {
+      "slot": "A01",
+      "english_only_reading_ko": "짙은 보라 짧은 머리에 가르마 앞머리, 회색 눈의 마른 장신 성인 남자가 정면을 보고 흰 배경에 서 있다. 투구는 없고 목에는 높은 장갑 깃이 솟아 있다. 아이언맨풍으로 몸에 꼭 맞는 은백 곡면 판 수트를 입었다. 가는 판 이음선과 가는 금 테두리가 있고, 몸통 옆면은 짙은 푸른 판이다. 가슴 가운데에서 흰 원형 노심이 빛나고, 견갑골에는 작은 날개형 추진기 둘이 붙어 있다. 등에는 칼집에 든 칼 한 자루를 사선으로 메어 자루가 오른어깨(그림 왼쪽) 위로 나와 있지만, 칼집이 어디서 끝나는지는 정해져 있지 않다. 두 손은 매끈한 판금 건틀릿 주먹으로 허벅지 옆에 있다(오른주먹이 그림 왼쪽). 차가운 스튜디오 빛이 광택 나는 은백 판과 금 테를 훑고, 테두리 빛이 돈다. 아이언맨 낱말 때문에 붉은·금 배색이 끼어들 여지가 있다."
+     },
+     {
+      "slot": "A02",
+      "english_only_reading_ko": "뒤로 넘긴 짙은 보라 짧은 머리에 날카로운 회색 눈을 한 장신 남자가 코드기어스의 랜슬롯 알비온을 사람 크기로 옮긴 갑주를 입고 정면으로 서 있다. 검은 속 프레임 위에 금 테 두른 흰 판을 댔다. 이마에는 머리 뒤로 뻗는 금 왕관형 크레스트가 있고, 팔뚝에는 둥근 발생기, 부츠 뒤꿈치에는 작은 바퀴가 달렸다. 벨트에서 무릎까지 짙은 푸른 천이 늘어지고, 등 위쪽 날개 유닛 둘에서 가는 흰 빛날개가 펼쳐진다. 왼쪽 허리(그림 오른쪽)에 칼집에 든 칼이 하나 있고, 두 주먹은 허벅지 옆에 있다. 흰 역광이 빛날개와 금 테를 비추고 배경은 흰색이다. 흰 날개, 흰 빛, 흰 배경이 겹쳐 날개가 거의 안 보일 수 있다. 칼집 색은 정해지지 않았다. 원작 이름이 갈색 머리 인물이나 파일럿 슈트, 초록 날개를 끌어올 여지가 있다."
+     },
+     {
+      "slot": "A03",
+      "english_only_reading_ko": "짙은 보라 짧은 곱슬 머리에 회색 눈의 진지한 장신 남자가 정면으로 서 있다. 특촬 히어로풍의 결 있는 흰 전신 바디슈트를 입었다. 가슴에는 기사 흉갑 꼴의 은 장갑, 어깨와 정강이에는 작은 은 보호대를 댔다. 넓은 은 벨트에 둥근 흰빛 버클이 빛나고, 목에 감은 긴 짙은 푸른 머플러는 두 끝이 왼어깨(그림 오른쪽) 뒤로 넘어간다. 투구 없이 얼굴이 드러나 있다. 두 손은 매끈한 은 판금 건틀릿 주먹으로 허벅지 옆에 있다. 부드러운 흰빛이 은 흉갑과 버클에 닿고, 배경은 흰색이다. tokusatsu와 hero suit가 태그 앞에 있고 bare head가 한참 뒤에 있어, 특촬식 전면 투구나 곤충형 가면이 먼저 그려질 여지가 있다."
+     }
+    ]
+   }
+  },
+  {
+   "name": "우르키오라",
+   "gender_prefix": "1boy, male focus, adult",
+   "motif_mecha": "Murciélago — Ulquiorra Cifer's Resurrección (Bleach), not a robot: high-collared fitted white top flaring into a long open hem, horned helmet on top of the head, huge black bat wings, hollow hole at the base of the throat, green Lanza del Relámpago",
+   "setting_basis_ko": "설정집 v5.2의 15번 함대사령관 우르키오라. 외형은 '창백한 피부, 검은 머리, 초록 눈 아래로 흐르는 눈물 자국 같은 선. 깃이 높은 흰 지휘관 제복에 반듯하게 눌러쓴 제모'. 갑주는 '칠흑의 날개를 펴는 초고속 지휘관 갑주 『무르시엘라고 프레임』'이고, 갑주 내장형 하이퍼 CAD로 『뇌정의 창』을 던진다. 손상 부위는 초고속으로 재생한다. 한계는 흉갑과 그 속의 중추 CAD가 재생되지 않는다는 것이다. 조짐은 칠흑의 날개 그림자다. 디자인_후보_목록 15번 기준으로 고유색은 에메랄드 그린(창·센서)과 칠흑(날개)이고, 날개는 갑주 등판에 단 검은 기계 날개로만 그린다.",
+   "identity_source_ko": "designs_15칸.json의 우르키오라(1boy, male focus, adult)에서 V9로 통과한 얼굴 줄을 글자 그대로 가져왔다. A01은 slot 1(N01 고침 뒤 통과) 'handsome, slender, pale skin, black hair, medium hair, messy hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, expressionless'. A02는 slot 2(원작풍 흑의, 통과)로 messy hair 대신 shoulder-length hair가 들어간 줄이다. A03은 slot 3(N03 통과) 줄에 설정의 '무표정'을 따라 expressionless를 더했다.",
+   "designs": [
+    {
+     "slot": "A01",
+     "label_ko": "아이언 무르시엘라고",
+     "file_name": "우르키오라_A01_아이언_무르시엘라고.png",
+     "approach_ko": "아이언맨식 밀착 파워드 수트",
+     "concept_ko": "무르시엘라고의 흰 윗몸과 2단 해방의 검은 아랫몸을 아이언맨식 두 색 곡면 수트로 옮겼다. 뿔 없는 매끈한 흰 투구는 면갑을 위로 젖혀 얼굴과 눈 밑 초록 선을 드러낸다. 아이언맨의 가슴 노심 자리이자 설정의 흉갑 속 중추 CAD 자리인 가슴 한가운데에 초록 원형 노심을 두고, 등에는 칠흑 금속 날개를 접어 달았다.",
+     "uses_origin_name": false,
+     "tags": "1boy, male focus, adult, handsome, slender, pale skin, black hair, medium hair, messy hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, expressionless, armored suit, form-fitting armor, glossy white upper armor, glossy black leg armor, panel lines, glowing green chest core, white helmet, raised faceplate, face visible, folded black metal wings, smooth plate gauntlets, clenched fists, human proportions, standing, arms at sides, solo, full body, front view, looking at viewer, white background, studio lighting",
+     "sentence": "An adult man with pale skin, messy black hair and green lines running down from his green eyes stands expressionless, facing the viewer, in a sleek form-fitting armored suit in the style of an Iron Man suit, glossy white plates from collar to waist and glossy black plates from hips to feet, a round green core glowing in the center of his chest, a smooth white helmet with its faceplate flipped up so his whole face shows, and two folded black metal wings on his shoulder blades reaching his calves, both gauntlets closed into fists beside his thighs, right fist on the picture's left and left fist on the picture's right. Cold studio light glints along the panel lines of the white plates and the black leg armor, plain white background.",
+     "negative": "",
+     "negative_reserve": "mask, faceless, claws, fused fingers, red, gold, demon, animal ears, mecha, robot",
+     "notes_ko": "원작 이름 없이 'Iron Man'만 썼다. 면갑을 올린 투구는 아이언맨 표식 시험이다. 얼굴이 가려지면 mask, faceless를 꺼낸다(helmet은 긍정에 있어 예비에 두지 않았다). 뇌정의 창은 X04에서 창이 갈라진 기록이 있고 술식으로 만드는 창이라 그리지 않았다. slot 4(검은 바디슈트, 흰 각진 판, 초록 선, 허리 칼)와 X04(흑요 갑주, 흰 휘장, 등의 창)와는 매끈한 셸, 흰·검 위아래 가름, 면갑 투구, 접은 날개로 갈랐다. 합계 211단어. 검수 고침: ① 투구 태그가 A02와 같은 horned helmet이라 두 그림의 머리가 같아지므로, A01은 뿔 없는 매끈한 흰 투구(white helmet, faceplate flipped up)로 바꾸고 두 뿔은 A02 직역에만 남김. ② 노심을 목 밑에서 가슴 한가운데로 옮김(아이언맨 가슴 노심·설정의 흉갑 속 중추 CAD와 맞추고 목 밑 노심인 A02와 가름. 목 밑 둥근 빛은 목걸이 보석으로 읽힐 여지도 있었음)."
+    },
+    {
+     "slot": "A02",
+     "label_ko": "착용형 무르시엘라고",
+     "file_name": "우르키오라_A02_착용형_무르시엘라고.png",
+     "approach_ko": "원작 해방형 착용형 직역",
+     "concept_ko": "블리치 우르키오라의 해방형 무르시엘라고 실루엣을 사람이 입는 갑주로 옮겼다. 목깃 높은 흰 흉갑이 발목까지 퍼지는 흰 장갑 코트 자락으로 이어지고, 머리 위에는 두 뿔 투구, 등에는 크게 펼친 칠흑 박쥐 날개 장치, 목 밑에는 초록 노심을 두었다.",
+     "uses_origin_name": true,
+     "tags": "1boy, male focus, adult, handsome, slender, pale skin, black hair, medium hair, shoulder-length hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, expressionless, black bat wings, spread wings, metal wing frames, white armor, tall high collar, long flared armored coat, black leg armor, white horned helmet, glowing green core at throat, smooth white plate gauntlets, clenched fists, human proportions, face visible, standing, arms at sides, solo, full body, front view, looking at viewer, white background, backlighting",
+     "sentence": "An adult man with pale skin, shoulder-length black hair and green lines running down from his green eyes stands expressionless, facing the viewer, in a wearable human-sized armor version of Murciélago, the released form of Ulquiorra Cifer from Bleach: a white breastplate with a tall high collar flowing into a long white armored coat flaring open to his ankles over black leg armor, a white two-horned helmet on top of his head, a round green core glowing at the base of his throat, and two huge black metal-framed bat wings mounted on his shoulder blades and spread to both sides, both gauntlets closed into fists beside his thighs, right fist on the picture's left and left fist on the picture's right. Pale backlight shows through the black wing membranes and outlines the white coat, plain white background.",
+     "negative": "",
+     "negative_reserve": "animal ears, claws, fused fingers, tail, fur, feathers, demon, hole in chest, mecha, robot",
+     "notes_ko": "원작 이름은 'Murciélago, the released form of Ulquiorra Cifer from Bleach'로 한 번 적었다. 해방형은 머리가 어깨까지 자라므로 slot 2의 shoulder-length hair 줄을 골랐다. 날개는 후보목록 기준대로 맨몸에서 돋지 않게 metal-framed, mounted on his shoulder blades로 적었다. V9 W16에 따라 bat 낱말이 짐승 귀를 부를 수 있어 예비 첫째는 animal ears다. 이름이 2단 해방의 털·꼬리·갈퀴 손이나 맨가슴 구멍을 끌어오면 tail, fur, claws, hole in chest를 꺼낸다. 합계 219단어."
+    },
+    {
+     "slot": "A03",
+     "label_ko": "제모 경갑 지휘관",
+     "file_name": "우르키오라_A03_제모_경갑_지휘관.png",
+     "approach_ko": "자유 시도: 밀착 슈트+부분 장갑(지휘관형 경장)",
+     "concept_ko": "함대 지휘관의 흰 제모와 높은 깃은 그대로 두었다. 몸에 붙는 흰 슈트 위 가슴·팔뚝·정강이에만 검은 장갑을 얹고, 흉갑 한가운데 작은 초록 빛, 등에는 좁은 칼날 날개 둘을 위로 접은 검은 날개 팩을 달았다. 두 손은 지휘관답게 등 뒤 허리에서 모아 쥔 각 잡힌 자세다.",
+     "uses_origin_name": false,
+     "tags": "1boy, male focus, adult, handsome, slender, pale skin, black hair, medium hair, hair between eyes, green eyes, facial mark, green facial markings, vertical lines below eyes, expressionless, white peaked cap, black cap band, white bodysuit, tall high collar, black chest armor, black forearm armor, black shin armor, partial armor, green core on chest, black wing pack, folded blade wings, smooth black plate gauntlets, arms behind back, human proportions, face visible, standing, solo, full body, front view, looking at viewer, white background, soft lighting",
+     "sentence": "An adult man with pale skin, black hair under a white peaked cap with a black band, and green lines running down from his green eyes stands expressionless, facing the viewer, in a fitted white high-collared bodysuit with black armor only on his chest, forearms and shins, a small round green light in the center of the black breastplate, and a slim black wing pack on his upper back holding two long narrow blade wings folded upward behind his shoulders, his back straight and both arms behind him with his gauntleted hands clasped together at the small of his back. Soft white light falls across the matte black breastplate and leaves a clean sheen on the white bodysuit and cap brim, plain white background.",
+     "negative": "",
+     "negative_reserve": "claws, fused fingers, helmet, pilot, long coat, feathers, mecha, robot",
+     "notes_ko": "고른 이유: 설정 외형의 중심이 '깃 높은 흰 지휘관 제복과 눌러쓴 제모'라서, 갑주를 입어도 함대 사령관으로 읽히도록 제모를 남긴 밀착 슈트+부분 장갑을 골랐다. 날개는 위로 접은 칼날 날개 팩이라 A01(아래로 접은 날개)·A02(펼친 박쥐 날개)와 실루엣이 갈린다. slot 4(검은 슈트, 흰 판, 허리 칼)와는 색을 뒤집고(흰 슈트, 검은 부분 장갑) 칼 없이 제모와 날개 팩으로 갈랐다. 설정의 중추 CAD는 흉갑 한가운데의 작은 초록 빛으로 그렸다. 합계 207단어. 검수 고침: 우르키오라는 V9에서 손이 두 번 뭉개졌고(X02 고사리 잎, X04 갈퀴), 두 손을 주머니에 넣어 숨긴 고침만 통과했다. 그래서 디자인_후보_목록 15번의 '손은 늘 등 뒤로 모은 각 잡힌 자세'를 따라 A03만 두 손을 등 뒤 허리에서 모아 쥐게 바꿨다(arms at sides, clenched fists → arms behind back). A01·A02의 허벅지 옆 주먹과 손 처리가 갈려 어느 쪽이 통하는지 견줄 수 있다. 손이 앞으로 나와 뭉개지면 claws, fused fingers를 꺼낸다."
+    }
+   ],
+   "review": {
+    "issues": [
+     {
+      "slot": "A01",
+      "problem_ko": "A01 태그 'horned helmet'과 A02 태그 'white horned helmet'이 같은 낱말이다. 두 그림 모두 흰 두 뿔 투구가 머리 위에 앉아 투구로 갈리지 않는다(검수 항목 7). 게다가 둘 다 흰·검 배색이라, 머리까지 같으면 날개를 접었는지 펼쳤는지 말고는 차이가 약하다.",
+      "fix_ko": "A01을 뿔 없는 매끈한 흰 투구로 바꿨다. 태그는 'white helmet, raised faceplate', 문장은 'a smooth white helmet with its faceplate flipped up so his whole face shows'다. 두 뿔은 원작을 그대로 옮기는 A02에만 남겼다. 아이언맨식 면갑 올림 시험은 그대로 유지된다."
+     },
+     {
+      "slot": "A01",
+      "problem_ko": "노심이 목 밑(at throat)에 있다. 그래서 A01 아이언맨식의 대표 표식인 '가슴의 빛나는 노심'이 빠지고, 설정의 '흉갑 속 중추 CAD'와도 어긋난다. A02도 목 밑 노심이라 자리가 겹친다. 높은 깃 없는 목에 둥근 초록 빛만 있으면 목걸이 보석으로 읽힐 수도 있다.",
+      "fix_ko": "태그를 'glowing green chest core'로, 문장을 'a round green core glowing in the center of his chest'로 바꿨다. 목 밑 노심(원작 구멍 자리)은 A02 직역에만 둔다. 217→211단어."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "세 갈래 모두 두 손을 허벅지 옆에서 주먹을 쥐게 했다. 그런데 우르키오라는 V9에서 손이 두 번 뭉개졌다(X02 고사리 잎 꼴, X04 갈퀴 손). 두 손을 주머니에 넣어 숨긴 고침만 통과 기록이 있다. 허벅지 옆 주먹 고침(X04R1)은 아직 결과가 없다.",
+      "fix_ko": "A03만 디자인_후보_목록 15번의 '손은 늘 등 뒤로 모은 각 잡힌 자세'를 따랐다. 'arms at sides, clenched fists'를 'arms behind back'으로 바꾸고, 문장은 'his back straight and both arms behind him with his gauntleted hands clasped together at the small of his back'으로 썼다. 손가락이 보이지 않아 뭉개질 자리가 없다. 지휘관다운 설정 고리도 하나 더 생긴다. A01·A02의 허벅지 옆 주먹과 손 처리가 갈려 견줄 수 있다. 210→207단어."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "'a white breastplate with a tall high collar' 바로 다음에 'core glowing at the base of his throat'이 온다. 높은 깃이 목을 감싸면 노심이 깃에 가려지거나, 깃 앞면에 박힌 보석처럼 나올 수 있다.",
+      "fix_ko": "고치지 않았다. 219단어로 한도에 닿아 있고, 원작 구멍 자리를 옮기는 직역 슬롯이라 목 밑을 둔다. 그림에서 노심이 깃에 가려지면 'tall collar open at the throat'로 바꾸고 다른 낱말을 덜어 다시 그린다."
+     }
+    ],
+    "english_only_reading": [
+     {
+      "slot": "A01",
+      "english_only_reading_ko": "창백한 피부에 헝클어진 중간 길이 흑발, 초록 눈 밑으로 초록 세로선이 흐르는 무표정한 미남이 정면으로 서 있다. 아이언맨풍의 매끈하고 몸에 꼭 맞는 장갑 수트를 입었는데, 목깃부터 허리까지는 광택 흰 판, 엉덩이부터 발까지는 광택 검은 판이다. 목 밑에서 초록 원형 노심이 빛나는데, 목걸이 보석처럼 보일 수 있다. 흰 두 뿔 투구는 면갑을 정수리 위로 올려 얼굴 전체가 보인다. 견갑골에 단 검은 금속 날개 둘은 접혀서 종아리까지 내려온다. 두 손은 매끈한 판금 건틀릿 주먹으로 허벅지 옆에 있다(오른주먹이 그림 왼쪽). 차가운 스튜디오 빛이 흰 판의 이음선과 검은 다리 장갑을 따라 반짝이고, 배경은 흰색이다. 투구 태그가 A02와 같은 horned helmet이라 두 그림의 머리가 거의 같게 나올 것이다. 아이언맨의 가슴 노심 자리는 비어 있다."
+     },
+     {
+      "slot": "A02",
+      "english_only_reading_ko": "어깨 길이 흑발, 초록 눈 밑 초록 세로선, 창백한 피부의 무표정한 남자가 블리치 우르키오라 쉬퍼의 해방형 무르시엘라고를 사람 크기 갑주로 옮긴 차림으로 정면에 서 있다. 깃이 높은 흰 흉갑이 발목까지 벌어지며 퍼지는 흰 장갑 코트로 이어지고, 그 아래는 검은 다리 장갑이다. 머리 위에는 흰 두 뿔 투구가 앉았고, 목 밑에는 초록 노심이 빛난다. 견갑골에 단 거대한 검은 금속 틀 박쥐 날개 둘이 양옆으로 활짝 펼쳐졌다. 두 손은 매끈한 흰 판금 건틀릿 주먹으로 허벅지 옆에 있다. 옅은 역광이 검은 날개 막을 비추고 흰 코트의 윤곽을 그리며, 배경은 흰색이다. bat 낱말과 뿔 투구가 짐승 귀나 악마 꼴을 부를 수 있다. 이름이 원작의 맨가슴 구멍이나 털, 꼬리를 끌어올 수 있다. 높은 깃이 목 밑 노심을 가릴 수 있다."
+     },
+     {
+      "slot": "A03",
+      "english_only_reading_ko": "창백한 피부의 흑발 남자가 검은 띠를 두른 흰 제모를 반듯이 쓰고, 초록 눈 밑 초록 세로선을 드러낸 무표정으로 정면에 서 있다. 깃이 높은 흰 바디슈트를 몸에 꼭 맞게 입고, 가슴·팔뚝·정강이에만 검은 장갑을 댔다. 검은 흉갑 한가운데에 작은 초록 빛이 있다. 등 위쪽에는 가는 검은 날개 팩이 붙어 있고, 길고 좁은 칼날 날개 둘이 어깨 뒤에서 위로 접혀 있다. 두 손은 매끈한 검은 판금 건틀릿 주먹으로 허벅지 옆에 있다. 부드러운 흰빛이 무광 검은 흉갑에 닿고, 흰 슈트와 제모 챙에 은은한 윤이 돈다. 배경은 흰색이다. 흰 바디슈트가 파일럿 슈트로 읽힐 여지가 조금 있다. 이 인물은 V9에서 손가락이 두 번 뭉개진 적이 있어, 앞에 드러난 주먹 손이 가장 걱정되는 자리다."
+     }
+    ]
+   }
+  },
+  {
+   "name": "코넬리아",
+   "gender_prefix": "1girl, mature female, adult",
+   "motif_mecha": "글로스터 (코드기어스, 코넬리아 리 브리타니아 전용 나이트메어) — 보라·금 배색, 둥글고 큰 겹 견갑, 머리 위 뾰족한 크레스트, 가슴 센서, 갈라진 허리 장갑, 발뒤꿈치 랜드스피너 바퀴, 대형 랜스, 망토",
+   "setting_basis_ko": "설정집 v5.2 5번 코넬리아: 긴 자홍빛 머리, 날카로운 보랏빛 눈매, 금장을 두른 짙은 붉은 군복에 흰 망토. 최전선에서 직접 『유은갑』을 입고 선봉을 이끄는 무인이고, 지상 야전에서 기갑을 이끄는 선두 돌파형이다(571행). 술식 『홍련의 패도』는 검기와 화염 마력을 합친 전선 돌파 술식이고, 조짐은 '선두에서 달려오는 은빛 갑주와 붉은 화염'이다(207행). 『유은갑』(128·493행): 가공한 에테르 코어가 가슴의 푸른 노심이 되고, 은빛 액체금속이 갑주와 검으로 굳는다. 꼴은 장군마다 다르다. 은의 양이 정해져 있어 검을 키우면 갑주가 얇아지고, 노심을 꿰이거나 진동검에 결이 풀리면 녹아 흐른다. 9가 답신은 코넬리아 갑주를 은빛으로 두고, 붉은 것은 군복과 화염으로 두라고 권했다. 어깨 가문 문장은 제국 갑주의 표식이다.",
+   "identity_source_ko": "designs_15칸.json 코넬리아 slot 1(N01)의 얼굴·머리·눈 태그를 글자 그대로 옮겼다(magenta hair, long hair, straight hair, parted bangs, sidelocks, purple eyes, tsurime, eyeliner, beautiful). gender_prefix와 tall female도 같은 파일에서 가져왔다. N01은 1209 PC 다시 그리기에서 통과했다(PC_일곱사람_디자인_1209.md 3절, 반려 목록에 없음). N04 갑주도 21장 모두 통과했다. 설정집 외형(긴 자홍빛 머리, 날카로운 보랏빛 눈매)과 맞는다. N01의 보라 군복은 설정집의 '짙은 붉은 군복'과 어긋나서, A03의 군복 코트는 설정집대로 dark red로 썼다. A03만 머리를 high ponytail로 바꿨다(N04가 braid로 바꾼 것과 같은 방식. N15·X04와 같은 머리지만 실루엣이 갈린다). 겹치지 않게 본 기존 갑주: N04 흑금 판금과 진홍 타바드, N14 백금 성기사, N15 진홍·금 장갑 바디수트와 어깨 추진기, X04 흑철 기사(남), X06 흰 판금과 등 지느러미(남).",
+   "designs": [
+    {
+     "slot": "A01",
+     "label_ko": "아이언 나노 유은갑",
+     "file_name": "코넬리아_A01_아이언_나노_유은갑.png",
+     "approach_ko": "아이언맨식: 아이언맨 나노텍 수트처럼 몸에 꼭 맞는 정밀 파워드 수트로 유은갑과 글로스터를 어레인지했다. 은 바탕은 유은갑, 보라·금 포인트는 글로스터, 가슴 노심은 아크 리액터와 유은갑 노심을 겸한다.",
+     "concept_ko": "가슴의 푸른 노심에서 판 이음선이 부채꼴로 온몸에 퍼진 거울빛 은 파워드 수트다. 은은 손목에서 작은 육각 타일 띠로 멈춰 있다. 아직 덮이지 않은 가는 흰 장갑 주먹과, 투구 없이 높은 은 깃 위로 드러난 맨얼굴이 '노심에서 퍼져 나오는 중'인 순간을 보여 준다.",
+     "uses_origin_name": false,
+     "tags": "1girl, mature female, adult, tall female, magenta hair, long hair, straight hair, parted bangs, sidelocks, purple eyes, tsurime, eyeliner, beautiful, silver power armor, chrome, form-fitting armor, arc reactor, glowing blue core on chest, panel lines, hexagonal pattern, violet armor accents, gold trim, high collar, fitted white gloves, armored boots, human proportions, face visible, clenched hands, standing, full body, front view, simple background, white background, studio lighting",
+     "sentence": "An adult woman with long straight magenta hair, sharp purple eyes and a tall build stands facing the viewer in form-fitting mirror-chrome silver power armor in the style of an Iron Man suit, fine panel lines fanning out from the glowing round blue core in the center of her chest across her shoulders, arms and legs, violet panels and gold trim on her shoulders and hips, her head uncovered above a high silver collar, the silver ending at her wrists in a ring of small hexagonal tiles above thin fitted white gloves, both hands closed into fists beside her thighs, her right fist on the left of the picture and her left fist on the right. Soft studio light slides along the polished silver plates and the thin gold trim, and the blue core casts a faint glow onto the collar against a plain white background.",
+     "negative": "",
+     "negative_reserve": "helmet, mask, red, 1boy, mittens, claws, slime, robot, cape",
+     "notes_ko": "PC 기록(세베루스 2: 액체금속은 판금 건틀릿으로 나왔고, '흘러내림'은 푸른 점액이 되어 얼굴과 가슴에 흘렀고, '판·이음매 없이'는 오히려 판을 불렀다)을 보고 liquid·flowing·dripping·mercury 같은 흐름 낱말은 하나도 쓰지 않았다. 판으로 나오는 성질은 아이언맨식 패널 수트로 받아들였다. '노심에서 퍼져 나오는 꼴'은 노심에서 부채꼴로 뻗는 판 이음선과 손목에서 멈춘 육각 타일 띠로 그린다. 손은 아직 은이 덮지 않은 흰 장갑 주먹으로 두었다(N01의 white gloves, 갑주 손 갈퀴 뭉개짐 회피). 푸른색은 노심 한 곳에만 둔다. 검이 없는 것은 은을 모두 갑주에 쓴 상태라는 설정 고리다(검을 키우면 갑주가 얇아짐). 흰 망토는 매끈한 실루엣을 살리려고 뺐다. 글로스터 이름은 A02 시험과 섞이지 않게 쓰지 않았다(Iron Man만 씀). arc reactor가 남자(토니 스타크)를 부르면 reserve의 1boy를, 붉은 아이언맨 배색이 덮으면 red를 꺼낸다. 수트 전체에 벌집 무늬가 깔려 손목 띠가 안 읽히면 hexagonal pattern 태그만 뺀다. 검수 고침: white gloves를 C01 미유키 고침대로 fitted white gloves(문장은 thin fitted white gloves)로 바꿨다(흰 장갑 주먹이 벙어리장갑 덩어리·검은 얼룩으로 반려된 기록). reserve에 mittens를 넣고 1boy를 앞으로, slime을 뒤로 옮겼다."
+    },
+    {
+     "slot": "A02",
+     "label_ko": "착용형 글로스터",
+     "file_name": "코넬리아_A02_착용형_글로스터.png",
+     "approach_ko": "원작 기체 착용형 직역: 코넬리아 전용 글로스터의 보라·금 배색, 둥근 대형 견갑, 머리 크레스트, 가슴 센서(푸른 노심으로), 갈라진 허리 장갑, 발뒤꿈치 바퀴, 망토, 대형 랜스를 사람 크기 갑주로 옮겼다.",
+     "concept_ko": "짙은 보라 판금에 금 테를 두르고, 금 가문 문장을 단 둥글고 큰 견갑을 얹은 기사형 착용 갑주다. 머리에는 뾰족한 크레스트가 솟은 보라 머리 장식을 쓰고 얼굴은 드러낸다. 두 어깨에서 바닥까지 늘어진 흰 망토 밑 등에 원뿔 랜스 한 자루를 세워 메었고, 오른 어깨 위로 끝만 솟았다.",
+     "uses_origin_name": true,
+     "tags": "1girl, mature female, adult, tall female, magenta hair, long hair, straight hair, parted bangs, sidelocks, purple eyes, tsurime, eyeliner, beautiful, armored suit, purple armor, white cape, long cape, large pauldrons, rounded pauldrons, gold trim, family crest, smooth plate gauntlets, lance, weapon on back, crest headpiece, glowing blue core on chest, armored skirt, human proportions, face visible, clenched hands, standing, full body, front view, simple background, white background, studio lighting",
+     "sentence": "An adult woman with long straight magenta hair, sharp purple eyes and a tall build stands facing the viewer in a wearable human-sized armor version of the Gloucester from Code Geass, deep violet plate armor with gold trim, huge rounded pauldrons bearing gold family crests, a violet headpiece with a tall pointed crest above her uncovered face, a glowing blue core in her breastplate, a split armored skirt, small wheels on the backs of her armored boots, a long white cape hanging from both shoulders to the floor behind her, and one long conical violet lance fixed upright on her back beneath the cape, only its pointed tip rising above her right shoulder on the left of the picture, both smooth plate gauntlets closed into fists beside her thighs. Soft studio light gleams on the violet enamel and gold-edged pauldrons and on the white cape against a plain white background.",
+     "negative": "",
+     "negative_reserve": "robot, mecha, giant, military uniform, helmet, mask, claws, roller skates, gun",
+     "notes_ko": "이름 시험: 'Gloucester'만 쓰면 지명이나 치즈와 겹쳐서 'from Code Geass'를 붙였다. 'knightmare frame'은 거대 로봇을 부를 수 있어 쓰지 않았다. 이름 시험이라 배색은 은빛 유은갑 대신 글로스터의 보라·금으로 두었다. 설정 고리는 푸른 노심, 흰 망토(설정집 외형), 견갑의 가문 문장으로 살렸다. 발뒤꿈치 바퀴는 랜드스피너를 옮긴 것이다. 롤러스케이트로 나오면 reserve의 roller skates를 꺼낸다. 코넬리아 전용 글로스터의 세부(크레스트 모양, 망토 색)는 기억에 기대어 쓴 것이니 작가 확인을 권한다. 그림이 거대 로봇이나 사람 없는 기계로 나오면 reserve를 앞에서부터 꺼낸다. 원작 코넬리아의 보라 군복이 갑주 대신 나오면 military uniform을 꺼낸다. 랜스가 아예 안 보이면 lance 태그를 armored suit 바로 뒤로 옮긴다. 검수 고침: 랜스를 대각선에서 '망토 밑 등에 세워 메고 오른 어깨(그림 왼쪽) 위로 끝만'으로 바꿨다(망토에 끊겨 막대 둘로 보이거나 밑동이 왼 주먹에 붙는 것을 막음). 흰 망토 태그를 갑주 태그 앞쪽으로 옮기고 문장을 '두 어깨에서 바닥까지'로 바꿨다(망토가 빠지던 기록). 'at the heels'는 'on the backs of her armored boots'로, 둘째 문장의 노심 반복 구절은 망토에 닿는 빛으로 바꿨다. reserve에 military uniform을 넣었다(219단어)."
+    },
+    {
+     "slot": "A03",
+     "label_ko": "은빛 날개 경기병",
+     "file_name": "코넬리아_A03_은빛_날개_경기병.png",
+     "approach_ko": "자유 시도: 날개 경기병 갑주(역사 속 돌격 기병 갑주에 마공학 부품을 합친 것). 원작 이름 없이 생김새만으로 쓴다.",
+     "concept_ko": "무릎 길이 짙은 붉은 군복 코트에 금 끈 장식을 달고, 그 위에 푸른 노심을 박은 은 흉갑과 은 견갑을 두른 돌격 기병 갑주다. 등판에서 솟은 높은 아치형 날개 틀 둘이 은 금속 깃털 줄을 달고 머리 위로 휜다. 코트 밖 왼쪽 허리띠에는 은 칼집의 사브르 한 자루를 찼다.",
+     "uses_origin_name": false,
+     "tags": "1girl, mature female, adult, tall female, magenta hair, long hair, high ponytail, parted bangs, sidelocks, purple eyes, tsurime, eyeliner, beautiful, winged hussar, metal wings, silver breastplate, glowing blue core on chest, silver pauldrons, family crest, dark red long coat, gold frogging, smooth plate gauntlets, black riding boots, silver knee guards, sabre, scabbard, human proportions, face visible, clenched hands, standing, full body, front view, simple background, white background, studio lighting",
+     "sentence": "An adult woman with long magenta hair in a high ponytail, sharp purple eyes and a tall build stands facing the viewer in winged cavalry armor, a silver breastplate with a glowing blue core at its center worn over a knee-length dark red coat with gold frogging on the sleeves, silver pauldrons with a gold crest on the left one, smooth plate gauntlets, black riding boots with silver knee guards, and two tall arched wing frames fixed to her backplate, curving up above her head with rows of silver metal feathers, one curved sabre in a single unbroken silver scabbard hanging from a black belt outside the coat at her left hip on the right of the picture, both hands closed into fists beside her thighs. Soft studio light runs along the silver feathers and breastplate and warms the dark red coat and gold frogging against a plain white background.",
+     "negative": "",
+     "negative_reserve": "horse, angel, helmet, fur, halo, holding sword, polearm, claws, cape",
+     "notes_ko": "고른 이유: 코넬리아는 지상 야전에서 기갑을 이끄는 선두 돌파 지휘관이라 돌격 기병의 상징인 날개 경기병 갑주가 맞고, 은 흉갑(유은갑)·짙은 붉은 군복·금장(설정집 외형)이 그대로 겹친다. 실루엣은 머리 위로 솟는 두 날개 틀이라 A01(매끈한 밀착 수트), A02(둥근 큰 견갑·망토·등 랜스)와 확실히 다르다. N04 흑금 판금과 진홍 타바드, N15 진홍 바디수트와 어깨 추진기와도 겹치지 않는다. 날개는 등판에 붙었다고 문장에 적었다. 'mechanical'은 mecha와 글자가 겹쳐 metal wings로 바꿨다. 검은 사브르 한 자루이고, 칼집은 한 줄로 이어진다고 적었다(시즈카·아이젠의 칼집 갈라짐 기록). 흰 망토는 날개와 겹쳐 뺐다. 천사 날개나 후광으로 나오면 reserve의 angel, halo를, 표범 가죽 같은 털이 붙으면 fur를 꺼낸다. 말이 그려지면 horse를, 손이나 등에 긴 창이 생기면 polearm을 꺼낸다. 검수 고침: 흉갑을 코트 위에 입었다고 적고(worn over) 금 끈은 소매에 두었다. 둘째 문장의 gold braid는 땋은 머리로 읽힐 여지가 있어 gold frogging으로 통일했다. 사브르는 '코트 밖 검은 허리띠'에 걸어 칼집이 코트 자락과 겹치지 않게 했다. reserve 맨 앞에 horse를, 뒤쪽에 polearm을 넣었다. 220단어 안에 맞추려고 round·long과 노심 반복 구절을 뺐다(219단어)."
+    }
+   ],
+   "review": {
+    "issues": [
+     {
+      "slot": "A01",
+      "problem_ko": "흰 장갑 주먹: tags에 'white gloves'와 'clenched hands'가 함께 있다. PC 기록에서 흰 장갑 주먹은 두 번 반려됐다. C01 미유키는 두 손이 벙어리장갑 덩어리로 나왔고, 크루제 2는 쥔 손가락 안쪽 검은 얼룩이 세 번 다 남아 멈췄다. 매끈한 손 태그가 없는 셈이다. 'Iron Man' 이름도 손을 붉은 건틀릿이나 갈퀴로 바꿔 놓을 여지가 있다.",
+      "fix_ko": "미유키 고침에서 쓴 '몸에 맞는 가는 흰 장갑'으로 바꾼다. tags는 'fitted white gloves', sentence는 'above thin fitted white gloves'. reserve에 mittens를 더하고, claws는 그대로 둔다. 개념(아직 덮이지 않은 흰 장갑 주먹)은 지킨다."
+     },
+     {
+      "slot": "A01",
+      "problem_ko": "'hexagonal pattern' 태그는 자리가 없이 '무엇이 있다'만 말한다. 아이언맨 나노 수트와 합쳐지면 수트 전체에 벌집 무늬가 깔릴 수 있고, 그러면 '손목에서 멈춘 육각 타일 띠' 곧 퍼져 나오는 중이라는 순간이 안 읽힌다. 영어에는 그 순간을 말하는 낱말이 없어서 그림은 '흰 장갑을 낀 다 만든 은 수트'로 읽힐 것이다. 디자인으로는 흠이 아니다.",
+      "fix_ko": "이번에는 고치지 않는다. 온몸에 벌집 무늬가 나오면 이 태그만 빼고, sentence의 'ring of small hexagonal tiles'만 남긴다(notes_ko에 적음)."
+     },
+     {
+      "slot": "A01",
+      "problem_ko": "reserve 순서: 액체 낱말을 하나도 쓰지 않았으니 slime은 나올 가능성이 낮다. 반대로 'Iron Man'과 'arc reactor'가 토니 스타크를 부를 가능성(1boy)은 높은데 뒤쪽에 있다.",
+      "fix_ko": "순서를 helmet, mask, red, 1boy, mittens, claws, slime, robot, cape로 바꾼다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "랜스와 망토가 같은 등 자리에서 겹친다. 긴 흰 망토가 등 전체를 덮는데 랜스는 '등에 대각선'이다. 끝은 그림 왼쪽 어깨 위, 밑동은 그림 오른쪽 엉덩이 아래인데, 망토 앞인지 뒤인지가 정해지지 않았다. 끝과 밑동이 망토에 끊겨 따로 보이면 세키 1처럼 이어지지 않는 막대 둘(무기 둘)로 읽힌다. 게다가 밑동이 '왼 허벅지 옆 왼 주먹'과 같은 자리에 와서 주먹이 랜스를 쥔 것처럼 보일 수 있다.",
+      "fix_ko": "랜스를 망토 밑 등에 세워 메고, 끝만 오른 어깨(그림 왼쪽) 위로 솟게 한다. 'fixed upright on her back beneath the cape, only its pointed tip rising above her right shoulder on the left of the picture'. 보이는 곳이 한 곳뿐이라 갈라질 데가 없고, 주먹과도 떨어진다. 몸 밖으로 나오는 부분은 앞의 세키 1처럼 갈라질 수 있어서 이 쪽을 골랐다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "흰 망토(설정집 외형 고리이자 글로스터 상징)의 태그가 갑주 태그 열두째로 뒤에 있다. PC 기록에서 망토는 앞에 두지 않으면 자주 빠졌다(아서·제리에·레오니다스·아이젠·우르키오라). 앞으로 옮기자 모두 나왔다.",
+      "fix_ko": "'white cape, long cape'를 'armored suit, purple armor' 바로 뒤로 옮긴다. lance와 weapon on back, smooth plate gauntlets도 앞쪽으로 올린다. sentence는 X03에서 통한 꼴인 'a long white cape hanging from both shoulders to the floor behind her'로 쓴다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "'Code Geass'에 자홍 장발·보라 눈·tsurime가 겹치면, 모델이 갑주 대신 원작 코넬리아의 보라 군복과 흰 망토(N01 꼴)를 그릴 수 있다. reserve에는 이 어긋남에 쓸 낱말이 없다.",
+      "fix_ko": "reserve의 robot, mecha, giant 다음에 'military uniform'을 넣는다. military·uniform은 tags와 sentence에 없다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "'small wheels at the heels'는 'heels'가 하이힐을 부를 수 있고, 바퀴가 갑주 장화의 어디에 붙는지도 흐리다.",
+      "fix_ko": "'small wheels on the backs of her armored boots'로 바꾼다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "낱말 수가 219로 한도에 붙어 있다. 둘째 문장의 'the blue core glows on her chest'는 첫 문장을 되풀이한다. 둘째 문장에서 빛이 흰 망토에 닿는다는 말도 없다.",
+      "fix_ko": "노심 반복 구절을 빼고 'and on the white cape'를 넣는다. 고친 뒤에도 219로 220 안이다."
+     },
+     {
+      "slot": "A02",
+      "problem_ko": "(작음) 'crest'가 두 뜻으로 쓰였다. 견갑의 가문 문장(family crest)과 머리 장식의 볏(crest headpiece)이다. 가문 문장이 머리 장식에 붙거나 볏이 견갑에 솟을 여지가 있다.",
+      "fix_ko": "sentence에서 자리를 따로 적었으니 그대로 둔다. 어긋나면 머리 쪽을 'tall pointed fin'으로 바꿔 본다."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "흉갑과 코트의 겹 순서가 없다. 'a silver breastplate…, a knee-length dark red coat'로 나열만 했다. '경기병'은 겉에 걸치는 겉옷을 부르는 낱말이라(X03 코넬리아는 펠리스 겉감 색이 틀려 고쳤다) 코트가 흉갑 위로 덮여 푸른 노심이 가려질 수 있다. 금 끈 장식은 흉갑이 가슴을 덮으니 놓일 자리도 없다.",
+      "fix_ko": "'a silver breastplate with a glowing blue core at its center worn over a knee-length dark red coat with gold frogging on the sleeves'로 겹과 자리를 정한다."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "둘째 문장의 'gold braid'는 첫 문장의 'gold frogging'과 낱말이 다르다. 'braid'는 땋은 머리 태그이기도 해서 high ponytail이 땋은 머리로 바뀌거나 금색 땋은 머리가 생길 여지가 있다.",
+      "fix_ko": "'gold frogging'으로 통일한다."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "사브르 칼집이 무릎 길이 코트 자락의 안인지 밖인지 정해지지 않았다. PC 기록에서 시즈카 X02는 칼집이 하오리 밑으로 지나가며 세 번 두 갈래로 갈라졌다. 겉옷 자락과 칼집이 겹치는 것이 바로 그 실패의 조건이다.",
+      "fix_ko": "'hanging from a black belt outside the coat at her left hip on the right of the picture'로 칼집 전체가 코트 밖에 보이게 한다. 'sword belt' 태그는 reserve의 'holding sword'와 sword가 겹쳐 넣지 않는다."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "'winged hussar'·'cavalry'·'riding boots'는 말(馬)과, 역사 경기병의 긴 창을 부를 수 있다. 경기병 그림은 대개 말을 탄 꼴이다. reserve에는 horse가 없다.",
+      "fix_ko": "reserve 맨 앞에 horse를, 뒤쪽에 polearm을 넣는다. riding은 tags에 있어 reserve에 쓰지 않는다. 순서는 horse, angel, helmet, fur, halo, holding sword, polearm, claws, cape로 한다."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "고친 뒤 낱말 수가 221로 한도를 넘었다.",
+      "fix_ko": "'glowing round blue core'에서 round를, 'rows of long silver metal feathers'에서 long을, 둘째 문장의 'and the blue core glows on her chest'를 빼서 219로 맞춘다."
+     },
+     {
+      "slot": "A03",
+      "problem_ko": "(작음) high ponytail은 X04(남, 흑철 기사)·N15와 같은 머리다. X04와는 견갑의 가문 문장, 허리의 칼, 붉은 긴 겉옷까지 겹친다.",
+      "fix_ko": "은 흉갑과 머리 위로 솟는 두 날개 틀로 실루엣과 배색이 확실히 갈리므로 그대로 둔다."
+     },
+     {
+      "slot": "공통",
+      "problem_ko": "세 갈래가 갈리는지 본다. A01과 A03은 둘 다 은 바탕이다. 투구는 A01이 맨머리에 높은 은 깃, A02가 볏 머리 장식, A03이 맨머리 포니테일에 날개다. 거대 로봇이나 조종석 낱말은 tags에 없다. negative는 모두 \"\"이다. 라벨에는 금지 낱말이 없다.",
+      "fix_ko": "고치지 않는다. A01은 거울 크롬 밀착 수트에 보라 포인트, A03은 짙은 붉은 코트와 머리 위 날개로 배색과 실루엣이 갈린다. N04(흑금 판금·진홍 타바드)·X04(흑철·진홍)와도 겹치지 않는다."
+     }
+    ],
+    "english_only_reading": [
+     {
+      "slot": "A01",
+      "english_only_reading_ko": "키 큰 성인 여성이다. 곧은 긴 자홍 머리에 앞머리를 갈라 내리고 옆머리를 늘어뜨렸다. 보라 눈은 올라간 눈매에 아이라인을 그렸다. 아이언맨 수트 꼴의, 몸에 꼭 맞는 거울빛 크롬 은 파워 아머를 입었다. 가슴 한가운데 둥글고 푸르게 빛나는 아크 리액터에서 가는 판 이음선이 어깨·팔·다리로 부채꼴로 뻗고, 어깨와 엉덩이에 보라 판과 금 테가 있다. 투구 없이 높은 은 깃 위로 머리와 얼굴이 드러난다. 은 판은 손목에서 작은 육각 타일 고리로 끝나고, 그 아래는 흰 장갑이다. 두 손은 허벅지 옆에서 쥔 주먹이고, 그림 왼쪽이 오른 주먹이다. 정면 전신에 흰 배경이고, 스튜디오 빛이 은 판과 금 테를 따라 미끄러지며 노심 빛이 깃에 비친다. 어긋날 곳: 'hexagonal pattern'은 자리가 없어 수트 전체가 벌집 무늬가 될 수 있다. 'Iron Man'이 붉은·금 배색이나 면갑, 남자 얼굴을 끌어올 수 있다. 흰 장갑 주먹은 덩어리로 뭉개질 수 있다. '노심에서 퍼져 나오는 중'이라는 순간은 영어에 없어서 다 만든 은 수트에 흰 장갑을 낀 그림으로 읽힌다."
+     },
+     {
+      "slot": "A02",
+      "english_only_reading_ko": "키 큰 성인 여성이다. 곧은 긴 자홍 머리에 보라 눈이다. 코드기어스의 글로스터를 사람 크기로 옮긴 갑주를 입었다. 짙은 보라 판금에 금 테를 두르고, 금 가문 문장을 단 크고 둥근 견갑을 얹었다. 얼굴은 드러낸 채 머리 위로 높고 뾰족한 볏이 솟은 보라 머리 장식을 썼다. 가슴판에 푸른 노심이 있고, 갈라진 갑주 치마를 둘렀으며, 발뒤꿈치에 작은 바퀴가 있고, 긴 흰 망토를 걸쳤다. 원뿔꼴 보라 랜스 한 자루가 등에 대각선으로 메여 있다. 끝은 그림 왼쪽 어깨 위, 밑동은 그림 오른쪽 엉덩이 아래다. 두 판금 건틀릿은 허벅지 옆 주먹이다. 흰 배경에 보라 법랑과 금 견갑이 빛난다. 어긋날 곳: 망토와 랜스가 같은 등 자리라 랜스가 망토 앞인지 뒤인지 모른다. 끝과 밑동이 따로 떨어진 막대 둘로 보이거나, 밑동이 왼 주먹 옆에 와서 랜스를 쥔 손으로 읽힐 수 있다. 'Code Geass'와 자홍 머리·보라 눈이 겹쳐 원작 코넬리아의 보라 군복이 끼어들 수 있다. 'at the heels'는 하이힐로 읽힐 여지가 있다. 망토 태그가 뒤에 있어 망토가 빠질 수 있다."
+     },
+     {
+      "slot": "A03",
+      "english_only_reading_ko": "키 큰 성인 여성이다. 긴 자홍 머리를 높은 포니테일로 묶었고 보라 눈이다. 날개 달린 기병 갑주를 입었다. 가운데에 둥근 푸른 노심이 빛나는 은 흉갑, 왼쪽에 금 문장이 있는 은 견갑, 매끈한 판금 건틀릿을 했다. 금 끈 장식이 달린 무릎 길이 짙은 붉은 코트를 입고, 은 무릎 보호대를 단 검은 승마 장화를 신었다. 등판에 붙은 높은 아치형 날개 틀 둘이 머리 위로 휘고, 긴 은 금속 깃털이 줄지어 달렸다. 굽은 사브르 한 자루가 이어진 은 칼집에 담겨 왼쪽 허리(그림 오른쪽)에 걸렸다. 두 손은 허벅지 옆 주먹이다. 흰 배경에 은 깃털과 흉갑을 따라 빛이 흐르고, 붉은 코트와 '금 땋은 줄'을 데운다. 어긋날 곳: 흉갑과 코트의 겹 순서가 없어 코트가 흉갑을 덮을 수 있다. 칼집이 코트 자락 안팎 어디를 지나는지 정해지지 않아 갈라질 수 있다. 'gold braid'는 땋은 머리로도 읽힌다. 'winged hussar'·'cavalry'·'riding boots'는 말과 긴 창을 부를 수 있다."
+     }
+    ]
+   }
+  }
+ ]
+}

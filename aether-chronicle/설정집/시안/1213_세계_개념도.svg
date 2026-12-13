@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 1000" width="1600" height="1000" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <title>에테르 크로니클 세계 개념도 (시안)</title>
+  <style>
+    .lb{font-size:14px;fill:#1f2328;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+    .sm{font-size:12px;fill:#3a3f45;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+    .nation{font-weight:700;fill:#2a2f36;paint-order:stroke;stroke:#ffffff;stroke-width:4px;stroke-linejoin:round;letter-spacing:1px}
+    .wild{font-size:12px;fill:#7a7f86;font-style:italic}
+    .halo{fill:#ffffff;fill-opacity:.85;stroke:#2b78c5;stroke-width:1.2}
+    .city{fill:#1f2328}
+    .sat{fill:#555b63}
+    .rail{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .leg{font-size:13px;fill:#1f2328}
+  </style>
+  <defs>
+    <path id="continent" d="M 70 290 C 80 160, 300 80, 560 85 C 780 70, 1000 65, 1220 90 C 1420 100, 1545 200, 1530 320 C 1520 430, 1400 500, 1240 515 C 1120 528, 1000 512, 880 520 C 860 520, 840 495, 826 458 C 820 442, 804 442, 798 458 C 786 495, 770 520, 745 520 C 620 530, 470 528, 340 505 C 200 480, 65 410, 70 290 Z"/>
+    <clipPath id="landclip"><use xlink:href="#continent"/></clipPath>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#8a7a3a" stroke-width="1.2"/></pattern>
+    <g id="sat4"><circle cx="-14" cy="-8" r="2.2"/><circle cx="13" cy="-10" r="2.2"/><circle cx="15" cy="9" r="2.2"/><circle cx="-11" cy="13" r="2.2"/></g>
+    <g id="sat8"><circle cx="25" cy="10" r="2.4"/><circle cx="10" cy="25" r="2.4"/><circle cx="-10" cy="25" r="2.4"/><circle cx="-25" cy="10" r="2.4"/><circle cx="-25" cy="-10" r="2.4"/><circle cx="-10" cy="-25" r="2.4"/><circle cx="10" cy="-25" r="2.4"/><circle cx="25" cy="-10" r="2.4"/></g>
+    <g id="core"><circle r="24" class="halo"/><circle r="5" class="city"/><use xlink:href="#sat4" class="sat"/></g>
+    <g id="capital"><circle r="42" class="halo"/><use xlink:href="#sat8" class="sat"/><circle r="9" fill="#ffffff" stroke="#1f2328" stroke-width="2"/><circle r="4.5" class="city"/></g>
+    <g id="fort"><circle r="12" class="halo"/><path d="M 0 -6 L 6 5 L -6 5 Z" class="city"/></g>
+    <g id="village"><circle r="3.6" fill="#ffffff" stroke="#1f2328" stroke-width="1.4"/></g>
+    <path id="railE" d="M 430 300 L 350 195 M 430 300 L 570 200 M 430 300 L 660 300 M 430 300 L 275 360 M 430 300 L 390 450 M 430 300 L 545 455 M 390 450 L 545 455 M 545 455 L 585 512 M 660 300 L 764 498"/>
+    <path id="railC" d="M 1140 320 L 960 235 M 1140 320 L 1060 195 M 1140 320 L 1190 190 M 1140 320 L 1310 225 M 1140 320 L 1385 300 M 1140 320 L 1375 395 M 1140 320 L 1290 455 M 1140 320 L 1160 475 M 1140 320 L 1030 465 M 1140 320 L 950 390 M 1140 320 L 1265 335 M 960 235 L 1060 195 L 1190 190 L 1310 225 L 1385 300 L 1375 395 L 1290 455 L 1160 475 L 1030 465 L 950 390 L 960 235 M 950 390 L 863 498"/>
+    <path id="railO" d="M 850 610 L 670 585 M 850 610 L 1050 588 M 850 610 L 720 740 M 850 610 L 990 750"/>
+  </defs>
+
+  <!-- 바다 -->
+  <rect width="1600" height="1000" fill="#dbe7f0"/>
+
+  <!-- 대륙: 바탕은 사람이 닿지 않은 땅 -->
+  <use xlink:href="#continent" fill="#e9e7e1"/>
+  <use xlink:href="#continent" fill="none" stroke="#b3aea2" stroke-width="1.5"/>
+  <g clip-path="url(#landclip)">
+    <path d="M 215 300 C 220 190, 400 140, 580 150 C 690 155, 750 230, 748 330 C 750 400, 760 470, 765 540 L 330 540 C 250 480, 210 400, 215 300 Z" fill="#f3d6c6"/>
+    <path d="M 880 330 C 878 230, 950 160, 1080 150 C 1240 140, 1400 180, 1425 290 C 1440 380, 1380 470, 1260 540 L 868 540 C 866 480, 880 400, 880 330 Z" fill="#cfe3d6"/>
+  </g>
+
+  <!-- 오르비스 -->
+  <path d="M 470 660 C 460 600, 540 556, 660 550 C 800 540, 960 542, 1080 552 C 1190 560, 1260 620, 1250 700 C 1240 800, 1150 880, 1000 900 C 850 915, 680 905, 570 850 C 500 810, 475 730, 470 660 Z" fill="#f1e7b9" stroke="#b3aea2" stroke-width="1.5"/>
+  <ellipse cx="870" cy="850" rx="62" ry="26" fill="url(#hatch)" stroke="#8a7a3a" stroke-width="1"/>
+
+  <!-- 심연 분지 -->
+  <circle cx="810" cy="335" r="55" fill="#3d3a4d" fill-opacity=".92"/>
+  <circle cx="810" cy="335" r="62" fill="none" stroke="#3d3a4d" stroke-width="1" stroke-dasharray="3 4"/>
+
+  <!-- 전선 -->
+  <path d="M 800 72 L 806 272 M 811 398 L 812 446" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="8 6"/>
+  <path d="M 770 244 l 10 10 m 0 -10 l -10 10" stroke="#7b241c" stroke-width="2.2" fill="none"/>
+
+  <!-- 철도와 큰길 변의 기지국 줄 -->
+  <use xlink:href="#railE" class="rail" stroke="#ffffff" stroke-opacity=".9" stroke-width="8"/>
+  <use xlink:href="#railC" class="rail" stroke="#ffffff" stroke-opacity=".9" stroke-width="8"/>
+  <use xlink:href="#railO" class="rail" stroke="#ffffff" stroke-opacity=".9" stroke-width="8"/>
+  <use xlink:href="#railE" class="rail" stroke="#2b78c5" stroke-width="1.2"/>
+  <use xlink:href="#railC" class="rail" stroke="#2b78c5" stroke-width="1.2"/>
+  <use xlink:href="#railO" class="rail" stroke="#2b78c5" stroke-width="1.2"/>
+
+  <!-- 제국 -->
+  <use xlink:href="#capital" x="430" y="300"/>
+  <use xlink:href="#core" x="350" y="195"/>
+  <use xlink:href="#core" x="570" y="200"/>
+  <use xlink:href="#core" x="660" y="300"/>
+  <use xlink:href="#core" x="275" y="360"/>
+  <use xlink:href="#core" x="390" y="450"/>
+  <use xlink:href="#core" x="545" y="455"/>
+  <use xlink:href="#fort" x="585" y="512"/>
+  <use xlink:href="#fort" x="764" y="498"/>
+
+  <!-- 연합 -->
+  <use xlink:href="#capital" x="1140" y="320"/>
+  <use xlink:href="#core" x="960" y="235"/>
+  <use xlink:href="#core" x="1060" y="195"/>
+  <use xlink:href="#core" x="1190" y="190"/>
+  <use xlink:href="#core" x="1310" y="225"/>
+  <use xlink:href="#core" x="1385" y="300"/>
+  <use xlink:href="#core" x="1375" y="395"/>
+  <use xlink:href="#core" x="1290" y="455"/>
+  <use xlink:href="#core" x="1160" y="475"/>
+  <use xlink:href="#core" x="1030" y="465"/>
+  <use xlink:href="#core" x="950" y="390"/>
+  <use xlink:href="#core" x="1265" y="335"/>
+  <use xlink:href="#fort" x="863" y="498"/>
+  <!-- 주력 기동함대 -->
+  <circle cx="1330" cy="585" r="16" fill="#ffffff" fill-opacity=".7" stroke="#2b78c5" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M 1320 582 L 1336 582 L 1341 585 L 1336 588 L 1320 588 Z" class="city"/>
+
+  <!-- 오르비스 -->
+  <use xlink:href="#capital" x="850" y="610"/>
+  <use xlink:href="#core" x="670" y="585"/>
+  <use xlink:href="#core" x="1050" y="588"/>
+  <use xlink:href="#core" x="720" y="740"/>
+  <use xlink:href="#core" x="990" y="750"/>
+  <use xlink:href="#village" x="540" y="650"/>
+  <use xlink:href="#village" x="585" y="800"/>
+  <use xlink:href="#village" x="640" y="868"/>
+  <use xlink:href="#village" x="770" y="882"/>
+  <use xlink:href="#village" x="1010" y="872"/>
+  <use xlink:href="#village" x="1095" y="845"/>
+  <use xlink:href="#village" x="1170" y="740"/>
+  <!-- 바빌론 독: 기지국 없음 -->
+  <circle cx="1236" cy="634" r="6" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+  <!-- 해협 경계선과 등불 포대 -->
+  <path d="M 575 556 C 660 540, 800 532, 940 536 C 1010 538, 1070 541, 1125 550" fill="none" stroke="#c98a00" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+  <g fill="#f5b800" stroke="#7a5600" stroke-width=".8">
+    <circle cx="620" cy="552" r="3"/><circle cx="700" cy="547" r="3"/><circle cx="780" cy="545" r="3"/><circle cx="860" cy="543" r="3"/><circle cx="940" cy="545" r="3"/><circle cx="1020" cy="548" r="3"/><circle cx="1100" cy="554" r="3"/>
+  </g>
+
+  <!-- 나라 이름 -->
+  <text x="470" y="178" text-anchor="middle" class="nation" font-size="20">아스카론 제국</text>
+  <text x="1028" y="322" text-anchor="middle" class="nation" font-size="18">아크디아 연합</text>
+  <text x="850" y="692" text-anchor="middle" class="nation" font-size="20">오르비스 자유연방</text>
+
+  <!-- 장소 이름 -->
+  <text x="430" y="266" text-anchor="middle" class="lb" font-weight="700">황도</text>
+  <text x="575" y="449" class="lb">카르타고</text>
+  <text x="602" y="516" class="lb">카르타고 보루</text>
+  <text x="750" y="494" text-anchor="end" class="lb">제4군단 진지</text>
+  <text x="878" y="494" class="lb">아이기스 방벽</text>
+  <text x="1140" y="286" text-anchor="middle" class="lb" font-weight="700">아크디아 의사당</text>
+  <text x="1190" y="160" text-anchor="middle" class="lb">제7 마도과학원</text>
+  <text x="1352" y="583" class="lb">주력 기동함대</text>
+  <text x="1352" y="599" class="sm">움직이는 안전권</text>
+  <text x="850" y="576" text-anchor="middle" class="lb" font-weight="700">수장부 · 외교관저</text>
+  <text x="670" y="624" text-anchor="middle" class="sm">해협 도시</text>
+  <text x="1050" y="627" text-anchor="middle" class="sm">해협 도시</text>
+  <text x="1250" y="632" class="lb">바빌론 독</text>
+  <text x="1250" y="648" class="sm">기지국 없는 항구</text>
+  <text x="870" y="855" text-anchor="middle" class="lb">유적령</text>
+  <text x="858" y="806" text-anchor="middle" class="sm" font-style="italic">넓은 들과 길 · 변경 마을 · 큰 짐승 (안전권 밖)</text>
+  <text x="1195" y="549" text-anchor="middle" class="lb" fill="#1c4f80">오르비스 해협</text>
+  <text x="560" y="578" text-anchor="end" class="sm" fill="#7a5600">해협 경계선 · 등불 포대</text>
+  <text x="810" y="331" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">심연 분지</text>
+  <text x="810" y="350" text-anchor="middle" font-size="12" fill="#d9d6e6">주인 없는 땅</text>
+  <text x="820" y="150" class="lb" fill="#c0392b">전선</text>
+  <text x="762" y="238" text-anchor="end" class="sm" fill="#7b241c">원한의 땅 (전선 곳곳)</text>
+
+  <!-- 사람이 닿지 않은 곳 -->
+  <text x="88" y="296" class="wild">사람이 닿지</text>
+  <text x="88" y="312" class="wild">않은 땅</text>
+  <text x="1440" y="330" class="wild">사람이 닿지</text>
+  <text x="1440" y="346" class="wild">않은 땅</text>
+  <text x="640" y="112" class="wild">사람이 닿지 않은 땅</text>
+  <text x="1370" y="800" class="wild">사람이 닿지 않은 바다</text>
+  <text x="250" y="590" class="wild">사람이 닿지 않은 바다</text>
+
+  <!-- 제목 -->
+  <text x="40" y="38" font-size="24" font-weight="700" fill="#1f2328">에테르 크로니클 세계 개념도</text>
+  <text x="40" y="60" font-size="12.5" fill="#4a5058">〔PC 글 세션 시안 · 12/13 · 작가 확정 전〕 나라와 장소의 관계는 설정집 v5.2 그대로, 방향 · 자리 · 도시 수는 임시로 놓은 것</text>
+
+  <!-- 보는 법 -->
+  <g transform="translate(40,632)">
+    <rect width="392" height="338" rx="8" fill="#ffffff" fill-opacity=".93" stroke="#b3aea2"/>
+    <text x="18" y="28" font-size="15" font-weight="700" fill="#1f2328">보는 법</text>
+    <g transform="translate(34,56)"><circle r="9" fill="#ffffff" stroke="#1f2328" stroke-width="2"/><circle r="4.5" class="city"/></g>
+    <text x="62" y="61" class="leg">수도</text>
+    <circle cx="34" cy="86" r="5" class="city"/>
+    <text x="62" y="91" class="leg">중심도시 (지방의 머리)</text>
+    <g class="sat"><circle cx="28" cy="116" r="2.4"/><circle cx="36" cy="112" r="2.4"/><circle cx="40" cy="120" r="2.4"/></g>
+    <text x="62" y="121" class="leg">위성도시 (중심도시에 딸린 도시)</text>
+    <path d="M 34 140 L 40 151 L 28 151 Z" class="city"/>
+    <text x="62" y="151" class="leg">거점 (기지 · 요새 · 보루)</text>
+    <circle cx="34" cy="176" r="3.6" fill="#ffffff" stroke="#1f2328" stroke-width="1.4"/>
+    <text x="62" y="181" class="leg">기지국이 없는 곳 (변경 마을 등)</text>
+    <circle cx="34" cy="210" r="13" class="halo"/>
+    <text x="62" y="207" class="leg">안전권 = 통신기가 통하는 범위</text>
+    <text x="62" y="224" class="leg">= 안전 인프라가 가동되는 범위</text>
+    <line x1="18" y1="248" x2="50" y2="248" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+    <line x1="18" y1="248" x2="50" y2="248" stroke="#b3aea2" stroke-width="9" stroke-linecap="round" stroke-opacity=".35"/>
+    <line x1="18" y1="248" x2="50" y2="248" stroke="#2b78c5" stroke-width="1.2"/>
+    <text x="62" y="253" class="leg">철도 · 큰길 변의 기지국 줄</text>
+    <line x1="18" y1="278" x2="50" y2="278" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="8 6"/>
+    <text x="62" y="283" class="leg">전선</text>
+    <line x1="150" y1="278" x2="182" y2="278" stroke="#c98a00" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+    <text x="194" y="283" class="leg">해협 경계선</text>
+    <text x="18" y="312" font-size="12" fill="#4a5058">안전권은 보이도록 실제보다 세 배쯤 크게 그렸다.</text>
+    <text x="18" y="328" font-size="12" fill="#4a5058">색칠한 나라 땅의 대부분은 안전권 밖이다.</text>
+  </g>
+
+  <!-- 축척 -->
+  <g transform="translate(1290,940)">
+    <line x1="0" y1="0" x2="250" y2="0" stroke="#1f2328" stroke-width="2"/>
+    <line x1="0" y1="-6" x2="0" y2="6" stroke="#1f2328" stroke-width="2"/>
+    <line x1="125" y1="-4" x2="125" y2="4" stroke="#1f2328" stroke-width="1.5"/>
+    <line x1="250" y1="-6" x2="250" y2="6" stroke="#1f2328" stroke-width="2"/>
+    <text x="125" y="-12" text-anchor="middle" font-size="13" fill="#1f2328">약 5,000 km</text>
+    <text x="250" y="24" text-anchor="end" font-size="12" fill="#4a5058">행성 겉넓이는 지구의 열 배 · 둘레 약 12만 6천 km</text>
+    <text x="250" y="40" text-anchor="end" font-size="12" fill="#4a5058">이 그림은 행성의 한쪽 면 일부다</text>
+  </g>
+</svg>

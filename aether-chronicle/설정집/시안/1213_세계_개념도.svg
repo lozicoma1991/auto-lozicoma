@@ -4,6 +4,8 @@
     .lb{font-size:14px;fill:#1f2328;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
     .sm{font-size:12px;fill:#3a3f45;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
     .nation{font-weight:700;fill:#2a2f36;paint-order:stroke;stroke:#ffffff;stroke-width:4px;stroke-linejoin:round;letter-spacing:1px}
+    .cand{font-size:14px;font-weight:600;fill:#5b2a86;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+    .pop{font-size:13px;fill:#2a2f36;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
     .wild{font-size:12px;fill:#7a7f86;font-style:italic}
     .halo{fill:#ffffff;fill-opacity:.85;stroke:#2b78c5;stroke-width:1.2}
     .city{fill:#1f2328}
@@ -108,9 +110,36 @@
   </g>
 
   <!-- 나라 이름 -->
-  <text x="470" y="178" text-anchor="middle" class="nation" font-size="20">아스카론 제국</text>
-  <text x="1028" y="322" text-anchor="middle" class="nation" font-size="18">아크디아 연합</text>
-  <text x="850" y="692" text-anchor="middle" class="nation" font-size="20">오르비스 자유연방</text>
+  <text x="462" y="176" text-anchor="middle" class="nation" font-size="20">아스카론 제국</text>
+  <text x="462" y="195" text-anchor="middle" class="pop">약 450억 명</text>
+  <text x="1028" y="318" text-anchor="middle" class="nation" font-size="18">아크디아 연합</text>
+  <text x="1028" y="337" text-anchor="middle" class="pop">약 420억 명</text>
+  <text x="850" y="702" text-anchor="middle" class="nation" font-size="20">오르비스 자유연방</text>
+  <text x="850" y="721" text-anchor="middle" class="pop">약 130억 명</text>
+
+  <!-- 새로 지은 이름 후보 -->
+  <text x="350" y="162" text-anchor="middle" class="cand">트레베리</text>
+  <text x="600" y="196" class="cand">시르미움</text>
+  <text x="660" y="268" text-anchor="middle" class="cand">안티오키아</text>
+  <text x="275" y="401" text-anchor="middle" class="cand">라벤나</text>
+  <text x="390" y="491" text-anchor="middle" class="cand">렙티스</text>
+  <text x="1140" y="270" text-anchor="middle" class="cand" font-size="15">메갈로폴리스</text>
+  <text x="960" y="203" text-anchor="middle" class="cand">테게아</text>
+  <text x="1060" y="163" text-anchor="middle" class="cand">만티네아</text>
+  <text x="1190" y="142" text-anchor="middle" class="cand">밀레토스</text>
+  <text x="1310" y="193" text-anchor="middle" class="cand">코린토스</text>
+  <text x="1415" y="297" class="cand">에페소스</text>
+  <text x="1405" y="400" class="cand">델로스</text>
+  <text x="1320" y="462" class="cand">로도스</text>
+  <text x="1190" y="482" class="cand">시라쿠사</text>
+  <text x="1060" y="472" class="cand">아르고스</text>
+  <text x="920" y="394" text-anchor="end" class="cand">테베</text>
+  <text x="1265" y="373" text-anchor="middle" class="cand">낙소스</text>
+  <text x="850" y="565" text-anchor="middle" class="cand" font-size="15">니푸르</text>
+  <text x="670" y="624" text-anchor="middle" class="cand">니네베</text>
+  <text x="1050" y="627" text-anchor="middle" class="cand">라가시</text>
+  <text x="690" y="745" text-anchor="end" class="cand">우르</text>
+  <text x="1020" y="755" class="cand">에리두</text>
 
   <!-- 장소 이름 -->
   <text x="430" y="266" text-anchor="middle" class="lb" font-weight="700">황도</text>
@@ -118,13 +147,11 @@
   <text x="602" y="516" class="lb">카르타고 보루</text>
   <text x="750" y="494" text-anchor="end" class="lb">제4군단 진지</text>
   <text x="878" y="494" class="lb">아이기스 방벽</text>
-  <text x="1140" y="286" text-anchor="middle" class="lb" font-weight="700">아크디아 의사당</text>
-  <text x="1190" y="160" text-anchor="middle" class="lb">제7 마도과학원</text>
+  <text x="1140" y="286" text-anchor="middle" class="sm">아크디아 의사당</text>
+  <text x="1190" y="158" text-anchor="middle" class="sm">제7 마도과학원</text>
   <text x="1352" y="583" class="lb">주력 기동함대</text>
   <text x="1352" y="599" class="sm">움직이는 안전권</text>
-  <text x="850" y="576" text-anchor="middle" class="lb" font-weight="700">수장부 · 외교관저</text>
-  <text x="670" y="624" text-anchor="middle" class="sm">해협 도시</text>
-  <text x="1050" y="627" text-anchor="middle" class="sm">해협 도시</text>
+  <text x="850" y="669" text-anchor="middle" class="sm">수장부 · 외교관저</text>
   <text x="1250" y="632" class="lb">바빌론 독</text>
   <text x="1250" y="648" class="sm">기지국 없는 항구</text>
   <text x="870" y="855" text-anchor="middle" class="lb">유적령</text>
@@ -139,15 +166,15 @@
   <!-- 사람이 닿지 않은 곳 -->
   <text x="88" y="296" class="wild">사람이 닿지</text>
   <text x="88" y="312" class="wild">않은 땅</text>
-  <text x="1440" y="330" class="wild">사람이 닿지</text>
-  <text x="1440" y="346" class="wild">않은 땅</text>
+  <text x="1432" y="208" class="wild">사람이 닿지</text>
+  <text x="1432" y="224" class="wild">않은 땅</text>
   <text x="640" y="112" class="wild">사람이 닿지 않은 땅</text>
   <text x="1370" y="800" class="wild">사람이 닿지 않은 바다</text>
   <text x="250" y="590" class="wild">사람이 닿지 않은 바다</text>
 
   <!-- 제목 -->
   <text x="40" y="38" font-size="24" font-weight="700" fill="#1f2328">에테르 크로니클 세계 개념도</text>
-  <text x="40" y="60" font-size="12.5" fill="#4a5058">〔PC 글 세션 시안 · 12/13 · 작가 확정 전〕 나라와 장소의 관계는 설정집 v5.2 그대로, 방향 · 자리 · 도시 수는 임시로 놓은 것</text>
+  <text x="40" y="60" font-size="12.5" fill="#4a5058">〔PC 글 세션 시안 · 12/13 · 작가 확정 전〕 나라와 장소의 관계는 설정집 v5.2 그대로, 방향 · 자리 · 도시 수 · 사람 수는 임시로 놓은 것</text>
 
   <!-- 보는 법 -->
   <g transform="translate(40,632)">
@@ -174,8 +201,8 @@
     <text x="62" y="283" class="leg">전선</text>
     <line x1="150" y1="278" x2="182" y2="278" stroke="#c98a00" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
     <text x="194" y="283" class="leg">해협 경계선</text>
-    <text x="18" y="312" font-size="12" fill="#4a5058">안전권은 보이도록 실제보다 세 배쯤 크게 그렸다.</text>
-    <text x="18" y="328" font-size="12" fill="#4a5058">색칠한 나라 땅의 대부분은 안전권 밖이다.</text>
+    <text x="18" y="312" font-size="12" fill="#5b2a86" font-weight="600">보라색 이름은 새로 지은 이름 후보다.</text>
+    <text x="18" y="328" font-size="12" fill="#4a5058">색칠한 나라 땅의 열에 여덟아홉은 안전권 밖이다.</text>
   </g>
 
   <!-- 축척 -->
@@ -186,6 +213,6 @@
     <line x1="250" y1="-6" x2="250" y2="6" stroke="#1f2328" stroke-width="2"/>
     <text x="125" y="-12" text-anchor="middle" font-size="13" fill="#1f2328">약 5,000 km</text>
     <text x="250" y="24" text-anchor="end" font-size="12" fill="#4a5058">행성 겉넓이는 지구의 열 배 · 둘레 약 12만 6천 km</text>
-    <text x="250" y="40" text-anchor="end" font-size="12" fill="#4a5058">이 그림은 행성의 한쪽 면 일부다</text>
+    <text x="250" y="40" text-anchor="end" font-size="12" fill="#4a5058">이 그림은 행성의 한쪽 면 일부다 · 세 나라를 합쳐 약 1,000억 명</text>
   </g>
 </svg>

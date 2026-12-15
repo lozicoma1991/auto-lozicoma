@@ -1,13 +1,20 @@
 # 에테르 크로니클 크랙 칸 빌드: data.json → out/*.txt + 00_파일대장.md + 크랙_데이터_초안.md
-# 쓰는 법: python3 build.py [data.json]   (오류가 0이어야 송부)
+# python build.py             오르비스 v0.1 (merge.py 먼저)
+# python build.py --legacy    기존본. 명시적인 JSON 경로도 지원.
 import hashlib, json, re, sys, os
 from collections import Counter
+from pathlib import Path
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, 'data.json')
-D = json.load(open(SRC, encoding='utf-8'))
-OUT = os.path.join(HERE, 'out')
-os.makedirs(OUT, exist_ok=True)
+ROOT = Path(__file__).resolve().parent
+EDIT = ROOT / '오르비스'
+SRC = (EDIT / 'data.json' if len(sys.argv) == 1 else
+       ROOT / 'data.json' if sys.argv[1] == '--legacy' else Path(sys.argv[1]))
+D = json.loads(SRC.read_text(encoding='utf-8-sig'))
+ORBIS = D.get('edition') == '오르비스_v0.1'
+if (len(sys.argv) == 1 and not ORBIS) or ('edition' in D and not ORBIS):
+    sys.exit('오르비스 판본을 확인하세요.')
+HERE = EDIT if ORBIS else ROOT
+OUT = HERE / 'out'
 
 PEOPLE = ['아우렐리우스', '슈나이젤', '아이젠', '제리에', '코넬리아', '유페미아', '세베루스', '아글라이아', '바론',
           '길버트', '리본즈', '헤르타', '타츠야', '미유키', '우르키오라', '렌', '크루제',
@@ -37,9 +44,22 @@ def h16(t): return hashlib.sha256(t.encode('utf-8')).hexdigest()[:16]
 fields = {}          # AI가 읽는 칸
 public = {}          # 유저만 보는 칸(가이드·상세 설명·추천 답변)
 files = []           # (크랙 위치, 파일 이름, 글)
-fields['프롬프트 삽입 줄'] = D['prompt_line']
-lim('프롬프트 삽입 줄', D['prompt_line'], 300)
-files.append(('스토리 설정 · 제작자 커스텀 프롬프트 (K-3.9 등록본의 장르·목표 문단 바로 뒤에 한 줄 삽입)', '01_프롬프트_삽입줄.txt', D['prompt_line']))
+if ORBIS:
+    OLD_WORDS += ['아스카론', '아크디아', '제국', '연합', '전쟁', '황도', '심연 분지',
+                  '휴전', '포로', '전황', '군비', '맥동', '황실', '성층권', '외교관저', '중립국', '짐승']
+    if set(D) != {'edition', 'prompt', 'start_sets', 'stats', 'shortcuts', 'notes'}:
+        err.append('시안의 필드 구성을 확인하세요. 겉면 필드를 포함하지 않습니다.')
+    fields['제작자 프롬프트'] = D['prompt']
+    lim('제작자 프롬프트', D['prompt'], 7000)
+    theme = ['이 세계관을 틀로 하는 GTA6 성인판 언세이프티 작품. 무대는 욕망의 도시 오르비스다.',
+             '기존의 마법과 과학의 세상에서 살아가는 우리네의 현실. 삶, 어려움, 철학, 경험, 감정, 그런 욕망들이 뒤섞여 얽혀 간다.',
+             '다들 꿈꾸던 어른이 되었나요?']
+    if D['prompt'].splitlines()[:3] != theme: err.append('맨 위 세 줄 불일치')
+    files.append(('제작자 커스텀 프롬프트 전문', '01_제작자_프롬프트.txt', D['prompt']))
+else:
+    fields['프롬프트 삽입 줄'] = D['prompt_line']
+    lim('프롬프트 삽입 줄', D['prompt_line'], 300)
+    files.append(('스토리 설정 · 제작자 커스텀 프롬프트 (K-3.9 등록본의 장르·목표 문단 바로 뒤에 한 줄 삽입)', '01_프롬프트_삽입줄.txt', D['prompt_line']))
 
 sets = D['start_sets']
 for s in sets:
@@ -58,12 +78,29 @@ for s in sets:
     files += [(f'{tag} · 시작 상황', f'{k}_시작상황.txt', s['start']), (f'{tag} · 프롤로그', f'{k}_프롤로그.txt', s['prologue']),
               (f'{tag} · 플레이 가이드', f'{k}_플레이가이드.txt', s['guide'])]
     files += [(f'{tag} · 추천 답변 {i}', f'{k}_추천답변{i}.txt', a) for i, a in enumerate(s['answers'], 1)]
-    # 명부: 시작 상황에 28인 이름 전원
-    miss = [p for p in ROSTER if p not in s['start']]
-    if miss: err.append(f'{k} 시작 상황 명부에 없는 사람: {", ".join(miss)}')
+    if ORBIS:
+        for text in [s['start'], s['prologue']]:
+            if any(v not in text for v in ('3구간', '90', '60', '120', '08시 10분', '첫차')):
+                err.append('첫 의뢰·시각·첫차 확인 필요')
+        if s['prologue'].count('▸') != 3: err.append('로비 행동 제안은 세 줄')
+        front = '\n'.join([s['prologue'], s['guide'], *s['answers']])
+        if any(x in front for x in ('아이젠', '낙검', '완전최면', '배후', '황금의 자리')):
+            err.append('첫 화면에 비공개 정보')
+    else:
+        miss = [p for p in ROSTER if p not in s['start']]
+        if miss: err.append(f'{k} 시작 상황 명부에 없는 사람: {", ".join(miss)}')
 
 stats = D['stats']
+if ORBIS:
+    if [(s['id'], s['name']) for s in sets] != [('O1', '의뢰국 로비')]:
+        err.append('시작은 의뢰국 로비 하나')
+    if [x['name'] for x in stats] != ['돈', '해결사 등급', '일차', '급보 단계']:
+        err.append('오르비스 스탯 네 칸 확인')
+    for st in stats:
+        if not st['min'] <= st['default'] <= st['max'] or st['min'] >= st['max']:
+            err.append(f"스탯 범위 {st['name']}")
 if len(stats) > 7: err.append(f'스탯 {len(stats)}개 (7 이하)')
+
 names_i = [x['icon'] for x in stats]; names_c = [x['color'] for x in stats]
 if len(set(names_i)) != len(names_i) or len(set(names_c)) != len(names_c): err.append('스탯 아이콘·색이 겹침')
 for st in stats:
@@ -78,35 +115,67 @@ for st in stats:
     if len(st.get('levels', [])) not in (0, 4): warn.append(f'스탯 {n} 레벨 {len(st["levels"])}개')
 
 notes = {}
-for i, nt in enumerate(D['notes'], 1):
-    t = nt['title']
-    lim(f'노트{i} 제목', t, 20); lim(f'노트{i} 정보', nt['info'], 400)
-    if len(nt['keywords']) > 5: err.append(f'노트 {t} 키워드 {len(nt["keywords"])}개 (5)')
-    for kw in nt['keywords']:
-        if len(kw) > 10: err.append(f'노트 {t} 키워드 「{kw}」 {len(kw)}자 (10)')
-    notes[t] = nt['info']
-    files.append((f'키워드북 · {i:02d} · {t}', f'노트{i:02d}_{t.replace(" ", "_").replace("·", "")}.txt', nt['info']))
+originals = []
+if ORBIS:
+    originals = json.loads((ROOT / 'parts' / '오르비스_인물.json').read_text(encoding='utf-8-sig'))['notes']
+    if Counter(len(n['people']) for n in D['notes']) != {0: 6, 2: 14}:
+        err.append('입력본은 인물 14쌍과 세계·사건 6칸')
+    if len(originals) != 28 or any(len(n['people']) != 1 for n in originals):
+        err.append('개별 원고는 28인 각 1칸')
+    setting = (ROOT.parent / '설정집' / '설정집_오르비스_v0.1.md').read_text(encoding='utf-8-sig')
+    if any(f'### {p} (모티브:' not in setting for p in ROSTER):
+        err.append('설정집 28인 표제와 명부 불일치')
+    if sets and any('> ' + ln not in setting for ln in sets[0]['prologue'].splitlines() if ln):
+        err.append('설정집과 로비 프롤로그 불일치')
+
+def check_book(items, prefix):
+    triggers = Counter()
+    covered = Counter()
+    codes = {}
+    titles = set()
+    for i, nt in enumerate(items, 1):
+        t, text, people, keys = (nt[k] for k in ('title', 'info', 'people', 'keywords'))
+        label = f'{prefix}{i} {t}'
+        lim(label + ' 제목', t, 20)
+        lim(label + ' 정보', text, 400)
+        if not t or t in titles or not text.strip() or not keys or len(keys) > 5:
+            err.append(f'{label} 제목 중복·빈칸·키워드 수 확인')
+        titles.add(t)
+        notes[prefix + t] = text
+        covered.update(people)
+        triggers.update(keys)
+        for kw in keys:
+            lim(label + ' 키워드', kw, 10)
+            if not kw.strip(): err.append(f'{label} 빈 키워드')
+            for p in PEOPLE:
+                if p in kw and p not in people: err.append(f'{label} 키워드 「{kw}」가 다른 사람 {p}을 품음')
+        if prefix == '입력':
+            files.append((f'키워드북 · {i:02d} · {t}', f'노트{i:02d}_{t.replace(" ", "_").replace("·", "")}.txt', text))
+        for k in ['원함', '두려움', '말투', '봉인']:
+            if text.count(k) < len(people): err.append(f'{label} {k} 수가 사람 수보다 적음')
+        for k in ['화남', '웃음', '삐짐', '애정']:
+            if text.count(k) < len(people): warn.append(f'{label} {k} {text.count(k)}/{len(people)}')
+        if len(CODE.findall(text)) < len(people): err.append(f'{label} 성격 코드 수 부족')
+        if ORBIS:
+            for person in people:
+                if person not in keys: err.append(f'{label} 인명 키워드 없음 {person}')
+                part = next((l for l in text.splitlines() if l.startswith(person)), '') if len(people) == 2 else text
+                if not part.startswith(person) or not all(k+'=' in part for k in
+                        ['한계','원함','두려움','말투','화남','웃음','삐짐','애정','봉인']):
+                    err.append(f'{label} {person} 항목 확인')
+                codes[person] = re.findall(r'\b[EI][NS][TF][JP]-\d\w*-[A-Z]+', part)
+                if len(codes[person]) != 1: err.append(f'{label} {person} 코드 확인')
+    for kw, count in triggers.items():
+        if count > 1: err.append(f'{prefix} 키워드 겹침 「{kw}」 {count}칸')
+    if covered != Counter(PEOPLE): err.append(f'{prefix} 인물은 28명 각 1회 {covered}')
+    return triggers, codes
+
 if len(D['notes']) > 20: err.append(f'노트 {len(D["notes"])}칸 (20)')
-covered = Counter(p for nt in D['notes'] for p in nt['people'])
-for p in PEOPLE:
-    if covered[p] != 1: err.append(f'키워드북에 {p}이(가) {covered[p]}번')
-# 노트마다 성격 칸
-for nt in D['notes']:
-    for p in nt['people']:
-        need = ['원함', '두려움', '말투', '봉인']
-        lack = [k for k in need if nt['info'].count(k) < len(nt['people'])]
-        if lack: err.append(f'노트 {nt["title"]}: {"·".join(lack)} 수가 사람 수보다 적음'); break
-    for k in ['화남', '웃음', '삐짐', '애정']:
-        if nt['info'].count(k) < len(nt['people']): warn.append(f'노트 {nt["title"]}: {k} {nt["info"].count(k)}/{len(nt["people"])}')
-    if len(CODE.findall(nt['info'])) < len(nt['people']): err.append(f'노트 {nt["title"]}: 성격 코드 {len(CODE.findall(nt["info"]))}/{len(nt["people"])}')
-# 키워드 겹침
-allkw = Counter(kw for nt in D['notes'] for kw in nt['keywords'])
-for kw, c in allkw.items():
-    if c > 1: err.append(f'키워드 겹침 「{kw}」 {c}칸')
-for nt in D['notes']:
-    for kw in nt['keywords']:
-        for p in PEOPLE:
-            if p in kw and p not in nt['people']: err.append(f'노트 {nt["title"]} 키워드 「{kw}」가 다른 사람 {p}을 품음')
+allkw, pair_codes = check_book(D['notes'], '입력')
+if ORBIS:
+    shared = [n for n in D['notes'] if not n['people']]
+    _, person_codes = check_book(originals + shared, '개별')
+    if pair_codes != person_codes: err.append('인물별 코드가 두 원고에서 다릅니다.')
 
 sc = D['shortcuts']
 sys_cuts = {}
@@ -119,16 +188,20 @@ for c in sc:
         if len(kw) >= 2 and kw in c['body']: warn.append(f'단축어 /{c["name"]} 주입 글에 노트 키워드 「{kw}」')
 if len(sc) > 20: err.append('단축어 20 넘음')
 
-reg = D['register']
-lim('상세 설명', reg['detail'], 1000)
-if len(reg['hashtags']) > 10: err.append('해시태그 10 넘음')
-public['상세 설명'] = reg['detail']
-files.append(('등록 · 상세 설명', '등록_상세설명.txt', reg['detail']))
-files.append(('등록 · 해시태그', '등록_해시태그.txt', '\n'.join(reg['hashtags'])))
+reg = {'detail': '', 'hashtags': []} if ORBIS else D['register']
+if not ORBIS:
+    lim('상세 설명', reg['detail'], 1000)
+    if len(reg['hashtags']) > 10: err.append('해시태그 10 넘음')
+    public['상세 설명'] = reg['detail']
+    files.append(('등록 · 상세 설명', '등록_상세설명.txt', reg['detail']))
+    files.append(('등록 · 해시태그', '등록_해시태그.txt', '\n'.join(reg['hashtags'])))
 
 # ───────── 낱말 검사 (모든 칸)
 everything = {**fields, **public, **{f'노트 {k}': v for k, v in notes.items()},
               **{f'노트 {nt["title"]} 키워드': ' '.join(nt['keywords']) for nt in D['notes']}, '해시태그': ' '.join(reg['hashtags'])}
+if ORBIS:
+    everything.update({f'노트 원문 {nt["title"]} 키워드': ' '.join(nt['keywords']) for nt in originals})
+    everything.update({f'노트 제목 {i}': nt['title'] for i, nt in enumerate(D['notes'] + originals)})
 for name, text in everything.items():
     for w in ORIGIN:
         if w in text: err.append(f'원형 이름 「{w.strip()}」 in {name}')
@@ -197,7 +270,68 @@ for s in sets:
 e2, strong_all = check_soft({**fields, **notes})
 err += e2 + check_jb_lang(fields, notes) + check_fmt({**fields, **notes}) + check_mode({**fields, **notes}, sys_cuts)
 
-# ───────── 쓰기
+if ORBIS:
+    for i, nt in enumerate(D['notes'], 1):
+        files.append((f'발동어 · {i:02d} · {nt["title"]}', f'노트{i:02d}_키워드.txt', '\n'.join(nt['keywords'])))
+    packed = {fn: text for _, fn, text in files}
+    if len(packed) != len(files) or any(Path(fn).name != fn or '\\' in fn for fn in packed):
+        err.append('칸 파일 이름 중복 또는 경로 문자')
+    status = dict(errors=err, warnings=warn, strong=strong_all, files=len(files),
+                  names=len(pair_codes), originals=len(originals), keywords=len(allkw))
+    print(json.dumps(status, ensure_ascii=False, indent=1))
+    if err: sys.exit(1)
+    OUT.mkdir(parents=True, exist_ok=True)
+    def put(path, text):
+        path.write_bytes(text.encode('utf-8'))
+    rows = ['# 오르비스 v0.1 · 입력용 시안 대장', '',
+            '본문과 발동어만 있는 입력 파일이다. 숫자·색·아이콘·제목 등은 크랙_데이터_초안.md와 data.json에 있다.',
+            'UTF-8, 줄바꿈 LF, 마지막 줄바꿈 없음. 해시는 SHA-256 앞 16자리다. 등록용 겉면은 포함하지 않는다.', '',
+            '| 칸 | 파일 | 글자 | UTF-16 | 해시 |', '|---|---|---:|---:|---|']
+    for loc, fn, text in files:
+        put(OUT / fn, text)
+        rows.append(f'| {loc} | [{fn}](./{fn}) | {len(text)} | {len(text.encode("utf-16-le"))//2} | {h16(text)} |')
+    put(OUT / '00_파일대장.md', '\n'.join(rows) + '\n')
+    def book(items):
+        result = []
+        for i, n in enumerate(items, 1):
+            result.extend([f'### {i:02d} · {n["title"]} ({len(n["info"])}/400)', '',
+                           '발동어　' + ' · '.join(n['keywords']), '', '~~~', n['info'], '~~~', ''])
+        return result
+    banner = '〔코덱스 · 12/15 · 작가 확정 전 시안〕'
+    individual = ['# 오르비스 v0.1 · 28인 개별 원고', '', banner, '',
+                  '각 인물을 한 칸에 담은 원고다. 감정 반응과 대사 예시는 시안이다. 20칸 입력본과 동시에 넣지 않는다.', '']
+    put(HERE / '인물_1인1칸.md', '\n'.join(individual + book(originals)))
+    full = originals + [n for n in D['notes'] if not n['people']]
+    reference = ['# 오르비스 v0.1 · 키워드북 원고 34칸', '', banner, '',
+                 '인물 28칸과 장소 4칸, 단역 1칸, 몬스터 1칸을 모았다. 대사와 반응은 시안이다.',
+                 '기존 작업 기준으로 입력할 때는 크랙_데이터_초안.md에 묶은 20칸을 쓴다. 두 판은 동시에 넣지 않는다.', '']
+    put(HERE / '키워드북_원고_34칸.md', '\n'.join(reference + book(full)))
+    put(HERE / '키워드북_원고_34칸.json', json.dumps({'notes': full}, ensure_ascii=False, indent=2) + '\n')
+    md = ['# 오르비스 v0.1 · 크랙 칸 글', '', banner, '',
+          '시작은 의뢰국 로비 한 곳이다. 제작자 프롬프트 전문, 시작 설정, 스탯 넷, 키워드북, 단축어 순으로 실었다.',
+          '기존 작업 기준 20칸에 맞춰 인물 14쌍과 세계·사건 6칸을 묶었다. 한 사람씩 쓴 판은 키워드북_원고_34칸.md에 따로 있다.',
+          '기본값과 고유명은 설정집과 함께 검토한다. 등록본과 겉면 글은 변경하지 않았다.', '',
+          f'## 제작자 커스텀 프롬프트 ({len(D["prompt"])}/7000)', '', '~~~', D['prompt'], '~~~', '']
+    for s in sets:
+        md += [f'## 시작 설정 · {s["name"]}', '']
+        for title, key, cap in [('시작 상황','start',1000),('프롤로그','prologue',1000),('플레이 가이드','guide',500)]:
+            md += [f'### {title} ({len(s[key])}/{cap})', '', '~~~', s[key], '~~~', '']
+        md += ['### 추천 답변 후보', '']
+        md += [f'{i}. {a} ({len(a)}/200)' for i, a in enumerate(s['answers'], 1)]
+    md += ['', '## 스탯', '']
+    for st in stats:
+        md += [f'### {st["name"]} ({len(st["desc"])}/500)', '',
+               f'{st["min"]}~{st["max"]} · 기본 {st["default"]} · 단위 {st["unit"] or "없음"} · 아이콘 {st["icon"]} · 색 {st["color"]}',
+               '', '~~~', st['desc'], '~~~', '']
+    md += ['## 입력용 키워드북 20칸', ''] + book(D['notes']) + ['## 단축어', '']
+    for command in sc:
+        md += [f'### /{command["name"]} · {command["desc"]}', '', '~~~', command['body'], '~~~', '']
+    put(HERE / '크랙_데이터_초안.md', '\n'.join(md))
+    sys.exit(0)
+
+
+# ───────── 기존본 쓰기
+os.makedirs(OUT, exist_ok=True)
 for _, fn, text in files:
     open(os.path.join(OUT, fn), 'w', encoding='utf-8').write(text)
 for i, nt in enumerate(D['notes'], 1):

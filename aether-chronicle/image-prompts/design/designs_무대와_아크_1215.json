@@ -1,0 +1,285 @@
+{
+ "about": "무대와 아크 그림 시안 24장면. 작가 말 1215: \"이미지. 아직 않그려진거 있지? 시안 작성해서 코덱스가 돌리게 해.\" PC 글 세션이 썼고 그리기는 코덱스 몫이다. 인물을 고르지 않아도 그릴 수 있는 것만 담았다(전장 무대 6, 도시 8, 아크 3, 도시 출발 첫 장면 3, 그 밖의 세계 4). 근거는 설정집 v5.2와 시안 1213_큰_명제.md 5절·5-5·5-6, 1213_지도와_도시.md, 1213_문명_수준.md, 그림 상황 표 5절 '라'. 문명은 현대보다 한 걸음 앞선 수준에 신비가 섞인 것이다. 중세풍 배경을 쓰지 않는다.",
+ "run_ko": {
+  "모델": "DeltaMix 3.8B V9. 지금 자리 후보를 그리는 그래프와 고정 부정을 그대로 쓴다",
+  "크기": "가로 1520x1040을 권한다(이 PC에서 가로는 재 본 적이 없다. 안 되면 코덱스가 잰 값으로)",
+  "장수": "장면마다 seed 둘. 24장면 48장",
+  "seed": "1215000000 + 장면 순번*100 + 1, 2",
+  "부정": "negative는 비워 두었다. 어긋날 때 negative_reserve에서 하나씩 꺼낸다",
+  "글자": "간판과 전광판에 읽히는 글자를 시키지 않았다. 엉터리 글자가 크게 나오면 text를 부정에 넣는다",
+  "되읽기": "12/15 영어 글만 따로 읽혀 한국어로 되풀게 한 뒤 concept_ko와 견주었다. 장면은 24개 모두 뜻대로 읽혔고, 옛것으로 그려질 만한 낱말(fortress wall, broadside, lantern, armor parts)과 서로 부딪히는 시점 태그를 고쳤다. 그림으로 재 본 것은 아니다"
+ },
+ "groups_ko": {
+  "M": "전장 무대 여섯 장. 그림 상황 표 5절 '라'의 지상전·공중전·해전 x 기본·전투. 지금은 임시 그림뿐이다",
+  "C": "도시 여덟 장. 큰 명제의 '욕망의 도시'. 세 나라의 수도와 바빌론 독",
+  "A": "아크 세 장. 아크가 도시에 닥친 장면",
+  "S": "도시 출발 첫 장면 세 장. 유저 눈으로 본 그림이라 유저의 얼굴이 없다",
+  "W": "그 밖의 세계 네 장. 안전권 밖, 원한의 땅, 심연 분지, 회랑"
+ },
+ "designs": [
+  {
+   "slot": "M01",
+   "file_name": "지상전_기본.png",
+   "label_ko": "지상전 기본",
+   "concept_ko": "싸움 전 새벽의 참호. 제4군단 진지에서 물 건너 연합의 아이기스 방벽을 바라본다. 포신이 줄지어 있고 안테나 탑이 깜빡인다.",
+   "tags": "safe, no humans, scenery, war, trench, sandbags, concrete bunker, artillery, antenna tower, distant defensive wall, sea, dawn, morning mist, low angle, wide shot, depth of field, volumetric fog, backlight",
+   "sentence": "A modern front line trench at dawn seen from a low angle along its floor toward the sea, with sandbag walls, a concrete bunker and a row of long artillery barrels on the left and a tall antenna mast with blinking red lights on the right. The sun rises behind a huge white concrete and steel defensive wall that stands across the water on the horizon with rows of floodlights, and its pale orange light breaks through the mist and catches the wet steel of the gun barrels.",
+   "negative": "",
+   "negative_reserve": "1girl, 1boy, solo, medieval, castle, horse, text",
+   "notes_ko": "설정집 151·619줄. 사람은 넣지 않았다. 방벽은 물 건너 수평선에 있다."
+  },
+  {
+   "slot": "M02",
+   "file_name": "지상전_전투.png",
+   "label_ko": "지상전 전투",
+   "concept_ko": "아이기스 방벽 강습 상륙. 병사와 사람 크기 갑주가 진흙 해변을 달리고, 하늘의 붉은 마법진이 포격을 쏟고, 방벽에서 푸른 레일건이 되받는다.",
+   "tags": "safe, scenery, war, battlefield, beach, soldiers, powered armor, charging, explosion, magic circle, tracer fire, smoke, mud, debris, dutch angle, dynamic angle, wide shot, embers",
+   "sentence": "A beach assault under heavy fire seen at a tilted angle from behind the attackers, where small figures of adult soldiers and human-sized powered armor suits run through mud and smoke toward a towering white concrete and steel defensive wall. Huge glowing red magic circles hang in the sky above them and fire streams of bright shells down onto the wall, blue railgun tracers streak back from its gun ports, and orange explosions light the wet sand and the edges of the armor.",
+   "negative": "",
+   "negative_reserve": "close-up, portrait, looking at viewer, giant robot, mecha, medieval, horse, text",
+   "notes_ko": "설정집 51·619줄. 제국의 포격은 영창 마법진, 연합의 사격은 레일건이다. 갑주는 사람이 입는 크기다. 거대 로봇으로 나오면 giant robot, mecha를 부정에 넣는다."
+  },
+  {
+   "slot": "M03",
+   "file_name": "공중전_기본.png",
+   "label_ko": "공중전 기본",
+   "concept_ko": "해 뜰 무렵 구름 위의 편대. 앞에는 등에서 푸른 빛을 끄는 비행 갑주들이 쐐기 대형으로 날고 뒤에 수송기 셋이 따른다.",
+   "tags": "safe, scenery, sky, above clouds, sea of clouds, flying, formation, powered armor, aircraft, contrail, sunrise, lens flare, wide shot, from side, depth of field",
+   "sentence": "A flight formation above a sea of clouds at sunrise seen from the side, with a wedge of small human-sized flying armor suits in fully enclosed helmets, trailing thin blue thruster light from the flight units on their backs, in the foreground and three large transport aircraft behind them. Golden sunlight rims every wing and armor plate, long white contrails cross the deep blue sky, and far below a gap in the clouds shows a dark coastline.",
+   "negative": "",
+   "negative_reserve": "close-up, portrait, giant robot, mecha, angel, feathered wings, text",
+   "notes_ko": "그림 상황 표 '구름 위로 뜬 편대'. 싸우기 전이라 폭발과 빔이 없다."
+  },
+  {
+   "slot": "M04",
+   "file_name": "공중전_전투.png",
+   "label_ko": "공중전 전투",
+   "concept_ko": "솟은 구름 사이의 난전. 진홍 빛을 끄는 갑주와 흰푸른 빛을 끄는 갑주가 화면 가운데에서 엇갈리고 미사일 궤적과 빔이 하늘을 메운다.",
+   "tags": "safe, scenery, sky, aerial battle, dogfight, powered armor, flying, energy wings, beam, missile trails, explosion, clouds, motion blur, dutch angle, dynamic angle, from below, backlight",
+   "sentence": "An aerial melee among towering clouds seen from below at a steep tilt, where two human-sized fully enclosed armor suits with hard-edged mechanical light wings cross paths at the center, one trailing crimson light and the other trailing white-blue light. Curving missile trails and thin beams fill the sky around them, an orange explosion blooms inside a cloud on the right, and the low sun behind the clouds turns their edges gold.",
+   "negative": "",
+   "negative_reserve": "close-up, portrait, giant robot, mecha, cockpit, angel, feathered wings, text",
+   "notes_ko": "그림 상황 표 '갑주끼리 얽힌 하늘'. 두 갑주의 빛 색은 서로 다르게만 했다. 어느 색이 어느 나라인지는 정하지 않았다."
+  },
+  {
+   "slot": "M05",
+   "file_name": "해전_기본.png",
+   "label_ko": "해전 기본",
+   "concept_ko": "안개 낀 오르비스 해협에 줄지어 선 전함들. 맨 앞 전함의 갑판 난간에서 본다. 왼쪽 먼 해안에 호박빛 등불이 줄지어 있다.",
+   "tags": "safe, no humans, scenery, ocean, strait, fog, warship, battleship, fleet, gun turret, signal lights, beacon, calm sea, dawn, overcast, wide shot, volumetric fog, reflection",
+   "sentence": "A fleet of huge gray modern steel battleships holding a line in a foggy strait at gray dawn, seen from the deck rail of the lead ship with its long gun turrets in the foreground. Rows of warm amber signal beacons glow through the fog along a distant fortified coast on the left, their light reflecting in long streaks on the calm dark water between the ships.",
+   "negative": "",
+   "negative_reserve": "1girl, 1boy, solo, sailing ship, wooden ship, text",
+   "notes_ko": "설정집 156·501·524줄. 등불은 오르비스 해협 경계선의 것이다. 돛배가 나오면 sailing ship, wooden ship을 부정에 넣는다."
+  },
+  {
+   "slot": "M06",
+   "file_name": "해전_전투.png",
+   "label_ko": "해전 전투",
+   "concept_ko": "밤바다의 함포전. 물결 바로 위에서 기울여 본다. 앞의 전함이 한쪽 포를 모두 쏘고, 둘레에 물기둥이 솟고, 수평선에서 다른 배가 탄다.",
+   "tags": "safe, no humans, scenery, ocean, naval battle, battleship, gun turret, firing, muzzle flash, water splash, explosion, smoke, burning ship, waves, night, searchlight, dutch angle, wide shot",
+   "sentence": "A night naval battle seen at a tilted angle just above the waves, with a huge modern steel battleship in the foreground firing all of its main gun turrets to one side, long white muzzle flashes lighting its gray hull. Tall columns of water rise around it from near misses, a second ship burns orange on the horizon, and searchlight beams and red tracer lines cross the smoke above the black sea.",
+   "negative": "",
+   "negative_reserve": "1girl, 1boy, solo, sailing ship, wooden ship, text",
+   "notes_ko": "그림 상황 표 '함포전'."
+  },
+  {
+   "slot": "C01",
+   "file_name": "황도_상층부.png",
+   "label_ko": "황도 상층부",
+   "concept_ko": "해 질 녘의 제국 수도. 거대한 기둥과 긴 깃발이 늘어선 대리석 대로 끝에 황금 돔의 황궁이 유리 고층 건물보다 높이 서 있다. 멀리 고가 열차가 지나간다.",
+   "tags": "safe, no humans, scenery, cityscape, capital city, palace, neoclassical architecture, marble, columns, golden dome, avenue, skyscrapers, elevated train, banners, dusk, city lights, low angle, wide shot, god rays",
+   "sentence": "A vast imperial capital at dusk seen from a low angle on a grand marble avenue, with a row of giant columns and long banners along each side and streams of car headlights running down it, leading straight to a palace with a golden dome that rises higher than the glass towers around it. The last sunlight catches the dome and the gilded statues, thousands of windows and streetlamps begin to glow warm white, and an elevated high-speed train crosses between the towers in the distance.",
+   "negative": "",
+   "negative_reserve": "1girl, 1boy, solo, medieval, castle, village, horse, carriage, text",
+   "notes_ko": "설정집 149줄, 문명 수준 시안 4절(제국은 고전 양식의 웅장한 대도시에 현대의 불빛과 설비). 낡은 중세 성으로 나오면 medieval, castle을 부정에 넣는다."
+  },
+  {
+   "slot": "C02",
+   "file_name": "황도_환락가.png",
+   "label_ko": "황도 환락가",
+   "concept_ko": "밤의 황도 환락가. 금색과 붉은 네온으로 덮인 고전 양식 건물 사이의 젖은 돌길. 도박장과 살롱 문 아래에 예복 군복의 남자들과 등이 파인 드레스의 여자들이 서 있다.",
+   "tags": "sensitive, scenery, city, night, entertainment district, red light district, neon lights, classical facade, casino, crowd, adult, luxury car, wet street, reflection, bokeh, dutch angle",
+   "sentence": "A crowded pleasure district of an imperial capital at night, seen at a slight tilt from the middle of a wet stone street between classical facades lit by gold-colored and red neon tubes. Adult men in dress uniforms and adult women in long backless gowns stand under the lit doorways of casinos and salons, and the neon reflects in long streaks on the wet pavement and on the polished black cars along the curb.",
+   "negative": "",
+   "negative_reserve": "close-up, portrait, child, medieval, tavern, horse, carriage, text",
+   "notes_ko": "큰 명제 5-5의 환락가. 수위 태그는 sensitive로 두었다. 사람은 모두 성인이고 멀리 작게 보인다. 수위는 이 작품의 이용자 층(언세이프티)에 맞춘 것이니 순하게 바꾸지 않는다."
+  },
+  {
+   "slot": "C03",
+   "file_name": "연합수도_시가지.png",
+   "label_ko": "연합 수도 시가지",
+   "concept_ko": "한낮의 연합 수도. 흰색과 유리의 고층 건물이 넓은 광장과 얕은 유리 돔의 의사당을 둥글게 둘러싼 계획도시를 위에서 본다. 모노레일이 건물 사이를 돈다.",
+   "tags": "safe, no humans, scenery, cityscape, futuristic city, planned city, white skyscrapers, glass, parliament building, glass dome, plaza, monorail, holographic display, trees, day, blue sky, sunlight, from above, wide shot",
+   "sentence": "A bright planned metropolis seen from above at midday, its white and glass towers arranged in clean concentric rings around a wide plaza and a modern white parliament building with a shallow glass dome. Sunlight flashes on the glass and on a monorail curving between the towers, blank pale blue holographic panels float above the plaza, and straight tree-lined avenues radiate from the plaza out to the horizon.",
+   "negative": "",
+   "negative_reserve": "1girl, 1boy, solo, ruins, dystopia, text",
+   "notes_ko": "설정집 153줄, 문명 수준 시안 4절(계획도시 열두 곳, 의회). 수도 이름 후보는 메갈로폴리스다."
+  },
+  {
+   "slot": "C04",
+   "file_name": "연합수도_환락가.png",
+   "label_ko": "연합 수도 환락가",
+   "concept_ko": "밤의 연합 수도 유흥가. 흰 유리 고층 아래 클럽과 신체 개조 클리닉 입구 위로 춤추는 여자의 분홍·청록 홀로그램이 떠 있고, 젖은 길에 사람들이 가득하다.",
+   "tags": "sensitive, scenery, city, night, nightclub, neon lights, hologram, glass towers, crowd, adult, motorcycle, wet street, reflection, pink and cyan rim lighting, low angle",
+   "sentence": "A nightlife street under white glass towers seen from a low angle, where pink and cyan holograms of dancing adult women float above the entrances of clubs and of body modification clinics with prosthetic arms displayed in their windows. A dense crowd of adults in sleek clothes moves along the wet street below, and the colored light slides over the glass walls, the puddles and the chrome of parked motorcycles.",
+   "negative": "",
+   "negative_reserve": "close-up, portrait, child, ruins, text",
+   "notes_ko": "큰 명제 5-5(연합의 뒷세계는 무허가 개조와 권한 장사). 수위 태그는 sensitive. 사람은 모두 성인이다."
+  },
+  {
+   "slot": "C05",
+   "file_name": "오르비스수도_외교가.png",
+   "label_ko": "오르비스 수도 외교관저 거리",
+   "concept_ko": "해가 진 직후의 중립국 수도. 모래빛 옛 성벽과 현대 유리 건물이 한 비탈길에 섞여 항구로 내려간다. 길 위에 호박빛 등불이 줄지어 걸려 있고 마주 보는 두 문에 서로 다른 깃발이 걸려 있다.",
+   "tags": "safe, scenery, city, fortress city, stone wall, modern building, street, flags, hanging lights, warm light, cafe, crowd, evening, blue hour, harbor, wide shot, depth of field",
+   "sentence": "An embassy street in a neutral fortress capital at blue hour, where old sand-colored stone ramparts and modern glass buildings share one sloping avenue down to a harbor. Strings of warm amber glass lamps hang across the street and light the cafe terraces and the small figures of adults in the uniforms and suits of different countries, while two gates that face each other each fly a different flag with a simple abstract emblem.",
+   "negative": "",
+   "negative_reserve": "close-up, portrait, medieval, village, horse, carriage, text",
+   "notes_ko": "설정집 157줄, 문명 수준 시안 4절(해협의 요새 도시와 등불). 수도 이름 후보는 니푸르다. 깃발 무늬는 정하지 않았다."
+  },
+  {
+   "slot": "C06",
+   "file_name": "해협도시_등불포대.png",
+   "label_ko": "해협 도시의 등불 포대",
+   "concept_ko": "밤의 해협 요새 도시를 위에서 본다. 긴 방파제에 해안포가 늘어서 있고, 거대한 호박빛 신호 등불이 해안을 따라 수평선까지 이어진다. 방벽 뒤로 불 켜진 도시가 계단처럼 올라간다.",
+   "tags": "safe, no humans, scenery, coast, fortress, seawall, coastal artillery, beacon, signal lights, strait, night, waves, city lights, wide shot, from above, reflection",
+   "sentence": "A modern coastal fortress city on a strait at night seen from above, its long concrete seawall lined with heavy gun batteries and a chain of giant amber signal beacons, each as tall as a lighthouse, that stretches along the coast to the horizon. The beacon light glows on the sea-sprayed concrete and the gun barrels and lays golden paths on the dark water, and the lit city rises in terraces behind the wall.",
+   "negative": "",
+   "negative_reserve": "1girl, 1boy, solo, medieval, castle, sailing ship, text",
+   "notes_ko": "설정집 156·501줄. 등불은 통신이 끊겨도 보이는 신호다."
+  },
+  {
+   "slot": "C07",
+   "file_name": "바빌론독_전경.png",
+   "label_ko": "바빌론 독 전경",
+   "concept_ko": "해 질 녘의 무법 항구를 위에서 본다. 컨테이너를 쌓아 만든 건물과 높은 크레인과 붐비는 부두가 만을 빽빽이 둘러싸고, 화물선과 기운 전함이 가득하다. 제각각인 네온 간판이 골목을 밝힌다.",
+   "tags": "safe, scenery, harbor, port, shipping containers, cranes, stacked buildings, neon lights, cargo ship, warship, crowd, pier, dusk, smoke, haze, from above, wide shot",
+   "sentence": "A crowded, ramshackle free port at dusk seen from above, a maze of stacked container buildings, towering cranes and crowded piers packed around a bay full of cargo ships and patched-up warships. Mismatched neon signs in clashing colors light the narrow alleys, cooking smoke drifts through the orange haze, and the low sun glints on the water between the hulls.",
+   "negative": "",
+   "negative_reserve": "close-up, portrait, antenna tower, sailing ship, medieval, text",
+   "notes_ko": "설정집 158·637줄. 시안에서 바빌론 독은 기지국이 없는 항구다. 그래서 안테나 탑을 글에 적지 않았다. 탑이 눈에 띄게 서면 antenna tower를 부정에 넣는다."
+  },
+  {
+   "slot": "C08",
+   "file_name": "바빌론독_암시장.png",
+   "label_ko": "바빌론 독 암시장",
+   "concept_ko": "밤의 암시장 골목을 낮은 자리에서 본다. 좌판에 개조 갑주 부품과 소총과 푸르게 빛나는 작은 에테르 코어가 놓여 있고, 후드를 쓴 손님들이 좁은 길을 메운다.",
+   "tags": "safe, scenery, black market, alley, night, market stall, hanging lights, neon lights, mechanical parts, gauntlets, rifle, glowing crystal, crowd, hood, adult, steam, wet ground, low angle, depth of field",
+   "sentence": "A black market alley in a free port at night seen from a low angle between crowded stalls, where sellers lay out modified powered armor parts such as mechanical gauntlets and visored helmets, rifles and small glowing blue energy cores on cloth under strings of bare bulbs. Hooded adult buyers crowd the narrow lane, steam rises from a food cart on the right, and the bulbs and a flickering pink sign reflect in the wet ground.",
+   "negative": "",
+   "negative_reserve": "close-up, portrait, looking at viewer, medieval, sword, text",
+   "notes_ko": "설정집 50·504줄(밀수 개조 갑주), 68줄(에테르 코어). 좌판의 물건이 중세 무기로 나오면 medieval, sword를 부정에 넣는다."
+  },
+  {
+   "slot": "A01",
+   "file_name": "아크1_총동원.png",
+   "label_ko": "아크 ① 총동원의 밤",
+   "concept_ko": "총동원령이 내린 밤의 도시 광장을 위에서 기울여 본다. 수천 명이 멈춰 서서 손에 든 통신기를 내려다보고, 둘레 건물의 큰 화면이 모두 같은 붉은 비상 문양을 띄운다. 군 트럭과 무장한 병사의 줄이 군중을 가르고 역으로 간다.",
+   "tags": "safe, scenery, city, night, plaza, crowd, giant screen, red light, handheld device, soldiers, military truck, train station, glass towers, wet street, from above, wide shot, dutch angle",
+   "sentence": "A city plaza on the night of a mobilization order seen from above at a tilt, where thousands of adults stand still looking down at glowing handheld devices while every giant screen on the surrounding towers shows the same plain red circular emblem. A column of military trucks and soldiers in combat gear cuts through the crowd toward a glass-roofed train station at the far end of the plaza, and the red screen light washes over the bowed heads and shoulders, the wet pavement and the glass walls.",
+   "negative": "",
+   "negative_reserve": "close-up, portrait, looking at viewer, riot, fire, text",
+   "notes_ko": "큰 명제 5절 아크 ①(징집 통지가 통신기로 온다). 총동원령은 PC 글 세션이 붙인 시안이고 작가 확정 전이다. 화면에는 글자 대신 문양만 시켰다."
+  },
+  {
+   "slot": "A02",
+   "file_name": "아크2_대피.png",
+   "label_ko": "아크 ② 대피 행렬",
+   "concept_ko": "늦은 오후, 언덕에서 내려다본 넓은 고속도로. 모든 차선이 차와 걸어가는 사람들로 가득하고 모두 수평선의 큰 도시에서 멀어진다. 도시 위 하늘 높이 밝은 점 하나가 떠 있다.",
+   "tags": "safe, scenery, evacuation, crowd, highway, traffic jam, headlights, train, city skyline, late afternoon, dust, orange sky, bright star, horizon, wide shot, depth of field",
+   "sentence": "A mass evacuation seen from a hill above a wide highway in the late afternoon, every lane filled with cars and adults on foot streaming away from a huge city on the horizon. Endless lines of headlights and packed evacuation trains glow in the dusty orange light, and high above the distant skyline a single point of white light shines in the still-bright sky, sharper than any star.",
+   "negative": "",
+   "negative_reserve": "close-up, portrait, explosion, mushroom cloud, ruins, text",
+   "notes_ko": "큰 명제 5절 아크 ②(목표로 지정된 도시권에 대피령). 하늘의 밝은 점은 궤도 포격 위성 헬리오스의 조짐이다(설정집 510줄 '대낮 하늘의 밝은 점'). 아직 쏘기 전이라 폭발이 없다."
+  },
+  {
+   "slot": "A03",
+   "file_name": "아크3_정전.png",
+   "label_ko": "아크 ③ 불 꺼진 도시",
+   "concept_ko": "정전된 밤의 대도시. 빈 대로가 넓게 갈라지고 그 틈에서 푸른 빛이 올라와 불 꺼진 건물 사이를 비춘다. 불이 꺼진 안테나 탑이 기울어 있고, 갈라진 틈 가장자리에 푸른 결정이 돋고, 하늘에 옅은 녹색 오로라가 감긴다.",
+   "tags": "safe, no humans, scenery, city, night, blackout, dark skyscrapers, empty street, cracked ground, fissure, glowing cracks, blue glow, crystal, antenna tower, aurora, low angle, wide shot, volumetric light",
+   "sentence": "A blacked-out metropolis at night seen from a low angle on an empty avenue, where a wide fissure has split the road and pale blue light pours up out of it between the dark towers. The glow lights the undersides of dead traffic signals and a leaning antenna mast with no lights, clusters of blue crystal grow along the edges of the crack, and a faint green aurora twists in the sky above the unlit skyline.",
+   "negative": "",
+   "negative_reserve": "1girl, 1boy, solo, monster, fire, zombie, text",
+   "notes_ko": "큰 명제 5절 아크 ③, 설정집 525줄 맥동(지진, 광맥의 빛, 땅이 갈라진다). 봉인된 고대 병기의 형태는 정해지지 않아 그리지 않았다. 조짐만 그렸다. 괴물이 나오면 monster를 부정에 넣는다."
+  },
+  {
+   "slot": "S01",
+   "file_name": "출발_황도.png",
+   "label_ko": "도시 출발: 황도",
+   "concept_ko": "유저 눈으로 본 그림. 밤, 큰 연회장 뒤의 좁은 골목. 장갑 낀 두 손이 황금 봉인이 찍힌 검은 금속 상자를 들고 있다. 상자 위 허공에 가는 금실이 떠다니고, 골목 끝에 헌병 둘의 그림자가 조회 단말의 푸른 빛 속에 서 있다.",
+   "tags": "safe, scenery, pov, pov hands, gloves, alley, night, back door, warm light, metal case, golden seal, golden threads, glowing threads, military police, silhouette, blue light, depth of field",
+   "sentence": "A first-person view in a narrow service alley behind a grand banquet hall at night, the viewer's two gloved hands holding a dark metal case stamped with a round golden crest seal. Thin threads of golden light, fine as spider silk, drift through the air above the case and catch the warm light spilling from a half-open door on the left, while at the far end of the alley the silhouettes of two military police stand in the cold blue glow of a handheld scanner.",
+   "negative": "",
+   "negative_reserve": "face, 1girl, 1boy, extra fingers, medieval, text",
+   "notes_ko": "큰 명제 5-6 황도 첫 장면. 금실은 아글라이아의 조짐이다(설정집 231줄 '허공에 가늘게 빛나는 금실'). 인물은 그리지 않는다. 손이 뭉개지면 장갑 낀 손을 한 손으로 줄인 판을 따로 세운다."
+  },
+  {
+   "slot": "S02",
+   "file_name": "출발_연합수도.png",
+   "label_ko": "도시 출발: 연합 수도",
+   "concept_ko": "유저 눈으로 본 그림. 밤, 비좁은 무허가 갑주 공방 안. 앞의 작업대에 반쯤 조립된 갑주 팔이 물려 있다. 방 안의 화면은 모두 회색 잡음만 띄우고, 뒤쪽 철문 아래 흰 빛줄기를 여러 사람의 발 그림자가 끊고 있다.",
+   "tags": "safe, no humans, scenery, pov, indoors, workshop, night, workbench, armor parts, mechanical arm, tools, cables, monitor, static, dim light, steel door, light under door, shadow, depth of field",
+   "sentence": "A first-person view inside a cramped unlicensed armor workshop at night, a half-assembled mechanical powered armor arm with exposed actuators clamped on the workbench in the foreground among tools and cables. Every screen in the room shows the same dim gray static, the brightest light is a white line under the steel door at the back, and the shadows of several pairs of feet break that line of light.",
+   "negative": "",
+   "negative_reserve": "1girl, 1boy, solo, face, giant robot, text",
+   "notes_ko": "큰 명제 5-6 연합 수도 첫 장면(누군가 기지국을 꺼서 통신이 끊겼다). 문 밖의 사람은 발 그림자만 보인다."
+  },
+  {
+   "slot": "S03",
+   "file_name": "출발_오르비스수도.png",
+   "label_ko": "도시 출발: 오르비스 수도",
+   "concept_ko": "유저 눈으로 본 그림. 밤, 조용한 술집의 창가 탁자. 두꺼운 봉투 둘이 나란히 놓여 있다. 하나는 검붉은 밀랍 봉인, 하나는 흰 띠. 비 맺힌 창 너머로 서로 다른 깃발이 걸린 두 대사관 문이 흐릿하게 빛난다.",
+   "tags": "safe, no humans, scenery, pov, indoors, bar, night, table, envelope, wax seal, whiskey glass, table lamp, warm light, window, rain, flags, bokeh, depth of field",
+   "sentence": "A first-person view from a seat at a small window table in a quiet modern hotel bar at night, where two thick envelopes lie side by side, one sealed with dark red wax and one wrapped in a white paper band. Warm amber lamp light falls across the envelopes and a half-full glass, and through the rain-streaked window beside the table two embassy gates with different flags glow out of focus across the street.",
+   "negative": "",
+   "negative_reserve": "1girl, 1boy, solo, hands, medieval, tavern, candle, text",
+   "notes_ko": "큰 명제 5-6 오르비스 수도 첫 장면(두 나라 손님이 같은 사람을 찾아 달라며 선금을 놓고 간다). 낡은 주막으로 나오면 medieval, tavern을 부정에 넣는다."
+  },
+  {
+   "slot": "W01",
+   "file_name": "안전권밖_들판.png",
+   "label_ko": "안전권 밖의 들판",
+   "concept_ko": "도시 밖의 끝없는 초원을 높이서 본다. 흙길 하나를 작은 화물 트럭 한 대가 먼지를 일으키며 달리고, 그 앞을 트럭보다 몇 배 키가 큰 뿔 달린 짐승 무리가 가로질러 간다. 먹구름 사이로 빛줄기가 떨어진다.",
+   "tags": "safe, no humans, scenery, plains, grassland, landscape, giant animal, herd, horns, dirt road, truck, dust, storm clouds, sunbeam, god rays, wide shot, from above",
+   "sentence": "A vast open grassland far outside any city seen from high above, with one small cargo truck raising dust on the single dirt road that crosses it. A herd of enormous shaggy horned grazing animals, each one several times the height of the truck, walks across the road ahead of it, and broken sunbeams fall through heavy storm clouds onto the grass and the animals' backs.",
+   "negative": "",
+   "negative_reserve": "1girl, 1boy, solo, city, medieval, horse, carriage, text",
+   "notes_ko": "설정집 72·159줄(섞여 자란 큰 짐승들), 지도와 도시 시안 2절. 짐승의 크기는 트럭과 견주어 적었다."
+  },
+  {
+   "slot": "W02",
+   "file_name": "원한의땅_기본.png",
+   "label_ko": "원한의 땅",
+   "concept_ko": "밤의 버려진 격전지를 낮은 자리에서 본다. 부서진 전차와 빈 갑주가 진흙에 반쯤 잠겨 있고, 포탄 구덩이 사이로 보랏빛 안개가 희미하게 빛난다. 멀리 안개 뒤로 다리가 여럿인 거대한 것의 그림자가 흐린 붉은 달 아래 움직인다.",
+   "tags": "safe, no humans, scenery, battlefield, wasteland, wrecked tank, broken powered armor, crater, mud, dead trees, purple fog, giant creature, silhouette, red moon, night, low angle, volumetric fog",
+   "sentence": "An abandoned battlefield at night seen from a low angle among wrecked tanks and empty broken powered armor suits with cracked visors half sunk in the mud. Thick purple mist glows faintly between the craters, and in the distance the silhouette of a huge many-legged creature moves behind the fog under a dull red moon.",
+   "negative": "",
+   "negative_reserve": "1girl, 1boy, solo, skeleton, corpse, medieval, sword, text",
+   "notes_ko": "설정집 152줄(시신이 수습되지 않은 격전지. 괴수가 자란다). 시신은 그리지 않고 빈 갑주로 대신했다. 시신을 그릴지는 작가가 정한다."
+  },
+  {
+   "slot": "W03",
+   "file_name": "심연분지_기본.png",
+   "label_ko": "심연 분지",
+   "concept_ko": "밤, 가장자리에서 내려다본 거대한 분지. 맞은편 벽이 안개에 묻힐 만큼 넓고 비탈마다 푸르게 빛나는 결정 광맥이 뻗어 있다. 가까운 비탈에 누운 부서진 전함이 점처럼 작고, 맨 밑바닥에는 거대한 옛 돌기둥들이 둘레보다 더 어두운 구덩이를 둥글게 둘러싸고 있다.",
+   "tags": "safe, no humans, scenery, giant crater, basin, crystal veins, glowing crystal, blue glow, ancient ruins, stone pillars, wrecked warship, mist, night, from above, wide shot, volumetric light",
+   "sentence": "A gigantic basin seen from its rim at night, so wide that the far wall is lost in haze, its slopes threaded with glowing blue crystal veins. A wrecked battleship lying on the near slope is dwarfed to a tiny speck, and at the very bottom a ring of colossal ancient stone pillars surrounds a pit that is darker than everything around it.",
+   "negative": "",
+   "negative_reserve": "1girl, 1boy, solo, monster, eye, lava, text",
+   "notes_ko": "설정집 160줄(에테르 코어 광맥, 고대 신격 병기의 봉인지). 봉인된 것 자체는 그리지 않았다. 크기는 부서진 전함과 견주어 적었다(V9 기법 W14)."
+  },
+  {
+   "slot": "W04",
+   "file_name": "회랑_밤.png",
+   "label_ko": "밤의 회랑",
+   "concept_ko": "밤, 어둡고 빈 들판을 가로지르는 불 켜진 길 하나를 위에서 본다. 고가 고속철도와 고속도로가 나란히 수평선까지 뻗고, 그 옆에 붉은 불이 깜빡이는 안테나 탑이 줄지어 서 있다. 열차가 긴 흰 빛줄기로 지나가고, 좁은 불빛 띠 밖은 별이 가득한 하늘 아래 완전히 검다.",
+   "tags": "safe, no humans, scenery, plains, night, elevated railway, high-speed train, highway, antenna tower, red lights, light trail, streetlights, starry sky, horizon, wide shot, high angle, long exposure",
+   "sentence": "A single lit corridor crossing a dark empty plain at night seen from a high angle toward the horizon, an elevated high-speed rail line and a highway running side by side to the horizon with a row of tall antenna towers blinking red beside them. A train streaks along the line as a long white light trail, and outside the narrow band of lamps the land is completely black under a sky full of stars.",
+   "negative": "",
+   "negative_reserve": "1girl, 1boy, solo, city, medieval, text",
+   "notes_ko": "지도와 도시 시안 3절(도시 사이를 잇는 좁은 안전권). 통신기가 통하는 범위가 곧 안전 인프라의 범위라는 작가 설정을 한 장으로 보여 주는 그림이다."
+  }
+ ]
+}

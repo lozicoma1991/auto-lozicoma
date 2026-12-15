@@ -1,0 +1,458 @@
+{
+  "project": "에테르 크로니클 오르비스",
+  "status": "5종 재제작 · 두 시점 검수 결과 〔코덱스 · 12월 16일 · 작가 확정 전〕",
+  "model": "DeltaMix 3.8B V9.safetensors",
+  "local_model_sha256": "506485DEE51B54F103491C05B273BBACDEC759285E132DE62B0FDFCDC6A50CD2",
+  "source_plan": "오르비스_1216_V9_실행기록.json",
+  "source_plan_sha256": "683d645a3e5dde9904017445a9f5c579f8c083314bd6a6b479d89c6c8f6d15ee",
+  "guide_sha256": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197",
+  "comment": "기존 40장 원문과 판정을 보존했다. F는 역번역으로 걸러낸 미접수 초안이다. 묶음별로 이전 컷의 두 단계 시드를 유지해 구도를 고쳤다. 검수 통과만 전달하며 크랙 적용은 별도다. V04d는 2-5-2절 추가로 기존 통과가 취소되었다. 첫 판정은 이력으로만 보존한다. D는 대조 단계의 미접수안이다. B04d는 공방 장면을 잘못 잡아 작가가 지적했다.",
+  "designs": [
+    {
+      "slot": "B04c",
+      "prior": "B04a",
+      "batch": "G",
+      "category": "무대",
+      "label_ko": "CAD 공방 · 팔찌가 투영한 연산진",
+      "concept_ko": "프리미엄 공방에서 팔찌형 CAD가 켜진다. 낮은 시점에서 푸른 결정과 그 위의 커다란 공중 연산진이 별개로 보여야 한다.",
+      "notes_ko": "B04a에서 두 단계 시드 고정. 연산진이 바닥에 찍혔다. 내려다보던 카메라를 팔찌 높이로 옮겨 연산진과 결정 사이 빈 공간이 옆에서 보이게 한다.",
+      "tags": "safe, no humans, still life, silver bracelet, blue crystal, projecting a hologram, floating magic circle, front view, close-up, dutch angle, workshop, dark background, blue glow, warm lighting, depth of field",
+      "sentence": "A silver bracelet with fine rose gold inlay rests on a dark velvet pad at the bottom of the frame in a precision workshop, its blue crystal projecting a hologram upward from the front edge of the bracelet, a floating magic circle of concentric rings twice the width of the bracelet facing the viewer across the upper two thirds of the frame with a clear gap above the crystal in this front view from bench height. The blue glow of concentric geometric patterns washes over the engraved silver and a tilted magnifying lens, while warm lighting from a brass desk lamp picks out trays of screws, coils of copper wire and the polished edge of the walnut bench.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750202,
+      "fine_seed": 1216780202,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750202,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780202,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "황금빛 조명과 푸른 결정의 대비, 은팔찌의 음각 세공이 선명하고 연산진도 공중에 떠 있다. 다만 연산진의 폭이 약 630px로 팔찌와 거의 같다. 납작한 타원으로 누워 화면 높이의 약 16%만 차지해 팔찌보다 확연히 큰 연산진을 요구한 규모 기준에 미달한다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "황금빛 조명과 푸른 결정의 대비, 은팔찌의 음각 세공이 선명하고 연산진도 공중에 떠 있다. 다만 연산진의 폭이 약 630px로 팔찌와 거의 같다. 납작한 타원으로 누워 화면 높이의 약 16%만 차지해 팔찌보다 확연히 큰 연산진을 요구한 규모 기준에 미달한다."
+      },
+      "second": {
+        "verdict": "reject",
+        "reason": "금빛 작업등과 청색 결정의 대비, 은팔찌의 음각과 벨벳 질감이 선명하다. 결정 위 공중에 연산진이 분리되어 떠 있지만, 바깥 고리의 폭이 약 635px로 팔찌 폭 약 630px와 같다. 납작한 타원으로 보이는 연산진의 높이도 화면의 약 1/6에 그쳐 팔찌보다 확연히 커야 하는 투영 규모 기준에 미달한다. 인물과 손은 없다."
+      },
+      "sha256": "6463b70ba233f28122ee2a71efcda67d07eb9e55ece1859de75e3595c4dae32e",
+      "api_sha256": "fcac65b967eb9f30c6baecb8115fce4631af44bc5bd2ef7140eb1c440bd3e337",
+      "prompt_id": "ad2e8c14-8ea6-4ad5-9151-a727abe4d5db"
+    },
+    {
+      "slot": "B25c",
+      "prior": "B25a",
+      "batch": "G",
+      "category": "무대",
+      "label_ko": "꺼진 기지국 · 폭풍이 지나간 중계소",
+      "concept_ko": "전원이 끊긴 기지국이 산 사이 정비동 위로 솟아 있다. 쏟아지는 햇빛을 등진 탑과 안테나는 검게 꺼져 있다.",
+      "notes_ko": "B25a에서 두 단계 시드 고정. 철골 격자와 고리를 한 실루엣에 겹쳐 고리가 사라졌다. 정비동 정면 대신 측면에서 탑 머리의 둥근 안테나 하나를 하늘에 분리해 잡는다.",
+      "tags": "safe, no humans, scenery, satellite dish, black metal, radio tower, hanging cables, low angle, wide angle, mountain valley, maintenance depot, empty highway, storm clouds, backlighting, sunbeams, mist",
+      "sentence": "A vast satellite dish of black metal faces the camera atop an unlit radio tower in a mountain valley, the dark circular antenna filling the upper half of the frame in silhouette as the low angle from the shoulder of an empty highway reveals the silver flank of a maintenance depot and a parked yellow service truck below. Sunbeams break through storm clouds behind the silent tower, bright gold backlighting traces the hanging cables and the roof of the depot while the dark antenna stands out against a blaze of sky and blue mist drifts between the mountains.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750206,
+      "fine_seed": 1216780206,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750206,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780206,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "정비동과 노란 정비 차량은 탑 아래에 분명히 보인다. 그러나 안테나 기둥을 4배로 확대하면 왼쪽 세 곳과 오른쪽 한 곳에 밝은 중심과 붉은 빛 번짐이 보인다. 금빛 역광과 구별되는 네 개의 점등 때문에 설정집 25번의 ‘불이 꺼진 탑’과 어긋난다. 왼쪽 정비동에는 작은 가짜 간판도 있다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "정비동과 노란 정비 차량은 탑 아래에 분명히 보인다. 그러나 안테나 기둥을 4배로 확대하면 왼쪽 세 곳과 오른쪽 한 곳에 밝은 중심과 붉은 빛 번짐이 보인다. 금빛 역광과 구별되는 네 개의 점등 때문에 설정집 25번의 ‘불이 꺼진 탑’과 어긋난다. 왼쪽 정비동에는 작은 가짜 간판도 있다."
+      },
+      "second": {
+        "verdict": "reject",
+        "reason": "산 사이의 대형 접시 안테나와 그 아래 정비동·작업차는 선명하다. 철탑 중앙의 금빛은 역광이지만, 상단을 5배 확대하니 안테나 기둥 왼쪽 세 곳과 오른쪽 한 곳에 붉은 등이 켜져 있다. 설정집 25번의 「불이 꺼진 탑」 조건과 어긋나 반려한다. 인물과 손은 없다."
+      },
+      "sha256": "c758af792ef1ed49f9f32dc20663ef18af570eecc004f23a41126986325f39b3",
+      "api_sha256": "a73c52ff21b84b26fbd260793add7b934fd4d0a2899b23e97948ca4495365a3b",
+      "prompt_id": "342d246c-6b23-4819-b22f-a9d2b3165572"
+    },
+    {
+      "slot": "B26d",
+      "prior": "B26a",
+      "batch": "G",
+      "category": "무대",
+      "label_ko": "들 · 고속열차가 가로지르는 들길",
+      "concept_ko": "금빛 밀밭 사이로 농로가 뻗고 머리 위로 고속열차가 지나간다. 선로 밑으로 하늘과 길이 뚫려 보인다.",
+      "notes_ko": "B26a에서 두 단계 시드 고정. 자갈 위를 달리는 지상 열차가 됐다. 철로를 따라가던 시선을 밀밭길에서 고가 선로를 옆으로 가로질러 보게 돌린다.",
+      "tags": "safe, no humans, scenery, wheat field, white train, elevated railway, arched bridge, wind, side view, low angle, wide shot, country road, countryside, clouds, sunlight, lens flare",
+      "sentence": "A streamlined white train races across the sky on an elevated railway high above a golden wheat field in side view, the camera looking up from a winding country road that runs from the foreground under the arched bridge with a broad strip of blue sky framed by the open arch below the railway. Late afternoon sunlight glints off the white train and the brass ribs of the arch and sends bronze reflections racing across the swaying wheat, with bright flecks of turquoise light lifting in the wind and tall summer clouds casting immense shadows over the distant farms.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750208,
+      "fine_seed": 1216780208,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750208,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780208,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "통과",
+      "reason": "금빛 밀밭과 짙푸른 구름의 대비가 선명하다. 열차가 머리 위 철교를 가로지르고 넓은 아치 아래로 하늘과 들길이 지평선까지 이어진다. 차량은 유선형 고속열차보다 단량 일반 열차에 가깝고 속도감이 약하다. 농로도 직선으로 바뀌었지만 장면의 핵심인 철교 위 횡단과 아래로 열린 시야는 명확하다.",
+      "first": {
+        "verdict": "pass",
+        "reason": "금빛 밀밭과 짙푸른 구름의 대비가 선명하다. 열차가 머리 위 철교를 가로지르고 넓은 아치 아래로 하늘과 들길이 지평선까지 이어진다. 차량은 유선형 고속열차보다 단량 일반 열차에 가깝고 속도감이 약하다. 농로도 직선으로 바뀌었지만 장면의 핵심인 철교 위 횡단과 아래로 열린 시야는 명확하다."
+      },
+      "second": {
+        "verdict": "pass",
+        "reason": "햇빛을 받은 금빛 밀밭과 짙은 푸른 하늘이 선명하게 대비된다. 농로에서 올려다본 흰 열차가 높은 아치교 위를 가로지르고, 선로 아래로 구름과 지평선까지 이어지는 길이 넓게 트여 있다. 유선형 고속열차 대신 단량 일반 열차로 보여 속도감은 약하지만 들길 위 고가철도 횡단은 분명하다. 인물과 손은 없다."
+      },
+      "sha256": "44168be1e7ffac54b1d83879bf91be2e7da39a47a3b9e96e35c73a1fa7d3bae2",
+      "api_sha256": "bb47f795bd5a1c0a3f0e3cb7f1d66d79732e68adcc0c857a4e6017048c4c2020",
+      "prompt_id": "49b62672-7cf3-42bd-b61f-30baf5166935"
+    },
+    {
+      "slot": "V03d",
+      "prior": "V03c",
+      "batch": "G",
+      "category": "빌런·인공 위협",
+      "label_ko": "무인 갑주 · 차고에서 돌아보는 단안",
+      "concept_ko": "빈 차고의 무인 순찰 갑주가 고개를 돌려 호박색 단안을 켠다. 목에 드러난 금속 구동부로 기계임이 보인다.",
+      "notes_ko": "V03c에서 두 단계 시드 고정. 빈틈을 요구하는 문장이 검은 주름관으로 나왔다. 목 부분만 선명하게 노출된 황동 회전 관절과 피스톤으로 지정한다.",
+      "tags": "safe, no humans, solo, robot, ivory armor, orange stripes, black visor, single glowing eye, exposed brass pistons, turning head, close-up, low angle, dutch angle, maintenance bay, docking station, night, cyan rim lighting, amber glow, depth of field",
+      "sentence": "A human sized autonomous patrol robot in ivory armor with orange stripes turns its head toward the low camera in a dark maintenance bay, the single glowing amber eye behind its black visor coming to life as the helmet pivots on an exposed brass swivel joint with polished brass pistons connecting it to the collar. Cyan rim lighting from the docking station behind it outlines the glossy ivory armor and polished carbon inlays, while an amber glow from that single eye glides across the exposed brass pistons and the empty maintenance bays recede into darkness beyond this close view of the head and shoulders.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216760200,
+      "fine_seed": 1216790200,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216760200,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216790200,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "통과",
+      "reason": "검은 얼굴판 중앙의 호박색 단안이 시선을 끌고, 청록빛과 주황빛이 밝은 갑주와 검은 이음새를 구분한다. 턱 밑에서 가슴으로 이어지는 금속 관절과 양쪽의 노출된 기계 부품 덕분에 무인 기체로 읽힌다. 목의 황동 피스톤 대신 주름진 금속 연결부가 보이며, 고개를 기울여 카메라 쪽을 보는 동작은 선명하다.",
+      "first": {
+        "verdict": "pass",
+        "reason": "검은 얼굴판 중앙의 호박색 단안이 시선을 끌고, 청록빛과 주황빛이 밝은 갑주와 검은 이음새를 구분한다. 턱 밑에서 가슴으로 이어지는 금속 관절과 양쪽의 노출된 기계 부품 덕분에 무인 기체로 읽힌다. 목의 황동 피스톤 대신 주름진 금속 연결부가 보이며, 고개를 기울여 카메라 쪽을 보는 동작은 선명하다."
+      },
+      "second": {
+        "verdict": "pass",
+        "reason": "어두운 차고에서 청록빛이 상아색 장갑의 윤곽을 세우고, 검은 안면판의 호박색 단안 하나가 카메라를 향해 빛난다. 턱 아래 검은 금속 고리와 목 하단의 노출된 양쪽 원형 관절 및 연결대가 보여 기계가 고개를 돌린 모습으로 읽힌다. 황동 피스톤 형상은 뚜렷하지 않으나 무인 갑주의 구동부는 구별된다. 탑승자나 손은 보이지 않는다."
+      },
+      "sha256": "ae2c6bb9d122ee31b0008dad15a659b115449568ebaa020a474e81f5adfcff50",
+      "api_sha256": "61089a53ce91543d08eb3e521d12153d98a046456e8bb91d205dc36dad7c7153",
+      "prompt_id": "6c74acf6-c8fd-4660-94b7-fef01f66d654"
+    },
+    {
+      "slot": "V04d",
+      "prior": "V04b",
+      "batch": "G",
+      "category": "빌런·인공 위협",
+      "label_ko": "마공학 골렘 · 조립 라인에서 깨어난 골렘",
+      "concept_ko": "산업용 석재 골렘이 점화되는 가슴의 청록색 코어 쪽으로 고개를 숙인다. 상체가 절반을 넘고 공장 설비보다 확연히 커야 한다.",
+      "notes_ko": "V04b에서 두 단계 시드 고정. 상체는 컸으나 비교물이 사라졌다. 가슴을 가로지르는 난간 달린 공장 정비교를 앞에 놓아 거리를 가늠하게 한다. 구형 태그와 부정은 공통 V9 형식으로 정돈한다.",
+      "tags": "safe, no humans, solo, stone golem, grey weathered stone, square head, broad shoulders, glowing core, turquoise crystal, bowing head, upper body, close-up, low angle, factory, industrial catwalk, metal railing, overhead lighting, turquoise glow, amber lighting",
+      "sentence": "An industrial stone golem of grey weathered stone bows its square head over the glowing core in its chest, its broad shoulders spanning the entire width of the frame and its upper body filling three quarters of the view from a narrow industrial catwalk crossing the foreground below the core, its carved head towering over the waist high metal railing. Inside the glowing core a turquoise crystal larger than the metal railing spins within engraved brass rings and casts a turquoise glow outward across the metal railing and the rough grey stone, while amber lighting from the factory assembly line catches the edges of heavy cables behind its back.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216251602,
+      "fine_seed": 1216281602,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216251602,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216281602,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "사용 철회",
+      "reason": "12/16 작가가 V04d 확인 뒤 골렘을 외눈으로 정했다. 두 눈과 각진 얼굴이 2-5-2절과 어긋나므로 기존 통과를 취소한다.",
+      "first": {
+        "verdict": "pass",
+        "reason": "금이 간 석재와 황동 장식 사이로 청록색 가슴 코어가 빛나고 앞쪽 정비교의 난간과 격자 바닥까지 물들인다. 양어깨가 화면 양 끝을 넘고 상체가 난간 위 화면 대부분을 채워 공장 설비보다 큰 골렘의 규모가 분명하다. 머리 윗면이 보이고 턱을 당긴 자세여서 고개를 숙인 인상은 있으나 시선이 코어를 향하는지는 분명하지 않다."
+      },
+      "second": {
+        "verdict": "pass",
+        "reason": "호박색 공장 조명 속에 청록색 가슴 결정이 켜져 난간과 정비교 바닥까지 밝힌다. 갈라진 석재 어깨가 화면 양끝에 닿고 머리부터 가슴 아래까지 화면 높이의 약 70%를 채운다. 머리 높이는 앞쪽 난간 높이의 약 세 배이고 결정도 난간 높이보다 크다. 각진 정수리가 넓게 드러나고 턱이 가슴 쪽으로 내려가 있어 코어 위로 고개를 숙인 자세가 읽힌다. 양손은 화면 밖이다."
+      },
+      "sha256": "b12bc1a24cddc4f4ce54903ca4c84561fdac31ce472c582bffd525b0dd66a6dd",
+      "api_sha256": "e68c974a16208a9b8d77a6d7f7dd4bd2c74ed7635af70913998cde647be3edec",
+      "prompt_id": "42fc3477-3957-43dc-8aaf-23b3773915db"
+    },
+    {
+      "slot": "B04d",
+      "prior": "B04c",
+      "batch": "Z",
+      "category": "무대",
+      "label_ko": "CAD 공방 · 공방 위로 펼쳐진 연산진",
+      "concept_ko": "팔찌형 CAD에서 펼쳐진 대형 청색 연산진이 정면을 가득 채운다. 아래 작업대의 팔찌보다 크고 위에 떠 있다.",
+      "notes_ko": "B04c에서 두 단계 시드 고정. 공중 투영은 됐지만 가로로 누워 팔찌와 같은 폭이 됐다. 피사체의 우선순위를 바꿔 정면을 채우는 연산진을 앞에, 기준이 되는 팔찌는 작업대 아래쪽에 둔다.",
+      "tags": "safe, no humans, floating magic circle, concentric rings, blue crystal, silver bracelet, projecting a hologram, front view, wide angle, workshop, dark background, blue glow, warm lighting, depth of field",
+      "sentence": "A floating magic circle of brilliant blue concentric rings faces the camera like a vertical wheel of light in a precision workshop, its outer arcs cut off by both edges of the frame and its intricate patterns filling the upper two thirds of the image in front view, far wider than the silver bracelet on the bench below. The blue crystal at the front edge of the silver bracelet is projecting a hologram upward into the center of the circle, its blue glow spilling across the rose gold inlay on the bracelet and the dark velvet pad, while warm lighting from a brass desk lamp catches a magnifying lens and the copper coils along the polished walnut bench.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750202,
+      "fine_seed": 1216780202,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750202,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780202,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "작가가 사용을 금지한 그림이다. 기준작은 강한 색광이 인물의 손짓과 시선, 주변 거리의 관계를 드러낸다. 이 그림은 푸른빛과 금빛이 완성된 보석 팔찌와 정면의 동심원에 집중된다. 작업대는 한 귀퉁이만 남고 주위 도구도 흐려져, 남매가 어떤 장비를 어디서 분해하고 조정하는지 읽을 단서가 없다. 주문부터 팔찌와 마법진을 크게 잡아 공방의 쓰임이 장신구 전시에 가려졌다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "작가가 사용을 금지한 그림이다. 기준작은 강한 색광이 인물의 손짓과 시선, 주변 거리의 관계를 드러낸다. 이 그림은 푸른빛과 금빛이 완성된 보석 팔찌와 정면의 동심원에 집중된다. 작업대는 한 귀퉁이만 남고 주위 도구도 흐려져, 남매가 어떤 장비를 어디서 분해하고 조정하는지 읽을 단서가 없다. 주문부터 팔찌와 마법진을 크게 잡아 공방의 쓰임이 장신구 전시에 가려졌다."
+      },
+      "second": {
+        "verdict": "reject",
+        "reason": "작가 반려로 사용 금지. 푸른 연산진과 금빛 조명의 대비는 선명하다. 기준작에서는 인물의 시선과 손짓이 먼저 보이고 주변 광원이 인물과 장비를 강조한다. 이 그림은 화면 중앙을 연산진과 보석 박힌 금속 고리가 차지하고 작업대는 받침처럼 보인다. 주문부터 인물을 제외해 남매의 협업이 사라졌고, 분해한 장비나 공구를 맞물려 조정·수리하는 모습도 없다. 장신구 전시로 읽혀 의뢰 04의 공방 장면을 전달하지 못한다."
+      },
+      "sha256": "4177c4a1d3821c7a2c1562f5a264f80b0bf873e3cc0c8ffb08becca03edf56f4",
+      "api_sha256": "4dbcedf2ebce866f0b8560af42a436741f70644c00b8148b7a839a6ad2e67f0c",
+      "prompt_id": "f9386791-c382-4332-b880-d6d4e4de6c26"
+    },
+    {
+      "slot": "B25d",
+      "prior": "B25c",
+      "batch": "Z",
+      "category": "무대",
+      "label_ko": "꺼진 기지국 · 침묵한 산악 중계소",
+      "concept_ko": "산악 중계소의 전원이 끊겼다. 꼭대기는 검은 접시 하나로 끝나고 탑 전체에 점등이 없어야 한다. 아래 정비 거점이 보인다.",
+      "notes_ko": "B25c에서 두 단계 시드 고정. 꼭대기 가는 송신탑마다 불빛이 생겼다. 접시 자체가 최상단이 되게 바꾸고, 아래로 짧게 이어지는 지지대와 정비동만 남겨 초점을 모은다.",
+      "tags": "safe, no humans, scenery, satellite dish, black silhouette, dark metal, hanging cables, low angle, wide angle, mountain valley, maintenance depot, storm clouds, backlighting, sunbeams, mist",
+      "sentence": "An enormous satellite dish of dull dark metal stands against a brilliant golden sky atop a solid cylindrical support high above a silver maintenance depot in a mountain valley, the dish and its support forming one completely black silhouette with an uninterrupted curved upper rim across the clouds, seen from a low angle beside a parked yellow service truck. Sunbeams break through storm clouds behind the silent satellite dish, golden backlighting outlining the hanging cables and the silver roof of the maintenance depot as blue mist drifts between the mountains.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750206,
+      "fine_seed": 1216780206,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750206,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780206,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "통과",
+      "reason": "푸른 산 사이로 먹구름을 뚫은 금빛 햇살이 접시 외벽에 길게 반사되고 철탑은 어둡게 남는다. 상단 돌출부 끝은 확대해도 어둡다. 중단 난간 안쪽에 작은 흰 점이 한 곳 있으나 구조물 틈으로 비친 역광과 같은 색이며 탑의 독립된 점등으로 뚜렷하게 읽히지 않는다. 바로 아래에 금속 지붕 정비동과 열린 차고, 노란 차량이 보인다. 정비동 입구에는 별도 조명과 작은 가짜 간판이 있다.",
+      "first": {
+        "verdict": "pass",
+        "reason": "푸른 산 사이로 먹구름을 뚫은 금빛 햇살이 접시 외벽에 길게 반사되고 철탑은 어둡게 남는다. 상단 돌출부 끝은 확대해도 어둡다. 중단 난간 안쪽에 작은 흰 점이 한 곳 있으나 구조물 틈으로 비친 역광과 같은 색이며 탑의 독립된 점등으로 뚜렷하게 읽히지 않는다. 바로 아래에 금속 지붕 정비동과 열린 차고, 노란 차량이 보인다. 정비동 입구에는 별도 조명과 작은 가짜 간판이 있다."
+      },
+      "second": {
+        "verdict": "pass",
+        "reason": "먹구름 사이 금빛 해를 등진 대형 접시와 어두운 철탑이 산악 정비동 위로 크게 솟는다. 상단을 4배 확대해 보니 가는 지지봉 끝은 검고 점등된 표지등이 없다. 접시의 금빛 띠와 중간 난간 안쪽의 작은 밝은 틈은 같은 방향의 역광으로 읽힌다. 아래 정비동의 열린 출입구와 노란 작업차가 뚜렷하다. 출입구 조명과 차의 주황색 등은 탑과 구별된다. 접시 위 지지봉과 아래 작은 보조 접시가 남고 간판 글자는 작다. 인물과 손은 없다."
+      },
+      "sha256": "16969eb13da3c0d3235230c835528a95d6a85fca8e369d7e6e051fbda1350128",
+      "api_sha256": "3e06206d3dfe01374c85b70890695832fb5b1a3136257bb91674f76e24ec2e7b",
+      "prompt_id": "d46c4e02-c9f3-4b35-bae6-02150235b447"
+    },
+    {
+      "slot": "B04e",
+      "prior": "B04d",
+      "batch": "B",
+      "category": "무대",
+      "label_ko": "CAD 공방 · 조정 중 손님을 보는 미유키",
+      "concept_ko": "손님 눈높이에서 미유키가 조정값을 보여 주며 눈을 들어 정중한 미소로 답을 기다리는 순간.",
+      "notes_ko": "B04d에서 두 단계 시드 고정. B04d는 소품을 크게 잡아 손님을 맞는 사람이 보이지 않았다. 구도의 중심을 미유키의 눈맞춤과 두 손으로 옮겼다. 왼손은 네모난 모듈 밑을 받쳐 표시창을 손님에게 기울이고 오른손은 표시창 옆 접점에 펜 끝을 댄다. 작업대와 기계는 화면 끝에만 남긴다.",
+      "tags": "safe, 1girl, adult, solo, mature female, waist-length straight black hair, ice blue eyes, snowflake hair ornament, white and blue high-collared officer jacket, blue pencil skirt, leaning forward, looking at viewer, slight smile, small calibration pen, rectangular electronic module, cowboy shot, eye level, modern magitech workshop, cyan rim light",
+      "sentence": "An adult woman in her early twenties with waist-length straight black hair, a snowflake hair ornament and finely defined cheekbones leans forward at the customer's eye level in a modern magitech workshop and lifts her ice blue eyes to meet yours with a small, polite smile as her left hand cradles a palm-sized rectangular electronic module at waist height with its display tilted toward you and her right hand holds the tip of a small calibration pen against a contact beside the display. A warm task light catches her eyes and the blue piping of her white and blue high-collared officer jacket, a thin cyan line glows beneath the smoked glass of the brushed aluminum module, and a cyan rim light behind her traces her hair against the softly blurred machines at the far edge of the frame, with just a corner of the workbench at lower left.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "seed": 1216750202,
+      "fine_seed": 1216780202,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750202,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780202,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "통과",
+      "reason": "눈꽃 머리핀과 흑발에 푸른 눈, 정중한 미소가 선명하다. 몸을 기울여 손님을 똑바로 보고 표시창을 앞으로 내밀면서 펜 끝으로 화면 가장자리를 짚는다. 첫 참고의 장비 조작과 둘째 참고의 눈맞춤이 함께 읽히며, 청록색 모니터와 소매의 빛이 시선을 얼굴과 양손에 모은다. 모듈이 손바닥보다 크고 정확한 조정값과 접점은 식별하기 어렵다. 허리까지 내려오는 생머리도 이 구도에서는 확인되지 않는다. 왼손 일부는 장비에 가렸고 가슴 명찰에 작은 가짜 글자가 있다.",
+      "first": {
+        "verdict": "pass",
+        "reason": "눈꽃 머리핀과 흑발에 푸른 눈, 정중한 미소가 선명하다. 몸을 기울여 손님을 똑바로 보고 표시창을 앞으로 내밀면서 펜 끝으로 화면 가장자리를 짚는다. 첫 참고의 장비 조작과 둘째 참고의 눈맞춤이 함께 읽히며, 청록색 모니터와 소매의 빛이 시선을 얼굴과 양손에 모은다. 모듈이 손바닥보다 크고 정확한 조정값과 접점은 식별하기 어렵다. 허리까지 내려오는 생머리도 이 구도에서는 확인되지 않는다. 왼손 일부는 장비에 가렸고 가슴 명찰에 작은 가짜 글자가 있다."
+      },
+      "second": {
+        "verdict": "pass",
+        "reason": "검은 머리와 눈꽃 장식, 맑은 푸른 눈의 성인 미유키가 몸을 숙여 손님과 눈을 맞추고 미소 짓는다. 양옆의 계측 장비와 청록색 빛이 얼굴과 손을 강조한다. 손님 쪽으로 직사각형 기기의 표시창을 기울여 펜으로 왼쪽 가장자리를 짚어 보이며 답을 기다리는 모습이 읽힌다. 기기가 주문보다 커졌고 화면에는 눈금이 주로 보인다. 확대하면 펜을 쥔 오른손은 엄지와 네 손가락이 구분된다. 받치는 왼손은 엄지와 아래쪽 세 손끝이 보이고 나머지는 기기에 가려져 전체 수를 확인할 수 없다. 가슴 명찰의 가짜 글자와 계기 표기는 작다."
+      },
+      "sha256": "232c60ae80d07523f0c4f311d66a3e7676967174314ea8fc202433f721204b25",
+      "api_sha256": "d7579aa197e4a453e54fa87884d97c4e553909fd3d6d2ce4da4b5d15ec4210f0",
+      "prompt_id": "14217b41-1bee-49f4-8253-425a0ca67316"
+    },
+    {
+      "slot": "V04e",
+      "prior": "V04d",
+      "batch": "B",
+      "category": "빌런·인공 위협",
+      "label_ko": "마공학 골렘 · 정비교 너머로 숙인 외눈",
+      "concept_ko": "공장 정비교보다 훨씬 큰 산업용 마공학 골렘의 상체가 절반 이상을 채운다. 둥근 머리 가로 홈의 외눈과 가슴으로 이어지는 굵은 주름관, 비대칭 어깨를 본다. 돌과 황동, 청록색 가슴 핵을 유지한다.",
+      "notes_ko": "V04d에서 두 단계 시드 고정. V04d에서 사람처럼 두 눈이 박힌 얼굴이 나왔다. 작가가 정한 2-5-2 외눈 기체 형태로 교체한다. 시드·정비교·가슴 핵과 본체 재질 유지. 외눈을 부르는 단수만 쓴다.",
+      "tags": "safe, no humans, solo, monoeye, robot, domed head, black horizontal visor, single round cyan eye, thick ribbed hoses, spiked shoulder, asymmetrical shoulders, weathered stone, brass joints, glowing core, leaning forward, upper body, low angle, close-up, factory, industrial catwalk, metal railing, turquoise glow, amber lighting",
+      "sentence": "A massive industrial robot sculpted from grey weathered stone leans forward over an industrial catwalk, its domed head crossed by a black horizontal visor holding a single round cyan eye, thick ribbed hoses descending from the lower face into the chest and its upper body filling three quarters of the frame with its head much taller than the waist high metal railing in front of its torso. A turquoise glow radiates outward from the crystal core inside engraved brass rings in its chest and spills across the railing, while amber lighting in the factory reveals a spiked shoulder on one side, a round shield on the opposite shoulder and the brass joints between blocks of weathered stone.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216251602,
+      "fine_seed": 1216281602,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216251602,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216281602,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "통과",
+      "reason": "둥근 투구를 가로지르는 검은 홈 아래쪽에 청록색 외눈 하나가 반쯤 드러난다. 하관 양옆의 굵은 주름관이 넓은 흉부로 내려가고, 화면 왼쪽 어깨에는 가시가, 오른쪽에는 둥근 덮개가 있다. 정비교 너머로 상체를 숙인 자세와 난간에 비치는 가슴 핵의 빛이 선명하다. 황동색 핵 테두리는 보이나 외장은 거친 석재보다 긁힌 금속에 가깝다.",
+      "first": {
+        "verdict": "pass",
+        "reason": "둥근 투구를 가로지르는 검은 홈 아래쪽에 청록색 외눈 하나가 반쯤 드러난다. 하관 양옆의 굵은 주름관이 넓은 흉부로 내려가고, 화면 왼쪽 어깨에는 가시가, 오른쪽에는 둥근 덮개가 있다. 정비교 너머로 상체를 숙인 자세와 난간에 비치는 가슴 핵의 빛이 선명하다. 황동색 핵 테두리는 보이나 외장은 거친 석재보다 긁힌 금속에 가깝다."
+      },
+      "second": {
+        "verdict": "pass",
+        "reason": "공장 주황빛과 대비되는 청록색 가슴 핵이 황동 테 안에서 빛나고 앞쪽 난간에 반사된다. 둥근 머리부터 가슴 아래까지 화면 높이의 약 58%를 채우고 통이 굵은 몸통과 양어깨가 좌우 끝까지 펼쳐진다. 머리 높이는 앞 난간의 약 1.5배다. 숙인 투구의 검은 가로 홈 중앙에 청록색 외눈 하나가 보이고 윗부분은 투구에 가려졌다. 입 주변과 가슴으로 굵은 주름관이 이어지며 화면 왼쪽은 가시 견갑, 오른쪽은 둥근 어깨 덮개로 구별된다. 오른쪽 방패 가장자리는 화면 밖으로 잘렸다. 양손은 보이지 않는다."
+      },
+      "sha256": "031443910c575c6a2611db0bfe755cd49d722039826086424fc67ce3c781ff1a",
+      "api_sha256": "38c454b21ff8b25749182cccefb07b4562394efef0d02f927e2b3f49c38af6a3",
+      "prompt_id": "0318c9e5-85da-4340-b008-cbc8087b02d8"
+    }
+  ],
+  "guide_sha256_by_batch": {
+    "G": "8bd08aa0766b9e3eb9df46a8bf8ac358f92052d1091fd5cdcededf231aef1e6b",
+    "Z": "8aeb178de23c3aaa69059f9944dcbd4131b1f1f88dd7916f0f0117aad26c99f6",
+    "B": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197"
+  }
+}

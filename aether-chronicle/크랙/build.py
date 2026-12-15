@@ -79,10 +79,11 @@ for s in sets:
               (f'{tag} · 플레이 가이드', f'{k}_플레이가이드.txt', s['guide'])]
     files += [(f'{tag} · 추천 답변 {i}', f'{k}_추천답변{i}.txt', a) for i, a in enumerate(s['answers'], 1)]
     if ORBIS:
-        for text in [s['start'], s['prologue']]:
-            if any(v not in text for v in ('3구간', '90', '60', '120', '08시 10분', '첫차')):
-                err.append('첫 의뢰·시각·첫차 확인 필요')
-        if s['prologue'].count('▸') != 3: err.append('로비 행동 제안은 세 줄')
+        if any(v not in s['start'] for v in ('3구간', '90', '60', '120', '08시 10분', '첫차')):
+            err.append('시작 상황에서 첫 의뢰·시각·첫차 확인 필요')
+        opening = s['prologue'].strip().splitlines()
+        if not opening or '08시 10분' not in opening[0] or not any(line.startswith('**') and '**|' in line for line in opening):
+            err.append('로비 시각과 첫 대화 확인 필요')
         front = '\n'.join([s['prologue'], s['guide'], *s['answers']])
         if any(x in front for x in ('아이젠', '낙검', '완전최면', '배후', '황금의 자리')):
             err.append('첫 화면에 비공개 정보')

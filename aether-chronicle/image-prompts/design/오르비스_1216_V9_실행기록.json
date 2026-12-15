@@ -1,0 +1,1427 @@
+{
+  "project": "에테르 크로니클 오르비스",
+  "status": "생성·검수 기록, 작가 선정 전",
+  "model": "DeltaMix 3.8B V9.safetensors",
+  "local_model_sha256": "506485DEE51B54F103491C05B273BBACDEC759285E132DE62B0FDFCDC6A50CD2",
+  "source_plan": "designs_오르비스_1216.json",
+  "source_plan_sha256": "4ebd4094034f8048d9c06d771025ab0f6a0fb01c8700daabc086e4854b193d35",
+  "comment": "기존 설계는 보존. 설계에 남은 J는 미접수. 실제 사용 목록은 여기서 review가 통과인 행만. V05a는 사용 철회. N은 동일 시드로 그린 다이어울프 비교, O는 무대, Y는 무인 갑주와 골렘의 새 구도.",
+  "designs": [
+    {
+      "slot": "B09a",
+      "batch": "P",
+      "category": "무대",
+      "label_ko": "의뢰국 · 아침 접수 창구",
+      "concept_ko": "수도 환승역 곁 의뢰국. 접수대의 등록증 발급기와 유리문 밖의 첫차가 보인다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, reception desk, ticket, glass doors, sunlight, close-up, no humans, scenery, indoors, lobby, morning, computer monitor, printer, bus, modern architecture, polished floor, plants, warm colors, depth of field",
+      "sentence": "A first person view at the softly worn brass edge of an ivory civic reception counter on a sunny morning. A little cream ticket printer with a blue glass ring feeds a single blank ivory ticket towards us, beside a slanted turquoise glass terminal. Beyond the wide glass doors an orange commuter bus is parked at the curb under a sweeping white station roof, long warm shadows stripe the terrazzo floor.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000101,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000101,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "반려",
+      "sha256": "59dc3ed149977206b7c1453271460f0f2835287b53fa7d3e4aebbbf84a82b29f",
+      "prompt_id": "8d24e5aa-de0a-4cdc-8ebe-ff594e482f35",
+      "reason": "등록증을 내미는 발급기와 유리문 밖 주황색 첫차는 선명하지만 출입구 위 청록색 안내판에 뜻을 알 수 없는 영문 세 묶음이 화면 너비의 3분의 1 이상에 걸쳐 또렷이 보인다."
+    },
+    {
+      "slot": "B09b",
+      "batch": "P",
+      "category": "무대",
+      "label_ko": "의뢰국 · 환승역 쪽에서 본 홀",
+      "concept_ko": "오래된 황금빛 석재 아치 안쪽에 청록빛 접수 단말과 공중 노선도가 떠 있는 현대식 로비.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, lobby, reception desk, arch, morning light, wide shot, no humans, scenery, indoors, hologram, glass ceiling, floating screen, pillars, potted plant, sunbeam, reflection, futuristic, perspective",
+      "sentence": "A grand public employment hall inside a sunlit modern transit hub. Two honey limestone arches frame a sweeping reception desk of white enamel and brass, with translucent cyan route diagrams made of concentric circles and dots hovering above it. Through the soaring skylight a silver commuter train crosses a distant elevated guideway. Bright bands of morning sun cross the dark green terrazzo floor.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000102,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000102,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "통과",
+      "sha256": "8f06e1ec666807690462b663031f3b33ccae3bc56ef3dcc96ee37e58c8a4997e",
+      "prompt_id": "5e6c8f81-75c3-4562-a787-a8d4fc136175",
+      "reason": "석재 아치가 세 개로 늘고 전동차 앞쪽의 선로가 희미하지만 금장 접수대 위 청록색 공중 노선도와 유리 천장 아래 고가 열차가 한눈에 들어온다."
+    },
+    {
+      "slot": "M02a",
+      "batch": "P",
+      "category": "몬스터",
+      "label_ko": "다이어울프 · 빗방울이 떠 있는 등",
+      "concept_ko": "회랑에서 마주친 송아지 크기의 늑대. 등털에서 조금 떨어져 물방울이 푸른 곡선을 이룬다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, wolf, wet fur, water droplets, blue light, low angle, no humans, animal focus, solo, rain, black fur, yellow eyes, four legs, highway, guard rail, dusk, depth of field, side view",
+      "sentence": "A single enormous charcoal grey wolf stands sideways on a rain soaked modern highway beside a steel guardrail as high as its shoulder. Its head turns towards the viewer with alert amber eyes and a closed muzzle. A narrow crescent of floating glassy raindrops glitters cyan a handbreadth above the wet hackles, suspended in midair. Fading orange road lights dissolve into the downpour.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000201,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000201,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "통과",
+      "sha256": "cc71ca571e252e0a4c191b2119c029213927e4ee42536c640c5ef8bd9442ceea",
+      "prompt_id": "8b8d1891-0165-4844-b118-e0583fb55adb",
+      "reason": "등 위에 떠 있는 물방울의 곡선은 털에 붙은 옅은 푸른 빛으로 줄었지만 젖은 도로의 가드레일을 훌쩍 넘는 체구와 정면을 노려보는 금색 눈이 선명하다."
+    },
+    {
+      "slot": "M02b",
+      "batch": "P",
+      "category": "몬스터",
+      "label_ko": "다이어울프 · 회랑의 추격자",
+      "concept_ko": "우두머리와 뒤따르는 늑대들. 대형 버스 바퀴와 푸른 빗물이 크기와 속도를 드러낸다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, wolf pack, running, splashing, glowing headlights, low angle, no humans, animal focus, wolves, blue aura, rain, road, bus, motion blur, wet fur, night, reflection",
+      "sentence": "A large steel grey wolf races through shallow water alongside an amber city bus on an elevated expressway at night, its entire silhouette visible against the illuminated bus windows. Its back rises above the top of a bus wheel. Two smaller wolves follow in the far lane. Electric blue droplets hover in shimmering arcs just above their dark fur while amber headlights streak through the rain.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000202,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000202,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "반려",
+      "sha256": "75dd8409ec1cf1e8b0c136b5d4df13706044c9d7d19c30b1a3028f97182739c6",
+      "prompt_id": "998e8f5f-ff51-4a07-81ed-27a0055ee476",
+      "reason": "세 마리의 추격 자세와 버스 바퀴에 견준 크기는 읽히고 푸른 빗방울은 뒤쪽 두 마리의 번개로 바뀌었으나 좌상단 버스 행선판에 깨진 한자 모양이 크고 밝게 박혀 있다."
+    },
+    {
+      "slot": "V01a",
+      "batch": "P",
+      "category": "빌런·인공 위협",
+      "label_ko": "갑주 강도단 두목 · 유은갑을 입은 남자",
+      "concept_ko": "하층 골목에서 마주친 성인 남자. 목까지 흐르는 액체 은빛 갑주와 잘라낸 소속장 자리가 보인다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, 1boy, silver armor, liquid metal, neon lights, close-up, upper body, solo, mature male, muscular male, short hair, slicked back, dark skin, black hair, scar on eyebrow, amber eyes, smirk, black bodysuit, looking at viewer, alley, rain, night, reflections",
+      "sentence": "A formidable adult man in his thirties with swept back black hair, brown skin and a nick in his left eyebrow turns in a narrow service alley. A skin of liquid silver flows over the black pressure suit from collarbone to shoulders like mirrored mercury, rippling around a bare rectangular patch where the insignia was removed. A red laundromat light slides across the curved silver surface, his amber eyes fixed on the viewer in a crooked half smile.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000301,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000301,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "통과",
+      "sha256": "40f56c2e930364b5fb2568914d36a018e6a233fcde639b7ff724438e9eb24b34",
+      "prompt_id": "6a311871-7464-460c-863b-5de23c31ba50",
+      "reason": "흉터가 반대편에 나고 은갑이 얼굴까지 올라온 분할 장갑으로 굳어 소속장 자국은 희미하지만 비 내리는 네온 골목에서 금빛 눈과 비웃는 입매가 두목의 위압감을 살린다."
+    },
+    {
+      "slot": "V01b",
+      "batch": "P",
+      "category": "빌런·인공 위협",
+      "label_ko": "갑주 강도단 두목 · 바빌론 독 하역장",
+      "concept_ko": "야간 하역장에 선 은빛 두목. 부두 설비와 비교해 사람 크기의 매끈한 유은갑임이 보여야 한다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, 1boy, armored boots, power armor, backlighting, full body, solo, mature male, tall, silver armor, liquid metal, short black hair, dark skin, standing, smirk, harbor, shipping container, crane, sunset, puddle, low angle",
+      "sentence": "An imposing dark skinned adult crime boss with short black hair stands on the wet pier beside a standard steel freight container at sunset. His human sized fitted suit is a continuous flowing mirror of liquid silver from shoulders to boots, broken by a deep black flexible undersuit at the joints. A narrow stripe of orange sky runs down his chest while distant gantry cranes frame the gold light over the cargo docks.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000302,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000302,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "반려",
+      "sha256": "1af66c33d51bb96575b01fea1126033f2acc7aaefecb0204ece8b139d4b8b3f2",
+      "prompt_id": "3b493ca5-49c2-4a57-bfb3-6ee94e767339",
+      "reason": "얼굴을 세 배로 확대하니 아랫입술 양쪽과 턱, 인중에 짧은 수염 자국이 보인다. 유은갑도 액체금속보다 분리된 은색 판으로 읽힌다."
+    },
+    {
+      "slot": "B03a",
+      "batch": "Q",
+      "category": "무대",
+      "label_ko": "밥집 · 첫차 손님 몫",
+      "concept_ko": "카운터에 놓인 뜨끈한 국과 의자 하나. 창 너머로 따뜻한 아침빛과 환승역이 보인다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, bowl of soup, steam, empty chair, sunlight, close-up, scenery, no humans, restaurant, diner, breakfast, rice bowl, wooden counter, window, bus stop, industrial design, brass, warm lighting, depth of field",
+      "sentence": "A breakfast counter in a small working class restaurant opposite a modern transit station. Steam rises from a bowl of clear golden broth with scallions beside rice on a scratched wooden counter. A low vacant teal vinyl stool and an amber glass payment disk are in the foreground. Through a broad window the rounded silhouette of an orange bus passes through soft morning sun.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000401,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000401,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "통과",
+      "sha256": "481db79ada5e1edbbee07ce9ccb207e9378de770db86576951f605811957bd5e",
+      "prompt_id": "86e02cc4-b637-4f2a-9f15-b3f180ca13c8",
+      "reason": "의자가 셋으로 늘고 창가에 작은 가짜 메뉴 문구가 남았지만 김 나는 국과 흰밥 너머 주황색 버스에 아침 역광이 번져 첫차 손님을 기다리는 밥집으로 보인다."
+    },
+    {
+      "slot": "B03b",
+      "batch": "Q",
+      "category": "무대",
+      "label_ko": "밥집 · 퇴근 뒤의 단골 식당",
+      "concept_ko": "비 오는 저녁, 한쪽 벽의 구인 쪽지와 오래된 목재 카운터, 청록색 결제 단말이 남은 동네 밥집.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, restaurant, bar stools, countertop, neon lights, wide shot, no humans, scenery, indoors, open kitchen, pots, steam, wood, amber lighting, rain, window, bulletin board, cozy, perspective",
+      "sentence": "A lively but empty neighborhood canteen before the late shift arrives, looking down a long curved wooden dining counter lined with worn orange stools. Warm copper stockpots steam behind a row of tiny teal glass ordering terminals. A small corkboard of overlapping cream paper slips hangs by a rain soaked door. Across the street a white elevated railway glows through mist.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000402,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000402,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "통과",
+      "sha256": "07d8c084ddb075fcd794512b8a08395d648cdb39364b8291bb55edafda5852fc",
+      "prompt_id": "0e347a10-add5-46df-9613-1545f8ca2449",
+      "reason": "고가철도가 문턱 바로 앞까지 붙고 청록 단말은 왼쪽으로 물러났지만 비에 젖은 출입구와 구인 쪽지 옆으로 김 오르는 냄비와 따뜻한 나무 카운터가 이어진다."
+    },
+    {
+      "slot": "B05a",
+      "batch": "Q",
+      "category": "무대",
+      "label_ko": "구호소 · 커튼 사이 접수대",
+      "concept_ko": "낡은 시립 구호소. 보통 병상과 에테르 진료 장치가 한곳에 있다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, hospital, privacy curtain, hospital bed, sunlight, wide shot, no humans, scenery, indoors, medical equipment, reception desk, glass, hologram, green curtain, window, morning, teal, white walls, perspective",
+      "sentence": "An airy volunteer medical clinic squeezed into a city station annex, seen from its small intake desk. Faded mint curtains divide a row of narrow beds with clean white sheets and folded towels. A floating amber circular diagnostic display hovers beside an ordinary bedside monitor. Morning light spills through high windows onto worn terrazzo and a cardboard box of neatly packed bandages.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000501,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000501,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "통과",
+      "sha256": "c576cf917d419fa151956b242f953955432bba14489d6bfbbcfe25843c39f2b4",
+      "prompt_id": "bfd44eed-eb21-4d37-8eeb-5ebb99c46257",
+      "reason": "호박색 원형 표시는 벽으로 옮겨가고 공중 진료창은 청록색 사각형으로 바뀌었지만 낡은 벽과 보통 병상 곁에 에테르 장치가 또렷이 떠 있다."
+    },
+    {
+      "slot": "B05b",
+      "batch": "Q",
+      "category": "무대",
+      "label_ko": "구호소 · 익명 접수 창구",
+      "concept_ko": "진료비가 없어도 받는 임시 접수대. 붕대와 유리 진료 단말 너머로 침상이 보인다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, medical supplies, bandages, glass panel, sunbeam, pov, no humans, scenery, hospital, indoors, desk, medical equipment, hologram, curtain, cot, morning, depth of field, close-up",
+      "sentence": "A first person view from a crowded clinic intake counter. A neatly rolled white bandage and a single unprinted green admission wristband lie on a scuffed ivory tray under a floating blue glass reader. A faint glowing gold ring of tiny arcane markings lights the inside of the reader. Rows of narrow cots recede into the sunlit makeshift ward through parted green curtains.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000502,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000502,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "반려",
+      "sha256": "031d40277cb4c573e05fd94540135a61de06141948e9917036aeb9b705ee37f6",
+      "prompt_id": "94f48f0e-a6eb-42c8-b3f0-7c01d7786731",
+      "reason": "녹색 띠가 붕대에 감기고 금색 고리가 든 단말이 탁상형으로 바뀌었으며 오른쪽 아래에 추가된 손은 확대하면 엄지 외에 굽은 손가락이 다섯이라 총 여섯 개다."
+    },
+    {
+      "slot": "B17a",
+      "batch": "Q",
+      "category": "무대",
+      "label_ko": "부두에 댄 딜문호 · 부두에서 본 선체",
+      "concept_ko": "니네베 항 오후. 도색이 낡은 화물선과 현대식 부두의 크레인, 선적용 통로가 보인다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, cargo ship, mooring rope, crane, sunlight, low angle, harbor, no humans, scenery, ship, dock, containers, blue sky, ocean, industrial, afternoon, rust, cityscape, reflections",
+      "sentence": "Seen from the concrete quay at one in the afternoon, a single weathered navy blue coastal freighter is tied up by thick mooring lines. Chipped ochre paint and rust streaks trace the edge of its hull. A metal gangway leads to the rail below a row of turquoise glass deck lights. A high modern harbor city glimmers behind orange container cranes under billowing ivory clouds.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000601,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000601,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "통과",
+      "sha256": "38ae00ceac0b2eb72677f8764f540ff716768b25d4290c1d4056e776deb27a1d",
+      "prompt_id": "d9ecdca3-e314-40e0-881d-7dd1589ff9fe",
+      "reason": "선적 통로가 보이지 않고 청록 유리등은 부두로 내려왔지만 녹슨 짙은 남색 선체와 굵은 밧줄 뒤로 크레인과 고층 항구 도시가 선명하다."
+    },
+    {
+      "slot": "B17b",
+      "batch": "Q",
+      "category": "무대",
+      "label_ko": "부두에 댄 딜문호 · 마지막 상자",
+      "concept_ko": "선적 직전의 부두. 봉인한 소형 상자와 배로 이어지는 통로를 같은 시선에 둔다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, wooden crate, luggage cart, gangway, backlighting, pov, no humans, scenery, cargo ship, harbor, dock, ocean, industrial, crane, sunny, blue sky, perspective, depth of field, wide shot",
+      "sentence": "A first person view from the sunny concrete dock towards a single weathered blue cargo ship still tied to the quay. A small sealed rectangular freight case with brass corner protectors and one turquoise glass latch sits alone on an orange flatbed trolley in the foreground. A sloping gangway leads up to the white rail of the ship. Beyond the loading cranes flashes the brilliant silver sea at midday.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000602,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000602,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "통과",
+      "sha256": "99ce0fb1f3dd06e6f3fba61fb6f79f945db5b248251cdc78f173678514279c64",
+      "prompt_id": "1854982a-dddc-4579-8664-a68693bd14a5",
+      "reason": "경사 통로는 빠졌으나 주황색 운반대 위 황동 모서리와 청록 걸쇠가 달린 상자에서 계류 중인 푸른 화물선까지 시선이 자연스럽게 이어진다."
+    },
+    {
+      "slot": "M01a",
+      "batch": "R",
+      "category": "몬스터",
+      "label_ko": "자이언트 보어 · 수확철 길손",
+      "concept_ko": "소만 한 멧돼지 한 마리. 빳빳한 등 가시마다 작은 에테르 방울이 맺힌다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, wild boar, bristles, spikes, sunlight, low angle, no humans, animal focus, solo, tusks, four legs, dark brown fur, dew, glowing blue, field, wheat, dirt road, morning mist, side view",
+      "sentence": "A stocky wild boar as large as a cow stands broadside beside a waist high metal roadside fence at dawn. Its heavy dark brown shoulders taper to a long blunt snout and two gently curving ivory tusks. Stiff glossy black spines rise out of the coarse ridge of bristles, each bearing a bead of luminous turquoise dew. Behind the amber harvest fields a distant elevated railway catches the first sun.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000701,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000701,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "통과",
+      "sha256": "fbcff77db4912d459d92a0174795f4dbbbaf378af94c8f2ff1d0a5cdcfd4dd92",
+      "prompt_id": "cbed92f0-9180-40eb-8267-dfb3be539951",
+      "reason": "이마에 작은 뿔 한 쌍이 더해지고 등 가시의 방울은 별 모양으로 빛나지만 울타리와 들판 너머 열차에 견준 멧돼지의 거대한 체구가 잘 드러난다."
+    },
+    {
+      "slot": "M01b",
+      "batch": "R",
+      "category": "몬스터",
+      "label_ko": "자이언트 보어 · 곡식이 쏟아진 길",
+      "concept_ko": "들 끝의 화물차 주변으로 내려온 멧돼지. 밝은 곡물과 짙은 털, 짐칸의 크기 대비.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, wild boar, snout, grain, backlighting, wide shot, no humans, animal focus, tusks, brown fur, bristles, glowing blue, wheat, truck, countryside, dust, sunset, road",
+      "sentence": "A gigantic muscular wild boar lowers its snout towards a thin trail of spilled golden grain beside the rear wheel of a parked delivery truck. Its shoulder rises above the tire, sharp black bristles tipped with sparkling blue droplets. Two smaller boars stand far back in the wheat stubble at the edge of a village. Long evening light glances off a white silver commuter viaduct on the horizon.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000702,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000702,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "반려",
+      "sha256": "754a2fa22a26e5c92f6bdd890afd99c8995b156e2de8cdd5d7c7c881cf5ce10e",
+      "prompt_id": "0f5cfd64-8aa9-4f0c-903b-d167307c3b0a",
+      "reason": "화면 오른쪽에 화물차 짐칸의 깨진 주황색 글자가 두 줄로 크게 보이고 앞면에도 불완전한 문구가 남아 보류한다."
+    },
+    {
+      "slot": "M03a",
+      "batch": "R",
+      "category": "몬스터",
+      "label_ko": "와이번 · 기지국에 내려앉은 비룡",
+      "concept_ko": "기지국 꼭대기에 둥지를 튼 와이번. 앞다리 대신 커다란 막날개가 달린 옆모습.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, wyvern, leathery wings, antenna tower, backlighting, low angle, no humans, dragon, monster, perched, two legs, long tail, scales, horns, flying debris, clouds, silhouette, sunset, glowing veins",
+      "sentence": "An enormous lean slate blue wyvern balances on two hind talons above the steel lattice crown of an unlit modern communications tower. Its forelimbs are two immense bat wings half spread into the wind, their translucent amber membranes threaded with delicate glowing veins. A single long tail hangs down past the circular microwave dishes. The dark profile of a narrow horned head cuts across towering sunset clouds.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000801,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000801,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "통과",
+      "sha256": "b077667d72597ef06202d075d254ba74a6b3036012972167ae15c897eb1d407a",
+      "prompt_id": "292499da-d55a-4a14-81bd-a4592851326a",
+      "reason": "몸통은 정면 쪽으로 돌아가고 날개를 활짝 펼쳤지만 꺼진 기지국을 딛는 두 뒷발과 앞다리를 대신한 호박색 막날개 두 장이 역광에 뚜렷하다."
+    },
+    {
+      "slot": "M03b",
+      "batch": "R",
+      "category": "몬스터",
+      "label_ko": "와이번 · 날개에 먼저 들어온 빛",
+      "concept_ko": "멎은 안테나 옆에서 접힌 날개막 안쪽 혈관만 켜진다. 탑의 표시등은 여전히 어둡다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, wyvern, folded wings, glowing veins, blue glow, close-up, no humans, monster, dragon, horn, narrow eyes, scales, orange eyes, dark sky, rain, antenna, industrial, side view, night",
+      "sentence": "A side portrait of a large storm grey wyvern crouched on the service platform of a dark steel radio mast. One sharply defined reptilian head with an amber eye rests against a folded wing. A fine network of cyan veins shines from inside the translucent wing membrane like backlit stained glass, casting blue reflections across rain slick scales. The unlit antenna panels behind it disappear into the night mist.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000802,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000802,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "통과",
+      "sha256": "099811a15e66dcfc3c39f00eeee32885da5bc412ca7d449cd7c28b6fb35cff3e",
+      "prompt_id": "fa7702b4-a0bb-4953-a1de-8a34ba09f98f",
+      "reason": "접힌 날개의 혈관과 함께 막 전체와 등비늘까지 푸르게 빛나지만 불 꺼진 안테나와 젖은 비늘 위 주황색 눈이 대비되어 비룡의 옆모습이 선명하다."
+    },
+    {
+      "slot": "V02a",
+      "batch": "R",
+      "category": "빌런·인공 위협",
+      "label_ko": "독의 사냥꾼 · 젖은 사진",
+      "concept_ko": "바빌론 독에서 종이사진으로 사람을 찾는 성인 현상금 사냥꾼. 물에 젖은 작업복과 구겨진 종이가 단서다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, 1girl, yellow raincoat, photograph, neon lights, close-up, solo, mature female, short hair, dark green hair, brown eyes, tan skin, scar on cheek, serious, looking down, high collar, gloves, harbor, rain, night, wet hair, depth of field",
+      "sentence": "A weathered adult woman bounty hunter in her mid thirties with a choppy dark green bob and a thin pale scar across one cheek studies the back of a small worn photograph. A high collared mustard waterproof coat is pulled over a charcoal work suit. A steel clip holds the photograph upright on a cargo crate in front of her. Behind her, amber bulbs strung along a rain soaked black market pier reflect in puddles.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000901,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000901,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "통과",
+      "sha256": "02dd60faa1354ad29d3108b3e383a58097469a5880691a32bb2c752cb7f81475",
+      "prompt_id": "1c66c14f-bb6f-4092-9502-b45de7323abd",
+      "reason": "사진은 뒷면 대신 비슷한 노란 외투를 입은 인물의 앞면이 보이지만 젖은 부두에서 뺨에 흉터가 있는 성인 여성이 낡은 사진을 살피는 시선이 또렷하다."
+    },
+    {
+      "slot": "V02b",
+      "batch": "R",
+      "category": "빌런·인공 위협",
+      "label_ko": "독의 사냥꾼 · 구호선 대기 줄 옆",
+      "concept_ko": "구호소 천막 사이에서 사람을 기다리는 성인 사냥꾼. 닳은 서류 가방과 종이 명단으로 장사하는 인물.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, 1boy, leather satchel, papers, backlighting, cowboy shot, solo, mature male, long hair, ponytail, gray hair, dark skin, brown eyes, sunglasses, trench coat, scarf, looking to the side, port, tents, sunset, profile",
+      "sentence": "An adult harbor bounty hunter with a silver grey ponytail and a sharply tailored brown oilskin coat watches the queue outside a canvas relief tent. Folded cream records protrude from the open flap of his battered brown document satchel, sealed with a single piece of red wax. His narrow smoked glasses catch the gold light coming through gaps between grey tents. A huge rust red ship hull fills the background.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts,",
+      "seed": 1216000902,
+      "fine_seed": null,
+      "size": [
+        1520,
+        1040
+      ],
+      "samplers": [
+        {
+          "seed": 1216000902,
+          "steps": 35,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      ],
+      "review": "반려",
+      "sha256": "3318a5d021f36341ec77c32e6a1caca02e125aa3ea6d4d09065d4dba16f05153",
+      "prompt_id": "898909f9-58e7-4d60-befb-899fd749170a",
+      "reason": "봉인 서류가 가방에서 탁자로 옮겨가고 천막 뒤 선박과 행렬이 옛 시대에 가까우며 은발 사냥꾼의 뺨에서 턱과 윗입술까지 설계에 없는 흰 수염이 뚜렷하다."
+    },
+    {
+      "slot": "V05a",
+      "batch": "U",
+      "category": "빌런·인공 위협",
+      "label_ko": "현장 휴머노이드 · 퇴원표를 몇 장 드릴까요",
+      "concept_ko": "밤의 진료소. 같은 퇴원표가 계속 나오는 중에도 웃는 접수원. 눈에 박힌 금빛 동심원과 목의 이음새, 반사광으로만 정체를 드러낸다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, 1girl, android, paper fluttering, neon lights, close-up, solo, adult, short hair, wavy hair, teal hair, streaked hair, platinum blonde highlights, asymmetrical bangs, swept hair, gold eyes, glowing eyes, concentric pupils, beauty mark under eye, long eyelashes, eyeliner, pink lips, parted lips, smile, ear cuff, gold earrings, chain, mechanical neck, black cables, gold trim, glossy white jacket, high collar, teal necktie, name tag, hospital, reception desk, looking at viewer, leaning forward, head tilt, dutch angle, low angle, rim lighting, magenta light, cyan glow, night, bokeh, high contrast, intricate details",
+      "sentence": "An adult female android with tousled petrol blue waves streaked with silver leans over the night clinic counter, smiling straight at the viewer as a stream of identical white discharge slips curls up past her cheek. Fine luminous gold circles turn inside her irises and a slender gold chain loops from her ear cuff to the white porcelain joint beneath her jaw, while hot pink reflections from the pharmacy sign glide over the lacquered shoulders of her fitted white uniform and a cold turquoise cross burns out of focus behind her.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, cleavage,",
+      "seed": 1216051701,
+      "fine_seed": 1216081701,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216051701,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216081701,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "사용 철회",
+      "sha256": "cacc3b55c4b99095c258692f196906ff75f4d2ba482e13cb2324aadbc4791c0c",
+      "prompt_id": "60ad0d92-895c-45fb-9b85-564c9c7b38b4",
+      "reason": "이마와 뺨의 불투명한 흰 액체가 성적 연출처럼 보이고 접수대의 반복 발권도 빠졌다. 작가 지적 후 원본과 긍정·부정문 재확인. 사용 제외."
+    },
+    {
+      "slot": "V01c",
+      "batch": "X",
+      "category": "빌런·인공 위협",
+      "label_ko": "갑주 강도단 두목 · 흐르는 장군의 은",
+      "concept_ko": "장군에게 훔친 유은갑이 빗물처럼 목을 거슬러 오른다. 사라진 계급장의 빈자리와 여유롭게 돌아보는 성인 두목의 시선.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, 1girl, liquid metal, looking back, neon lights, portrait, solo, mature female, dark skin, long hair, windblown hair, black hair, silver streak, hair over one eye, braided hair, amber eyes, glowing eyes, piercing gaze, sharp eyeliner, glossy lips, smirk, multiple ear piercings, gold ear cuff, chain earrings, metallic bodysuit, high collar, chrome, mercury, black leather coat, fur trim, bare head, rain, cyberpunk, alley, city lights, night, blue rim light, red glow, low angle, foreshortening, close-up, high contrast, intricate details",
+      "sentence": "A dark skinned adult woman with windswept black hair and a narrow silver streak glances back over her shoulder with a crooked knowing smile, an amber eye gleaming between strands of rain soaked hair. Mirror bright liquid silver climbs the collar of her stolen suit in long smooth rivulets and silver droplets float up toward her jaw, catching the crimson lights of the alley while a bare torn patch shows where the gilded insignia once sat on her black fur lined officer's coat.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, cleavage,",
+      "seed": 1216050303,
+      "fine_seed": 1216080303,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216050303,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216080303,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "977bb28b4fc1ed16c6cf9623f73a63b4edad34d7bfea688274d28eae02d33d7f",
+      "prompt_id": "9cff068f-94d2-4f8f-a9e5-3afe9ffe4865",
+      "reason": "뺨과 턱에 물방울이 맺히고 목의 은빛 부분은 고정된 금속 깃으로 보이며 사라져야 할 금색 휘장이 어깨에 그대로 남아 훔친 유은갑이 목을 타고 오르는 장면이 읽히지 않는다."
+    },
+    {
+      "slot": "V02c",
+      "batch": "X",
+      "category": "빌런·인공 위협",
+      "label_ko": "독의 사냥꾼 · 사진 뒤의 눈",
+      "concept_ko": "바빌론 독의 현상금 사냥꾼. 성인 사냥꾼이 낡은 사진을 이 사이에 물고 사람을 대조한다. 선박 불빛에 젖은 머리카락과 얼굴이 비친다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, 1girl, photo in mouth, leaning forward, neon lights, close-up, solo, mature female, wet hair, messy bob cut, copper hair, black streaks, emerald eyes, freckles, small scar across eyebrow, black eyeliner, tired eyes, looking at viewer, raised eyebrow, hoop earrings, multiple piercings, earphone, black choker, chain necklace, orange raincoat, black turtleneck, water droplets, hood down, night, harbor, ship, rain, teal light, bokeh, rim lighting, dutch angle, intricate details",
+      "sentence": "An adult bounty hunter with choppy wet copper hair and sea green eyes leans close to study the viewer, biting the corner of a creased instant photograph with its faded paper back turned toward us. A tiny emerald receiver hooks over one pierced ear, water trickles down the raised collar of her lacquered tangerine raincoat and the turquoise lights of the ferry landing throw a fine rim of color across the freckles on her cheek and the soaked curls stuck to her forehead.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, cleavage,",
+      "seed": 1216050903,
+      "fine_seed": 1216080903,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216050903,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216080903,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "통과",
+      "sha256": "b75d2e834de0402d9ba869ff62bcc8ff521666209360813e06206672c430e6cb",
+      "prompt_id": "5daee373-99e2-44ce-81d9-7ea65d6ac0c9",
+      "reason": "사진은 뒷면 대신 검은 머리 인물의 얼굴이 보이고 우비가 노란색에 가까우나 빗방울은 젖은 머리카락 끝에 맺혔고 불 켜진 배 앞에서 사진을 물고 상대를 대조하는 사냥꾼의 시선이 또렷하다."
+    },
+    {
+      "slot": "V05c",
+      "batch": "H",
+      "category": "빌런·인공 위협",
+      "label_ko": "현장 휴머노이드 · 번호표가 끝없이 나오는 야간 접수대",
+      "concept_ko": "접수대 전경에 분홍색 종이가 반복해서 나온다. 깨끗한 얼굴의 성인 접수원과 기계 목이 보이고 이마부터 턱까지 맨살과 눈이 깨끗하다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, 1girl, android, ticket printer, neon lights, medium shot, solo, mature female, teal bob cut, short wavy hair, side part, gold eyes, detailed pupils, long eyelashes, eyeliner, confident smile, closed mouth, flawless skin, gold earrings, ear cuff, mechanical neck, intricate filigree, high collar, dark blue fitted uniform, gold piping, brass buttons, brooch, teal silk scarf, hospital reception desk, pink paper tickets, looking at viewer, three-quarter view, night, indoors, rim lighting, cinematic lighting, bokeh, sharp focus, depth of field, intricate details",
+      "sentence": "An adult android receptionist with short teal waves and amber eyes sits upright behind a midnight clinic counter, meeting the viewer with a small professional smile, her face completely clean and dry, her natural matte skin softly lit in warm peach tones from the front. Delicate gold ear cuffs and the articulated brass fittings of her neck catch the turquoise and rose light above a tailored navy uniform with gold piping and a silk scarf. In the foreground on the counter below her waist a compact ticket machine prints a long accordion of rectangular pink paper tickets into a tray full of identical tickets, with a soft green medical cross on the far wall.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, cleavage, watermark, logo, prominent text, large letters, gibberish, signature text, nsfw, nudity, suggestive pose, cum, cum on face, semen, bodily fluids, white liquid, milky liquid, splashes on face, stains on face, wet face, wet skin, dripping, drool, saliva, sweat, tears, crying, streaks on face, face paint, fluid on skin, extra digits, missing fingers, malformed hands, extreme close-up, face only, paper on face, paper in mouth,",
+      "seed": 1216251703,
+      "fine_seed": 1216281703,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216251703,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216281703,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "통과",
+      "sha256": "ebab760447d83fee1a16e4bcdcef857552116af35a6bb9a2b233850a03e78ec6",
+      "prompt_id": "bcfc6839-8e66-4fc3-b017-5cff8527dea2",
+      "reason": "깨끗한 얼굴에 금빛 눈과 기계 목이 보이는 성인 접수원이 야간 진료소 카운터에서 미소 짓고 같은 모양의 분홍 종이표가 쟁반에 여섯 줄로 놓여 있으나 발급기에서 연달아 출력되는 순간은 보이지 않는다."
+    },
+    {
+      "slot": "V05b",
+      "batch": "I",
+      "category": "빌런·인공 위협",
+      "label_ko": "현장 휴머노이드 · 창밖에서 부른 이름",
+      "concept_ko": "밥집 휴머노이드가 손님 말 도중 고개를 돌린다. 나른한 아침 풍경 속 귀 밑 통신 모듈만 번쩍인다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, 1girl, android, turning head, sunlight, close-up, mature female, solo, looking to the side, auburn hair, hair bun, loose hair, strands of hair, gold hairpin, green eyes, red eyeliner, closed mouth, clear skin, beauty mark, mechanical ears, circular earrings, gold trim, mechanical neck, high collar, navy blouse, white apron, restaurant, lacquered bowls, window, wind, backlighting, orange glow, lens flare, soft focus, dutch angle, intricate details",
+      "sentence": "An adult android server in a tiny breakfast shop turns sharply toward the sunlit street as conversation stops, a lock of auburn hair flying loose across her wide jade eyes and a red light flashing in the ivory mechanism over her ear. Her face is completely clean and dry with a soft warm blush and a narrow stripe of morning sunlight skims the brass fittings at her throat and the embroidered edge of her indigo silk collar, while a row of lacquered bowls rests on the breakfast counter and an elevated commuter train passes the open window behind her.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, cleavage, watermark, logo, prominent text, large letters, gibberish, signature text, nsfw, nudity, suggestive pose, cum, cum on face, semen, bodily fluids, white liquid, milky liquid, splashes on face, stains on face, wet face, wet skin, dripping, drool, saliva, sweat, tears, crying, streaks on face, face paint, fluid on skin, extra digits, missing fingers, malformed hands,",
+      "seed": 1216251702,
+      "fine_seed": 1216281702,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216251702,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216281702,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "통과",
+      "sha256": "8677a6ccc87bae2d52c645bb2c003b6dcda1900842f1dc409c663d68ca8c6069",
+      "prompt_id": "ad716b15-f224-48c6-aaac-74d4c4fa486c",
+      "reason": "아침 햇살이 머리카락과 금장 옷깃에 번지고 그릇 쌓인 창가에서 고개를 돌린 성인 휴머노이드의 귀 밑에 붉은 통신등이 또렷이 켜져 있다."
+    },
+    {
+      "slot": "V03a",
+      "batch": "I",
+      "category": "빌런·인공 위협",
+      "label_ko": "무인 갑주 · 첫 순찰",
+      "concept_ko": "무인 갑주가 텅 빈 차고에 선다. 사람 키와 맞는 정비용 문, 마모된 공공기관 경비용 도색과 유광 렌즈.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, power armor, mechanical joints, standing, backlighting, low angle, no humans, robot, solo, full body, white armor, orange stripes, black visor, mechanical neck, small head, black cables, ceramic plates, wet surface, concrete, garage, steam, blue light, glowing eye, reflections, dramatic shadows, rim lighting, intricate details",
+      "sentence": "An empty person sized patrol suit steps through a normal doorway in a deserted city bus garage, its chunky ivory ceramic armor broken by bands of worn signal orange enamel and the glossy black articulated parts at its elbows and knees. A single amber lens glows beneath the unbroken dark visor, and steam coils around its heavy boots while an intense strip of cold blue light from the service bay catches every scratch on its shoulder.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, watermark, logo, prominent text, large letters, gibberish, signature text, people, human face, human hands,",
+      "seed": 1216251501,
+      "fine_seed": 1216281501,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216251501,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216281501,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "fa4863f79cd7d4da40d6b3f55401eb7c259f3328c8752975191f85b118f0a0ac",
+      "prompt_id": "0a50731c-ec9b-4da5-b985-2d7bf31be1c1",
+      "reason": "차고 셔터 아래로 내딛는 크기는 읽히지만 역광에 몸통의 도색과 관절이 어둡게 묻히고 호박색 단안 렌즈가 푸른 띠로 바뀌어 평범한 착용식 갑주와 무인 순찰기의 차이가 드러나지 않는다."
+    },
+    {
+      "slot": "V03b",
+      "batch": "I",
+      "category": "빌런·인공 위협",
+      "label_ko": "무인 갑주 · 빗속의 정류장",
+      "concept_ko": "기능을 잃은 정류장에 얼굴을 붙인 순찰용 무인 갑주. 센서창 속에 비친 정류장과 머리 아래의 빈 기계 장치.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, robot, mechanical neck, looking down, neon lights, extreme close-up, no humans, solo, side profile, helmet, black visor, white armor, scratched paint, orange stripe, glowing eye, rain, water droplets, reflection, empty street, bus stop, night, orange glow, cyan lighting, bokeh, depth of field, high contrast, intricate details",
+      "sentence": "A person sized autonomous security suit bends its smooth faceplate close to the wet glass of an empty bus shelter, one amber optical lens gleaming beneath the curved obsidian visor. Rain streaks over chipped ivory enamel and a narrow painted orange band, tiny pistons and loops of dark cable showing where a throat should be as the eerie cyan light of the vacant platform stretches across its face in reflection.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, watermark, logo, prominent text, large letters, gibberish, signature text, people, human face, human hands,",
+      "seed": 1216251502,
+      "fine_seed": 1216281502,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216251502,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216281502,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "f65ceb7da95144f77e3f799453d4b7f294a157597ec998f9292834ae41c1b13a",
+      "prompt_id": "fea75f1f-dec5-47e3-92fb-2180cd701747",
+      "reason": "확대 시 이마 중앙에 주변 빗방울과 달리 흰색으로 남은 긴 물방울이 보인다. 두 시점 통과 조건을 충족하지 않는다."
+    },
+    {
+      "slot": "V04a",
+      "batch": "I",
+      "category": "빌런·인공 위협",
+      "label_ko": "마공학 골렘 · 출고 직후",
+      "concept_ko": "역광에 쌓이는 돌가루와 몸집 아래로 보이는 작은 지게차. 각진 석재와 황동 틀, 에테르 코어로 움직이는 산업용 골렘.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, golem, stone plates, glowing core, sunlight, from below, no humans, solo, giant, full body, colossal, construction site, yellow forklift, broad shoulders, concrete, engraved runes, brass, mechanical joints, scaffolding, dust, clouds, golden hour, backlighting, turquoise glow, volumetric light, particles, intricate details",
+      "sentence": "An immense factory made stone golem looms above the tiny yellow forklift at its foot, its cast limestone shoulders brushing the steel scaffolds of an unfinished tower as the first step shakes fine white dust into the sun. A turquoise ether core turns inside nested rings of burnished brass in its chest, lighting the precise grooves cut through the pale mineral plates of its square heavy torso and the huge blunt slabs of its arms.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, watermark, logo, prominent text, large letters, gibberish, signature text, people, human face, human hands,",
+      "seed": 1216251601,
+      "fine_seed": 1216281601,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216251601,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216281601,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "534a19af9c59f2c2c5692fc6788dd7f9746cbccad39107748eb4598e3ed58e77",
+      "prompt_id": "20a2ad3e-d0ec-4706-a315-2b96603555b5",
+      "reason": "청록 코어와 역광이 선명하고 골렘 높이는 전경 지게차의 약 여섯 배지만 팔과 몸통 사이 및 두 다리 사이의 배경을 빼면 골렘이 차지하는 실제 면적은 약 4할로 화면 절반에 못 미친다."
+    },
+    {
+      "slot": "V04b",
+      "batch": "I",
+      "category": "빌런·인공 위협",
+      "label_ko": "마공학 골렘 · 흉부의 시험 점등",
+      "concept_ko": "생산 라인에서 켜지는 청록색 코어. 인공 마법 장치의 정밀한 금속과 골렘의 육중한 석재가 구분된다.",
+      "notes_ko": "1216 새 기준서가 오기 전 착수한 묶음.",
+      "tags": "safe, golem, weathered stone, glowing core, overhead lighting, close-up, no humans, solo, upper body, massive, head tilt, rough concrete, brass, black cables, concentric circles, glowing runes, factory, assembly line, dark background, orange light, teal glow, high contrast, dramatic shadows, low angle, depth of field, intricate details",
+      "sentence": "A square headed industrial golem bows its huge carved head over the first light in its chest, where a blazing turquoise crystal spins in an intricate brass astrolabe set into pale aggregate stone. Flaring ether spills from the engraved circles across the rough cast shoulders in tiny veins of blue, thick black factory cables hang loose behind its back and the warm lamps of a mechanical assembly line recede into the dark.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, watermark, logo, prominent text, large letters, gibberish, signature text, people, human face, human hands,",
+      "seed": 1216251602,
+      "fine_seed": 1216281602,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216251602,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216281602,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "26e349078a99470f90f45601466e16e8431a607277f45bc4a22c56d62d30fa07",
+      "prompt_id": "6e5f1fe0-646b-4b2c-886e-322e63c22765",
+      "reason": "거친 석재와 황동 고리 속 청록색 결정은 화려하고 상체가 화면 절반 이상을 채우지만 배경에 조명과 케이블만 보여 골렘의 실제 크기를 가늠할 비교 대상이 없다."
+    },
+    {
+      "slot": "B26b",
+      "batch": "N",
+      "category": "무대",
+      "label_ko": "들 · 가로등을 지난 다이어울프",
+      "concept_ko": "송아지 크기의 다이어울프가 도로 가장자리의 낮은 반사 말뚝을 넘는다. 어깨가 말뚝 두 배, 몸통과 머리가 화면 3분의 2. 등 위에 떠 있는 비와 멀리 밝은 기지국.",
+      "notes_ko": "다이어울프 종을 그리는 무인 컷이라 wolf를 쓴다. 인물용 부정 animal ears는 이 종의 귀를 막아 이 컷에서만 뺐다. 송아지 크기로 40cm짜리 반사 말뚝의 두 배, 머리와 몸통은 화면 3분의 2. 비교 기준, 화풍 태그 없음.",
+      "tags": "safe, no humans, solo, wolf, charcoal fur, amber eyes, glowing blue aura, leaping, looking at viewer, dynamic pose, low angle, dutch angle, close-up, wheat field, roadside, rain, dusk, amber streetlight, blue rim lighting, depth of field",
+      "sentence": "A wolf with charcoal fur and amber eyes and a glowing blue aura leaps across the edge of a wheat field toward the low camera, looking straight at the viewer as its front paws clear a roadside reflector post forty centimeters tall, its shoulders forty centimeters taller than the post, its head and torso filling two thirds of the frame. An amber streetlight behind the wheat outlines the charcoal fur in gold, the glowing blue aura suspends a curved band of raindrops twenty centimeters above its back in vivid blue rim lighting, and the rings of a distant relay tower glimmer beyond the deserted road at dusk.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750100,
+      "fine_seed": 1216780100,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750100,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780100,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "7ad1aebbdb37ced8f70997bbc01b3673192934960a8ffbc44f388b9dc9b11cbf",
+      "prompt_id": "d09441ec-07d2-49e4-a18b-da58137e11e1",
+      "reason": "금빛 눈과 청록 불꽃을 두른 늑대가 네 발을 띄우고 뛰어오르지만 낮은 반사 말뚝은 보이지 않아 어깨 높이를 비교할 수 없고 늑대 자체가 차지하는 면적도 화면 절반에 못 미친다."
+    },
+    {
+      "slot": "B26c",
+      "batch": "N",
+      "category": "무대",
+      "label_ko": "들 · 다이어울프 화풍 대조",
+      "concept_ko": "송아지 크기의 다이어울프가 도로 가장자리의 낮은 반사 말뚝을 넘는다. 어깨가 말뚝 두 배, 몸통과 머리가 화면 3분의 2. 등 위에 떠 있는 비와 멀리 밝은 기지국.",
+      "notes_ko": "다이어울프 종을 그리는 무인 컷이라 wolf를 쓴다. 인물용 부정 animal ears는 이 종의 귀를 막아 이 컷에서만 뺐다. 송아지 크기로 40cm짜리 반사 말뚝의 두 배, 머리와 몸통은 화면 3분의 2. B26b와 두 seed를 고정하고 anime illustration 태그 하나만 추가해 대조.",
+      "tags": "safe, no humans, solo, wolf, charcoal fur, amber eyes, glowing blue aura, leaping, looking at viewer, dynamic pose, low angle, dutch angle, close-up, wheat field, roadside, rain, dusk, amber streetlight, blue rim lighting, depth of field, anime illustration",
+      "sentence": "A wolf with charcoal fur and amber eyes and a glowing blue aura leaps across the edge of a wheat field toward the low camera, looking straight at the viewer as its front paws clear a roadside reflector post forty centimeters tall, its shoulders forty centimeters taller than the post, its head and torso filling two thirds of the frame. An amber streetlight behind the wheat outlines the charcoal fur in gold, the glowing blue aura suspends a curved band of raindrops twenty centimeters above its back in vivid blue rim lighting, and the rings of a distant relay tower glimmer beyond the deserted road at dusk.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750100,
+      "fine_seed": 1216780100,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750100,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780100,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "6c3db64aa08360479f81d49b13c5e84ba38f58fe10643ef8f72321498571022f",
+      "prompt_id": "d1606c36-d068-4d64-a94a-3614f74c8919",
+      "reason": "푸른 빛의 고리를 두른 늑대의 앞발이 젖은 도로를 딛고 있어 말뚝을 넘는 동작이 보이지 않으며 크기 비교용 말뚝도 없고 몸체 면적도 화면 절반 미만이다."
+    },
+    {
+      "slot": "B01a",
+      "batch": "O",
+      "category": "무대",
+      "label_ko": "하층 골목 · 아침 배달길",
+      "concept_ko": "고가열차 밑 하층 골목. 원룸과 밥집과 수리 공방 사이로 보이는 기지국 고리와 출근 열차. 낮은 카메라는 어두운 처마 밑에서 밝은 하늘을 올려다본다.",
+      "notes_ko": "1216 기준 4절. 미접수 초안에 대응하는 새 장면. 첫 계획. 2문장과 범주별 기본 부정 적용.",
+      "tags": "safe, no humans, scenery, city alley, elevated train, tower, stairway, low angle, dutch angle, wide shot, balconies, shopfronts, morning, golden sunlight, god rays, reflections",
+      "sentence": "An elevated train curves high above a steep city alley of compact apartments, a breakfast shop and a repair workshop, seen from a low angle under a striped awning with a winding flight of stairs leading up toward the glowing copper rings of a slender relay tower. Golden sunlight streams between the train and the balconies, laying bright bands across emerald glass shopfronts, flowering vines and the polished copper panels of a parked delivery scooter while reflections of the tower shimmer in the freshly washed blue tiles.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750200,
+      "fine_seed": 1216780200,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750200,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780200,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "통과",
+      "sha256": "8f6f9a04c2768f64e01a6396cea7f58619848ca88cf7580415f0b2cee454d2af",
+      "prompt_id": "fa7caf35-bbf6-4919-89cb-c3a791d62643",
+      "reason": "차양 아래 청록색 상점과 노란 배달 스쿠터에서 아침 햇살이 비치는 고가열차와 금빛 고리 탑으로 시선이 이어지며 오른쪽 간판에 비스듬한 작은 가짜 문자가 남았다."
+    },
+    {
+      "slot": "B01b",
+      "batch": "O",
+      "category": "무대",
+      "label_ko": "하층 골목 · 막차 뒤의 귀가",
+      "concept_ko": "배달 일을 마친 성인 여성이 골목 차양 밑에서 고개를 들어 막차를 본다. 한쪽 어깨를 드러낸 빨강 재킷, 뒤로 고층 호텔 불빛이 비친다.",
+      "notes_ko": "1216 기준 4절. 미접수 초안에 대응하는 새 장면. 첫 계획. 2문장과 범주별 기본 부정 적용.",
+      "tags": "safe, 1girl, adult, solo, short hair, blue black hair, amber eyes, freckles, gold ear cuff, smile, red bomber jacket, one shoulder exposed, sleeveless black high neck top, black jeans, looking up, leaning back, cowboy shot, low angle, dutch angle, city alley, elevated train, night, neon lights, pink rim lighting, bokeh",
+      "sentence": "An adult woman with short blue black hair, amber eyes and freckles leans back against a parked courier scooter in a narrow city alley, turning her gaze up past the low camera toward the last elevated train with a faint smile, her left hand in the pocket of her black jeans and her right hand resting on the seat behind her. Pink neon lights from the upper floors of luxury hotels above the alley draw a line of pink rim lighting along her gold ear cuff and the embroidered sleeve of a red bomber jacket slipping off one shoulder over a sleeveless black high neck top, with the emerald windows of a breakfast shop reflected in the polished paving behind her.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "seed": 1216750201,
+      "fine_seed": 1216780201,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750201,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780201,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "17a492acca3a16e0cc9da378fd5ed35786524fdb10bc11553746e40102c7a21b",
+      "prompt_id": "44eab376-d344-4d66-ae14-c9e41036eee6",
+      "reason": "붉은 재킷과 네온을 받은 얼굴은 눈에 띄지만 고개를 든 배달원 뒤로 열차가 골목 바닥까지 내려와 있고 오른쪽 초록 간판에 뜻이 통하지 않는 영문이 크고 또렷이 빛난다."
+    },
+    {
+      "slot": "B04a",
+      "batch": "O",
+      "category": "무대",
+      "label_ko": "CAD 공방 · 팔찌형 CAD 수리대",
+      "concept_ko": "작은 팔찌형 마법 연산기 위에 얇은 원형 연산진이 떠 있다. 확대경과 황동 스탠드 사이로 금속과 결정이 전경을 채운다.",
+      "notes_ko": "1216 기준 4절. 미접수 초안에 대응하는 새 장면. 첫 계획. 2문장과 범주별 기본 부정 적용.",
+      "tags": "safe, no humans, still life, silver bracelet, blue crystal, floating magic circle, close-up, from above, dutch angle, workshop, dark background, blue glow, warm lighting, depth of field",
+      "sentence": "A silver bracelet with fine rose gold inlay lies open on a dark velvet pad at the center of a precision workshop bench, seen obliquely from above with a thin floating magic circle wider than the bracelet rotating just above the blue crystal in its clasp, filling the lower half of the frame. The blue glow of the circle falls across the engraved silver and into a tilted magnifying lens, while warm lighting from a brass desk lamp picks out trays of tiny screws, coils of copper wire and the polished edge of the walnut bench.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750202,
+      "fine_seed": 1216780202,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750202,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780202,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "3d57369aada6a8e154828d23f509fd93f06382cf755371680896bccf2d1dd473",
+      "prompt_id": "b5ca58cb-ed0f-47fa-b190-2918691bdb7d",
+      "reason": "푸른 결정과 금속 세공은 뚜렷하지만 팔찌보다 넓게 떠야 할 연산진이 팔찌보다 좁고 벨벳 받침에 붙어 있어 공중에서 작동하는 연산 효과가 읽히지 않는다."
+    },
+    {
+      "slot": "B04b",
+      "batch": "O",
+      "category": "무대",
+      "label_ko": "CAD 공방 · 남매의 두 작업대",
+      "concept_ko": "거리에서 들여다본 남매의 정밀 공방. 작업대 두 개, 수리 중인 장비의 청록빛 연산진, 납품함이 보인다.",
+      "notes_ko": "1216 기준 4절. 미접수 초안에 대응하는 새 장면. 첫 계획. 2문장과 범주별 기본 부정 적용.",
+      "tags": "safe, no humans, scenery, workshop, workbenches, floating magic circle, wide shot, low angle, open doorway, glass cabinets, brass lamps, stained glass, morning, sunlight, dust in the light",
+      "sentence": "Two workbenches stand on opposite sides of a bright precision workshop seen through its open doorway from a low angle, one under an articulated brass lens with a turquoise floating magic circle wider than the wrist computer below it and filling the lower half of the frame and the other beside a wall of square delivery drawers. Morning sunlight passing through stained glass scatters turquoise and amber patches of light on the polished walnut floor, catching the brass lamps, braided cables and the glass cabinets of spare crystal modules while fine dust turns slowly in the light.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750203,
+      "fine_seed": 1216780203,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750203,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780203,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "b4cb543f0742355168e27f85326e21efabc8d9a60caff38048fe269cbac220a5",
+      "prompt_id": "e16162f2-6272-41fe-a9ec-8eaf18c7f027",
+      "reason": "원본에서 청록 연산진은 작업대의 둥근 장치 안에 있다. 소형 CAD 위로 펼쳐지는 장면으로 쓰기 어렵고 두 시점이 갈렸다."
+    },
+    {
+      "slot": "B07a",
+      "batch": "O",
+      "category": "무대",
+      "label_ko": "낡은 셋방 · 월세 500의 아침",
+      "concept_ko": "한 칸짜리 셋방의 침대와 부엌. 한 사람 몫의 아침을 데우는 낡은 마법 주전자, 커튼 사이로 지나가는 열차.",
+      "notes_ko": "1216 기준 4절. 미접수 초안에 대응하는 새 장면. 첫 계획. 2문장과 범주별 기본 부정 적용.",
+      "tags": "safe, no humans, scenery, small apartment, single bed, kitchenette, floating kettle, fluttering curtains, wide angle, low angle, window, elevated train, morning, sunlight, soft shadows",
+      "sentence": "A small apartment seen from a low angle at the foot of a single bed has just enough room beside the kitchenette for one folding table, with a chipped enamel kettle floating three centimeters above the turquoise circle of a heating plate and an elevated train sliding past the open window. Morning sunlight pours through fluttering curtains and stripes the worn floorboards, the crumpled ivory cotton sheets and a solitary blue mug, catching a row of little crystal switches on the well cared for old cabinets.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750204,
+      "fine_seed": 1216780204,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750204,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780204,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "통과",
+      "sha256": "e83b1385aeb7557f292a7bbdcc8880c5c1afcdcb9ba4237f690f5790c8feed7d",
+      "prompt_id": "0a096d44-4923-4fd7-bf19-4f46ce10d080",
+      "reason": "청록 가열판의 고리가 빨갛게 바뀌고 주전자가 더 높이 떠 있지만 한 사람 몫의 찻잔과 침대 옆 작은 부엌에 아침 햇살이 들며 커튼 사이로 전동차가 지난다."
+    },
+    {
+      "slot": "B07b",
+      "batch": "O",
+      "category": "무대",
+      "label_ko": "낡은 셋방 · 창 하나 값",
+      "concept_ko": "작은 식탁 위에 한 그릇, 충전 중인 통신기. 창 너머에는 고리 둘 사이 공중 호텔과 분홍 불꽃이 보인다.",
+      "notes_ko": "1216 기준 4절. 미접수 초안에 대응하는 새 장면. 첫 계획. 2문장과 범주별 기본 부정 적용.",
+      "tags": "safe, no humans, scenery, small apartment, floating hotel, two golden rings, fireworks, wide angle, window, wooden table, night, city lights, warm lighting, reflections",
+      "sentence": "From the wooden table in a small apartment the camera looks past a chipped bowl of noodles and a pocket communicator on its charging cradle toward a floating hotel suspended between two golden rings on either side of its glass towers outside the window, with the edge of a narrow bed framing the scene on the left. Pink fireworks burst above the glass hotel and paint reflections on the spoon and the window latch, while warm lighting from an old desk lamp catches the threadbare quilt and distant city lights flicker above the dark roofs.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750205,
+      "fine_seed": 1216780205,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750205,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780205,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "5b80c101442c8ce3ae938969d40c21b370508e2abf2aa5a2aafe26b6a718a10c",
+      "prompt_id": "749d3e41-3b39-42e4-b821-783a676947b8",
+      "reason": "창밖의 호텔 한 채와 한 쌍의 지지 고리가 좌우의 똑같은 돔 두 개로 갈라져 두 시점 중 한쪽이 반려했다."
+    },
+    {
+      "slot": "B25a",
+      "batch": "O",
+      "category": "무대",
+      "label_ko": "꺼진 기지국 · 멈춘 탑과 정비동",
+      "concept_ko": "중계탑의 꺼진 고리가 하늘을 가린다. 탑 아래 정비동과 노란 정비차. 폭풍 뒤의 하늘만 밝다.",
+      "notes_ko": "1216 기준 4절. 미접수 초안에 대응하는 새 장면. 첫 계획. 2문장과 범주별 기본 부정 적용.",
+      "tags": "safe, no humans, scenery, radio tower, black metal rings, hanging cables, from below, wide angle, mountains, maintenance depot, empty highway, storm clouds, backlighting, sunbeams, mist",
+      "sentence": "A silent radio tower rises above a mountain maintenance depot beside an empty highway, its dark steel lattice six times the height of the two story depot and its unlit black metal rings spanning the whole width of the frame as the camera looks up from beside a yellow service truck. Sunbeams break through storm clouds behind the tower and trace the hanging cables and the silver cladding of the depot in brilliant gold, with the rings reflected as black arcs in puddles and blue mist drifting between the mountain slopes.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750206,
+      "fine_seed": 1216780206,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750206,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780206,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "3ce67f87280d8d47a8f6c0ce746fe6f641ec550425ee4f442754aeeb2ff3569e",
+      "prompt_id": "afe8b770-29a6-4781-98dd-e161bb8f9f4d",
+      "reason": "폭풍 구름과 노란 정비차는 또렷하지만 하늘을 가려야 할 검은 고리가 통째로 빠져 철탑만 남았고 도로 한가운데 선 정비동 정면에는 깨진 영문이 선명하다."
+    },
+    {
+      "slot": "B25b",
+      "batch": "O",
+      "category": "무대",
+      "label_ko": "꺼진 기지국 · 차고에서 돌아본 얼굴",
+      "concept_ko": "성인 정비사가 꺼진 기지국 쪽으로 가다가 차고 안을 돌아본다. 이어셋의 신호등은 꺼졌고 휴대등 빛이 작업복의 반사띠를 비춘다.",
+      "notes_ko": "1216 기준 4절. 미접수 초안에 대응하는 새 장면. 첫 계획. 2문장과 범주별 기본 부정 적용.",
+      "tags": "safe, 1girl, adult, solo, brown skin, dark purple hair, high ponytail, green eyes, hoop earrings, headset, furrowed brow, orange work jacket tied around waist, black sleeveless top, black trousers, looking back, mid stride, dynamic pose, cowboy shot, dutch angle, garage, radio tower, night, orange lighting, blue rim lighting, depth of field",
+      "sentence": "An adult woman with brown skin, dark purple hair in a high ponytail and green eyes turns in mid stride to look back at the low camera behind her in the garage with a furrowed brow, her left hand gripping her tool bag at her side and her right hand braced at waist height against the garage door frame, the signal light on her headset dark. Warm orange lighting from a portable lamp catches her hoop earrings and the reflective strips of her orange work jacket tied at the waist over black trousers, while cold blue rim lighting traces her shoulders above a black sleeveless top and the unlit rings of the radio tower loom beyond the empty service road at night.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "seed": 1216750207,
+      "fine_seed": 1216780207,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750207,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780207,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "d158ed25daa7f5d50d804451a6e28d97d1bfbdf4e72691ae0fe4bf3b2cfe8207",
+      "prompt_id": "31f02ecb-ffe8-45d6-9bd8-0d11712db485",
+      "reason": "돌아보는 정비사의 표정과 주황색 작업복은 선명하지만 꺼져 있어야 할 기지국 꼭대기에 주황색 불이 켜져 있고 이어셋 옆면도 청록색으로 빛나 통신 두절 상황과 어긋난다."
+    },
+    {
+      "slot": "B26a",
+      "batch": "O",
+      "category": "무대",
+      "label_ko": "들 · 밀밭 위를 나는 열차",
+      "concept_ko": "수확기 들판의 맑은 날. 황동 고리로 떠받친 철로와 고속열차가 밀밭 바로 위로 지나간다.",
+      "notes_ko": "1216 기준 4절. 미접수 초안에 대응하는 새 장면. 첫 계획. 2문장과 범주별 기본 부정 적용.",
+      "tags": "safe, no humans, scenery, wheat field, elevated railway, white train, floating rings, wind, low angle, dynamic angle, wide shot, countryside, clouds, sunlight, lens flare",
+      "sentence": "A white train races along an elevated railway above a golden wheat field as the camera looks up from among the bending wheat stalks, the polished railway resting in a line of floating brass rings that recede toward blue mountains above the harvest. Late afternoon sunlight glints off the white train and sends bronze reflections racing across the swaying wheat, with bright flecks of turquoise light lifting in the wind and tall summer clouds casting immense shadows over the distant farms.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216750208,
+      "fine_seed": 1216780208,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216750208,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216780208,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "3d76ae0715077da4fbbc6d721bf308fbbccad4ca6f6e98665abcc8f8652c4331",
+      "prompt_id": "d6d9aa6d-30ce-42df-ab59-565258475706",
+      "reason": "금빛 밀밭과 푸른 하늘의 대비는 선명하지만 위에서 내려다본 지상 자갈 선로에 열차가 달려 황동 고리에 떠받쳐 밀밭 위를 나는 장면이 사라졌다."
+    },
+    {
+      "slot": "V03c",
+      "batch": "Y",
+      "category": "빌런·인공 위협",
+      "label_ko": "무인 갑주 · 정비용 거치대에서 깨어난 경비 갑주",
+      "concept_ko": "사람 한 명 키의 양산형 무인 갑주. 어두운 정비용 거치대 안에서 고개를 돌려 호박색 단안 센서를 켠다. 목은 비어 있고 얇은 기계 축에만 연결된다. 가슴 위를 잡는다.",
+      "notes_ko": "기존 세로형과 다른 새 구도. 어깨 위만 보여 인체 대신 빈 목의 기계 축과 단안 센서를 드러낸다.",
+      "tags": "safe, no humans, solo, robot, power armor, ivory armor, orange stripes, black visor, single glowing eye, mechanical neck, turning head, close-up, low angle, dutch angle, maintenance bay, docking station, night, cyan rim lighting, amber glow, depth of field",
+      "sentence": "A human sized autonomous patrol robot in ivory armor with orange stripes turns its head toward the low camera in a dark maintenance bay, the single glowing amber eye behind its black visor coming to life as the helmet pivots on a narrow mechanical neck of exposed brass spindles with an open gap of air between the helmet and the collar. Cyan rim lighting from the docking station behind it outlines the glossy ivory armor and polished carbon inlays, while an amber glow from the lens glides across its raised collar and the empty maintenance bays recede into darkness beyond this close view of the head and shoulders.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216760200,
+      "fine_seed": 1216790200,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216760200,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216790200,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "6c44abc82be7a0a46432fb02adf2d0a37ec05e10742d5ca0c02bc7e22e4d0c8a",
+      "prompt_id": "01bdc319-cf1c-4b8f-be2c-8eb7112e8b80",
+      "reason": "고개를 돌린 검은 센서창에 호박색 단안이 또렷이 켜졌지만 턱과 갑주 깃 사이가 두꺼운 검은 주름관으로 채워져 빈 목 안에 가느다란 축만 남은 무인 구조가 보이지 않는다."
+    },
+    {
+      "slot": "V04c",
+      "batch": "Y",
+      "category": "빌런·인공 위협",
+      "label_ko": "마공학 골렘 · 공장 정비교 앞의 석재 거인",
+      "concept_ko": "공중 정비 통로 바로 앞으로 몸을 기울인 산업용 석재 골렘을 계단 난간 옆에서 본다. 머리만 승강기 문 높이 세 배이고 머리와 어깨·흉부가 화면 4분의 3을 차지한다. 흉부의 청록 에테르 코어로 작업 통로에 빛이 번진다.",
+      "notes_ko": "기존 세로형과 다른 새 구도. 화면 절반을 넘긴 흉상에 승강기 문을 같은 깊이로 넣어 축척을 고정한다.",
+      "tags": "safe, no humans, solo, stone golem, square head, limestone plates, brass joints, turquoise core, leaning forward, looking down, close-up, low angle, dutch angle, factory, suspended walkway, elevator door, amber lighting, turquoise glow, volumetric light",
+      "sentence": "An industrial stone golem clad in segmented limestone plates and brass joints leans forward over a suspended walkway in a modern factory, looking down at the low camera beside the railing, its square head three times the height of the yellow elevator door beside it and its head and broad torso filling three quarters of the frame with both shoulders extending beyond the edges. Rings of turquoise light spreading outward from the turquoise core in its chest cast a turquoise glow across the walkway in front of it, while amber lighting from above catches carved channels in the limestone plates and bright machined edges on the brass joints.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216760201,
+      "fine_seed": 1216790201,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216760201,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216790201,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "sha256": "45a3cb0c646d99991f9f7db5ab0ac9228ef88ab3bea114e56ae28a7373b444ff",
+      "prompt_id": "7d25e9e3-d24b-4bf2-a44a-229d0da3ea27",
+      "reason": "흉부 코어의 청록빛이 정비교까지 닿지만 화면에서 골렘의 머리가 승강기 문과 거의 같은 높이여서 세 배의 규모가 드러나지 않고 석재 외장도 볼트로 고정된 금속판처럼 보인다."
+    }
+  ]
+}

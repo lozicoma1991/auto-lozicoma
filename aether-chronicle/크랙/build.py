@@ -112,6 +112,24 @@ for st in stats:
         lim(f'스탯 {n} 레벨{j} 이름', lv['name'], 10); lim(f'스탯 {n} 레벨{j} 프롬프트', lv['prompt'], 100)
         if '호감' in lv['name']: err.append(f'레벨 이름에 호감: {n}/{lv["name"]}')
         fields[f'스탯 {n} 레벨{j}'] = lv['prompt']
+        if ORBIS:
+            files.append((f'스탯 · {n} · {lv["name"]} (경계 {lv["lo"]}→{lv["hi"]})',
+                          f'스탯_{n}_레벨{j}.txt', lv['prompt']))
+    if ORBIS:
+        levels = st.get('levels', [])
+        boundary = st['min']
+        if len(levels) != 4:
+            err.append(f'{n} 구간 네 개 확인')
+        for pos, lv in enumerate(levels):
+            # 기존 입력본은 다음 레벨 시작값을 앞 레벨 상한에 기입한다.
+            last = lv['hi'] if pos == len(levels) - 1 else lv['hi'] - 1
+            span = str(lv['lo']) if lv['lo'] == last else f"{lv['lo']}~{last}"
+            if (lv['lo'] != boundary or lv['lo'] > last or not lv['name'].strip()
+                    or not lv['prompt'].startswith(f'〔{span}〕 ') or not lv['prompt'].split('〕 ', 1)[1].strip()):
+                err.append(f'{n} 구간 연결·프롬프트 확인')
+            boundary = lv['hi']
+        if boundary != st['max']:
+            err.append(f'{n} 마지막 구간 확인')
     if len(st.get('levels', [])) not in (0, 4): warn.append(f'스탯 {n} 레벨 {len(st["levels"])}개')
 
 notes = {}
@@ -318,11 +336,15 @@ if ORBIS:
             md += [f'### {title} ({len(s[key])}/{cap})', '', '~~~', s[key], '~~~', '']
         md += ['### 추천 답변 후보', '']
         md += [f'{i}. {a} ({len(a)}/200)' for i, a in enumerate(s['answers'], 1)]
-    md += ['', '## 스탯', '']
+    md += ['', '## 스탯', '',
+           '레벨의 두 숫자는 기존 입력본처럼 앞 구간의 끝과 다음 시작이 같은 경계값이다. 실제 적용할 정수 범위는 각 문구 맨 앞에 적었다. 마지막 구간에는 최댓값도 들어간다.', '']
     for st in stats:
         md += [f'### {st["name"]} ({len(st["desc"])}/500)', '',
                f'{st["min"]}~{st["max"]} · 기본 {st["default"]} · 단위 {st["unit"] or "없음"} · 아이콘 {st["icon"]} · 색 {st["color"]}',
                '', '~~~', st['desc'], '~~~', '']
+        for j, lv in enumerate(st.get('levels', []), 1):
+            md += [f'#### 구간 {j} · {lv["name"]} · 경계 {lv["lo"]}→{lv["hi"]} ({len(lv["prompt"])}/100)',
+                   '', '~~~', lv['prompt'], '~~~', '']
     md += ['## 입력용 키워드북 20칸', ''] + book(D['notes']) + ['## 단축어', '']
     for command in sc:
         md += [f'### /{command["name"]} · {command["desc"]}', '', '~~~', command['body'], '~~~', '']

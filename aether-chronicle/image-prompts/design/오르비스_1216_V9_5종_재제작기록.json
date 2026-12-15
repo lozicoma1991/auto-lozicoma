@@ -6,7 +6,7 @@
   "source_plan": "오르비스_1216_V9_실행기록.json",
   "source_plan_sha256": "683d645a3e5dde9904017445a9f5c579f8c083314bd6a6b479d89c6c8f6d15ee",
   "guide_sha256": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197",
-  "comment": "기존 40장 원문과 판정을 보존했다. F는 역번역으로 걸러낸 미접수 초안이다. 묶음별로 이전 컷의 두 단계 시드를 유지해 구도를 고쳤다. 검수 통과만 전달하며 크랙 적용은 별도다. V04d는 2-5-2절 추가로 기존 통과가 취소되었다. 첫 판정은 이력으로만 보존한다. D는 대조 단계의 미접수안이다. B04d는 공방 장면을 잘못 잡아 작가가 지적했다.",
+  "comment": "기존 40장 원문과 판정을 보존했다. F는 역번역으로 걸러낸 미접수 초안이다. 묶음별로 이전 컷의 두 단계 시드를 유지해 구도를 고쳤다. 검수 통과만 전달하며 크랙 적용은 별도다. V04d는 2-5-2절 추가로 기존 통과가 취소되었다. 첫 판정은 이력으로만 보존한다. D는 대조 단계의 미접수안이다. B04d는 공방 장면을 잘못 잡아 작가가 지적했다. 2묶음은 2-5-2절의 외눈 골렘 기준에 맞춰 V04a·b·c의 구도를 다시 그린 세 장이다. 후속 그림은 입과 가슴의 동력관 및 재질을 다시 확인했다. 1묶음 초안은 문구 검사에서 멈췄다. V04i와 V04l은 zaku ii 태그 한 개를 제외하고 두 단계 시드와 생성 조건이 같다.",
   "designs": [
     {
       "slot": "B04c",
@@ -448,11 +448,359 @@
       "sha256": "031443910c575c6a2611db0bfe755cd49d722039826086424fc67ce3c781ff1a",
       "api_sha256": "38c454b21ff8b25749182cccefb07b4562394efef0d02f927e2b3f49c38af6a3",
       "prompt_id": "0318c9e5-85da-4340-b008-cbc8087b02d8"
+    },
+    {
+      "slot": "V04f",
+      "prior": "V04a",
+      "batch": "2",
+      "category": "빌런·인공 위협",
+      "label_ko": "마공학 골렘 · 출고장 문턱을 넘는 첫걸음",
+      "concept_ko": "낮은 지게차 앞 시점. 넓고 두꺼운 몸통과 무거운 두 다리가 출고장 문을 꽉 채운다. 양손과 발이 다 들고 키가 지게차의 여섯 배인 외눈 골렘이 밖으로 첫걸음을 내딛는다. 역광이 석회암 가루를 비춘다.",
+      "notes_ko": "V04a의 두 단계 시드와 장면을 유지하고 골렘 구조를 2-5-2절의 외눈 기체로 바꿨다. 좁은 팔다리 사이로 보이던 빈 공간을 줄여 출고 전신의 규모를 잡는다.",
+      "tags": "safe, no humans, solo, monoeye, mecha, domed head, dark horizontal visor slot, single round cyan eye, ribbed power hoses, spiked shoulder, round shoulder shield, asymmetrical shoulders, weathered limestone, brass joints, turquoise chest core, broad torso, thick legs, stepping forward, full body, from below, foreshortening, factory gate, yellow forklift, dust in the light, golden backlight, turquoise glow",
+      "sentence": "An immense industrial automaton of rough pale limestone strides through the factory gate towards the camera with a yellow forklift in the foreground, its broad torso and thick legs filling the frame from below at six times the height of the forklift, its heavy feet and both clenched fists in view. Golden light from behind catches the cloud of stone dust from its first step and outlines a domed helmet with a single round cyan eye in a dark horizontal visor slot, thick ribbed power hoses running from the mouthpiece into the chest, shoulder spikes on the left of the image and a round shield on the opposite shoulder to the right, while the turquoise crystal in its chest lights the chipped limestone and brass joints.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216251601,
+      "fine_seed": 1216281601,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216251601,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216281601,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "출고장 역광 속에서 양 주먹을 쥐고 한 발을 내딛는 동작과 외눈, 비대칭 어깨는 선명하다. 얼굴을 3배 확대하니 입의 세로 격자 양쪽에서 나온 짧은 주름관은 뺨에서 끝난다. 가슴으로 내려가는 굵은 두 관은 따로 머리 양옆의 둥근 단자에서 시작해 입과 가슴을 잇는 구조가 끊긴다. 외장도 리벳이 박힌 녹색 금속이며 거친 석회암과 황동 관절은 드러나지 않는다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "출고장 역광 속에서 양 주먹을 쥐고 한 발을 내딛는 동작과 외눈, 비대칭 어깨는 선명하다. 얼굴을 3배 확대하니 입의 세로 격자 양쪽에서 나온 짧은 주름관은 뺨에서 끝난다. 가슴으로 내려가는 굵은 두 관은 따로 머리 양옆의 둥근 단자에서 시작해 입과 가슴을 잇는 구조가 끊긴다. 외장도 리벳이 박힌 녹색 금속이며 거친 석회암과 황동 관절은 드러나지 않는다."
+      },
+      "second": {
+        "verdict": "reject",
+        "reason": "금빛 역광 속에서 굵은 몸통과 두 다리가 출고문을 채우고 한 발이 바닥에서 떨어져 첫걸음이 분명하다. 전신은 화면 높이의 약 84%로 앞 지게차의 약 3.8배다. 둥근 투구의 검은 가로 홈에 청록색 외눈 하나, 화면 왼쪽 가시 견갑과 오른쪽 둥근 방패, 청록색 가슴 핵이 보인다. 양 주먹을 5배 확대해 각각 분리된 엄지와 접힌 네 마디 줄을 확인했다. 얼굴을 3배 확대하면 입 양옆의 짧은 관은 볼에서 끝나고, 흉부로 들어가는 굵은 주름관은 귀 옆의 별도 단자에서 시작한다. 입에서 가슴까지 이어져야 하는 동력 관이 끊겨 보인다. 외장 전체도 리벳 박힌 녹색 금속판이며 황동색은 어깨와 허리에만 남아 거친 석재와 황동 관절을 갖춘 골렘의 재질이 사라졌다."
+      },
+      "sha256": "481afd50d1dc7266466cecf56c7d57ef368ba3b7036b5fc577d33db1fabdc2ec",
+      "api_sha256": "8d943030d3af99b21a682d20e5a60446f816ad0534cf9df28c61f3a0092a1d64",
+      "prompt_id": "d1fba2bf-b30e-4382-8833-57d32d38fa74"
+    },
+    {
+      "slot": "V04g",
+      "prior": "V04b",
+      "batch": "2",
+      "category": "빌런·인공 위협",
+      "label_ko": "마공학 골렘 · 시험 점등에 물드는 황동 단자",
+      "concept_ko": "아래에서 올려다보며 첫 점등 순간을 본다. 외눈 기체가 황동에 끼운 결정을 향해 고개를 기울인다. 크기 비교를 위해 가슴 아래를 지나는 작업 난간이 보이고 두 어깨 가장자리까지 화면 안에 둔다. 거친 석재에 청록 빛이 비친다.",
+      "notes_ko": "V04b의 두 단계 시드와 장면을 유지하고 골렘 구조를 2-5-2절의 외눈 기체로 바꿨다. 흉부 점등 가까이에 작업 난간을 넣어 기존에 빠졌던 크기 비교를 명시한다.",
+      "tags": "safe, no humans, solo, monoeye, mecha, domed head, dark horizontal visor slot, single round cyan eye, ribbed power hoses, spiked shoulder, round shoulder shield, asymmetrical shoulders, weathered limestone, brass joints, turquoise chest core, tilting head, upper body, low angle, factory, assembly line, safety railing, overhead lighting, turquoise glow, amber light",
+      "sentence": "A massive industrial automaton carved from porous limestone tilts its domed helmet toward its glowing chest, a single round cyan eye in a dark horizontal visor slot above thick ribbed power hoses running from the mouthpiece into the chest, its upper body filling three quarters of the frame and its head two times the height of the safety railing below. A turquoise glow flares from a crystal set in engraved brass and washes across the chipped limestone, revealing the full outline of the shoulder spikes on the left of the image and the round shield on the opposite shoulder to the right under the amber lamps of the assembly line.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216251602,
+      "fine_seed": 1216281602,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216251602,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216281602,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "숙인 둥근 머리의 검은 홈에서 외눈 하나가 빛나고 청록색 가슴 핵과 황색 조명이 선명하다. 그러나 2배로 확대한 입 중앙의 굵은 주름관은 가슴 핵 앞에서 끝나며 열린 관 속이 정면으로 보인다. 양옆 관도 입에서 머리 쪽으로 돌아가므로 입과 가슴을 잇는 관이 확인되지 않는다. 외장은 석재보다 빛을 반사하는 연녹색 금속에 가깝다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "숙인 둥근 머리의 검은 홈에서 외눈 하나가 빛나고 청록색 가슴 핵과 황색 조명이 선명하다. 그러나 2배로 확대한 입 중앙의 굵은 주름관은 가슴 핵 앞에서 끝나며 열린 관 속이 정면으로 보인다. 양옆 관도 입에서 머리 쪽으로 돌아가므로 입과 가슴을 잇는 관이 확인되지 않는다. 외장은 석재보다 빛을 반사하는 연녹색 금속에 가깝다."
+      },
+      "second": {
+        "verdict": "reject",
+        "reason": "호박색 조명 아래 둥근 투구를 청록색 가슴 핵 쪽으로 숙였고 검은 가로 홈의 둥근 외눈은 하나다. 상체가 화면 높이의 약 3/4을 채우고 머리는 뒤쪽 작업 난간보다 확연히 크다. 화면 왼쪽의 가시와 오른쪽의 둥근 어깨 장식은 보이지만 양쪽 외곽은 잘렸다. 입의 황동 단자에서 내려오는 굵은 주름관을 2배 확대하니 속이 빈 끝단이 관객 쪽으로 열려 가슴 핵 앞에 매달려 있다. 양옆의 관도 얼굴을 돌아 위로 올라가므로 입과 흉부를 잇는 동력 관이 성립하지 않는다. 연녹색 금속 표면에 긁힌 자국이 많고 석회암 질감은 약하다. 양손은 화면 밖이다."
+      },
+      "sha256": "1eb9b131b315792503e55eef2f85a3d3124e1f96b4069a3c1e0f7d62a018664a",
+      "api_sha256": "9c7242fec2ac0012f9689075b6152d2d5aa942301d139619f1deccbc19bca207",
+      "prompt_id": "3acff2b1-d7c2-43fc-9493-b8c626baca54"
+    },
+    {
+      "slot": "V04h",
+      "prior": "V04c",
+      "batch": "2",
+      "category": "빌런·인공 위협",
+      "label_ko": "마공학 골렘 · 정비교 승강기 쪽으로 돌아선 외눈",
+      "concept_ko": "정비교 가까이서 몸을 돌리는 거대한 골렘. 머리가 정비교의 노란 승강기 문보다 세 배 높게 읽히고 외눈이 그쪽으로 향한다. 두 어깨와 동력 관이 보이는 사선 구도. 황동과 석회암, 난간에 비치는 가슴 노심의 빛을 구분한다.",
+      "notes_ko": "V04c의 두 단계 시드와 장면을 유지하고 골렘 구조를 2-5-2절의 외눈 기체로 바꿨다. 승강기 문 크기와 견줄 수 있도록 두 어깨와 머리가 보이는 정비교 사선 구도를 쓴다.",
+      "tags": "safe, no humans, solo, monoeye, mecha, domed head, dark horizontal visor slot, single round cyan eye, ribbed power hoses, spiked shoulder, round shoulder shield, asymmetrical shoulders, weathered limestone, brass joints, turquoise chest core, turning, looking down, upper body, three-quarter view, low angle, industrial catwalk, factory, yellow elevator door, turquoise glow, amber rim light",
+      "sentence": "An enormous limestone automaton turns to look down at a yellow elevator door on an industrial catwalk, its upper body filling three quarters of the frame seen from below and its domed helmet three times the height of the door, a single round cyan eye sliding along a dark horizontal visor slot above thick ribbed power hoses running from the mouthpiece into the chest. The turquoise glow from a brass mounted chest crystal sweeps across the railing as amber light from above falls on the shoulders and reveals both outlines in full, spikes on the left of the image and a round shield on the right of chipped limestone edged in brass.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216760201,
+      "fine_seed": 1216790201,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216760201,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216790201,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "비스듬한 난간 너머로 외눈을 아래로 돌린 자세와 청록색 노심, 금빛 조명의 대비가 뚜렷하다. 그러나 머리 높이는 약 235px이고 화면 아래가 잘린 승강기 문도 보이는 부분만 약 300px다. 머리가 문보다 세 배 크게 보인다는 주문에 미달한다. 양어깨 모두 가시가 있고 하관 옆의 주름관은 머리 양옆에서 가슴판 뒤로 사라져 입과 가슴의 연결이 불분명하다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "비스듬한 난간 너머로 외눈을 아래로 돌린 자세와 청록색 노심, 금빛 조명의 대비가 뚜렷하다. 그러나 머리 높이는 약 235px이고 화면 아래가 잘린 승강기 문도 보이는 부분만 약 300px다. 머리가 문보다 세 배 크게 보인다는 주문에 미달한다. 양어깨 모두 가시가 있고 하관 옆의 주름관은 머리 양옆에서 가슴판 뒤로 사라져 입과 가슴의 연결이 불분명하다."
+      },
+      "second": {
+        "verdict": "reject",
+        "reason": "금빛 조명과 청록색 가슴 핵, 사선 정비교를 따라 승강기 쪽을 내려다보는 자세가 선명하다. 둥근 투구의 검은 가로 홈에 외눈은 하나다. 상체가 화면의 절반을 넘지만 머리 높이는 약 235px로 하단에 일부만 보이는 노란 문짝 높이 약 300px에도 못 미친다. 머리가 문보다 확연히 커야 하는 규모가 뒤집혔다. 두 어깨에 모두 가시가 솟았고 오른쪽 둥근 표식에도 가시가 달렸다. 얼굴 옆 주름관은 흉갑 뒤로 가려져 입에서 가슴까지의 접속이 분명하지 않다. 황동색 테는 보이지만 주재질은 녹색 금속으로 읽힌다. 확대해 보니 화면 왼쪽 손목 아래가 정비교에 가리고 반대편 손은 화면 밖이다."
+      },
+      "sha256": "a5aa1f1603f7ce1ba35755018d52ca1ea083c1001455273262ed0a9c309cabef",
+      "api_sha256": "a79a774a6f33dddbef67c83cc1c05d77b37ce4d796a6f5a056a94276c647ad37",
+      "prompt_id": "b49dbb0a-dc68-4136-8476-e1942dc1c8e5"
+    },
+    {
+      "slot": "V04i",
+      "prior": "V04f",
+      "batch": "3",
+      "category": "빌런·인공 위협",
+      "label_ko": "마공학 골렘 · 석회암 골렘이 출고문을 넘는 순간",
+      "concept_ko": "지게차와 출고문, 금빛 역광 속 첫걸음은 유지한다. 거칠고 옅은 석회암 덩어리와 황동 연결 부위, 입 중앙에서 바로 내려가 청록 결정 양옆으로 들어가는 주름관 두 줄, 외눈, 비대칭 양어깨를 확인한다.",
+      "notes_ko": "V04f의 시드·전신 동작·조명·지게차를 유지하고 본체 묘사를 교정했다. 기체 형태를 부르는 mecha 대신 조각한 석회암 몸을 앞세웠고, 귀 옆으로 흐르던 관은 입 중앙에서 내려와 가슴 결정 양옆에 꽂히도록 적었다.",
+      "tags": "safe, no humans, solo, stone construct, carved limestone, rough stone texture, ochre brass joints, monoeye, domed head, dark horizontal visor slot, single round cyan eye, ribbed power hoses, spiked shoulder, round shoulder shield, asymmetrical shoulders, turquoise chest core, broad torso, thick legs, stepping forward, full body, from below, foreshortening, factory gate, yellow forklift, dust in the light, golden backlight, turquoise glow",
+      "sentence": "A towering industrial stone construct carved from massive blocks of pale chipped limestone takes its first step through the factory gate toward the low camera, its broad torso and thick legs filling the frame at six times the height of the yellow forklift in the foreground, both fists and feet in view. Golden light from behind traces a domed helmet with a single round cyan eye in a dark horizontal visor slot and two thick ribbed power hoses hanging straight down from the mouthpiece into the chest on either side of a glowing turquoise crystal, lighting up the rough limestone grain, brass joints, shoulder spikes on the left of the image and a round shield on the opposite shoulder to the right.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216251601,
+      "fine_seed": 1216281601,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216251601,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216281601,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "출고문 역광 속의 첫걸음과 넓은 몸통은 선명하지만 얼굴을 3배 확대하면 검은 가로 홈 안에서 청록색 눈 두 개가 좌우로 갈린다. 입 중앙에는 세로 발광판만 있고, 목 양옆에서 내려온 두 주름관은 가슴 결정 아래에서 속이 열린 채 끝난다. 두 주먹도 5배 확대 시 검은 부분이 한 점에 뭉쳐 손가락 구분이 어렵다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "출고문 역광 속의 첫걸음과 넓은 몸통은 선명하지만 얼굴을 3배 확대하면 검은 가로 홈 안에서 청록색 눈 두 개가 좌우로 갈린다. 입 중앙에는 세로 발광판만 있고, 목 양옆에서 내려온 두 주름관은 가슴 결정 아래에서 속이 열린 채 끝난다. 두 주먹도 5배 확대 시 검은 부분이 한 점에 뭉쳐 손가락 구분이 어렵다."
+      },
+      "second": {
+        "verdict": "reject",
+        "reason": "역광 속에서 통이 굵은 몸통과 다리로 출고문을 넘는 첫걸음이 분명하다. 전신은 화면 높이의 약 83%로 지게차의 약 3.7배다. 갈라진 석재 외장과 황동 테, 청록색 가슴 핵이 보인다. 얼굴을 2.5배 확대하면 둥근 투구의 검은 가로 홈에 청록색 눈이 좌우 두 개다. 입 중앙에는 세로 발광부가 있고 목 양옆에서 내려온 주름관 두 개는 흉부 앞에 뚫린 채 끝난다. 가시와 둥근 방패도 화면 오른쪽 어깨에 함께 달렸다. 양 주먹은 5배 확대해도 손가락 뿌리가 중앙으로 뭉쳐 엄지와 나머지 네 손가락이 구분되지 않는다."
+      },
+      "sha256": "5e8101def685678278efd73b058f50b508febcbcb7633e9b76580aca97de89ab",
+      "api_sha256": "2f3ce245bbfa7c9fa6871514542f7806d650fbb69806205a1e666d3d9e0957cd",
+      "prompt_id": "8e57722f-602c-46e1-8afd-7fa8fc54eb34"
+    },
+    {
+      "slot": "V04j",
+      "prior": "V04g",
+      "batch": "4",
+      "category": "빌런·인공 위협",
+      "label_ko": "마공학 골렘 · 가슴의 청록빛이 켜지는 순간",
+      "concept_ko": "황동 입 부품과 흉부 소켓에 각각 고정된 두 짧은 관 사이로 가슴 결정이 켜진다. 회색 석회암 어깨에 고른 청록색 반사광이 비친다. 외눈은 결정 쪽으로 향한다. 비교 대상은 작업 난간이다.",
+      "notes_ko": "V04g의 두 단계 시드, 첫 점등과 난간 구도를 유지한다. 입에서 나온 관이 허공에 열린 채 끝나지 않도록 흉부 소켓과 입 쪽 고정점을 함께 그린다. 녹색 철판 위주로 그려진 몸은 회색 석회암과 황동 연결부로 명확히 적었다.",
+      "tags": "safe, no humans, solo, carved stone, weathered limestone, chipped edges, rough texture, brass joints, monoeye, domed head, dark horizontal visor slot, single round cyan eye, paired ribbed power hoses, brass sockets, spiked shoulder, round shoulder shield, asymmetrical shoulders, glowing crystal, tilting head, upper body, low angle, factory, assembly line, safety railing, amber light, turquoise glow",
+      "sentence": "A massive industrial automaton of rough grey limestone tilts its domed helmet over its chest, a single round cyan eye in a dark horizontal visor slot watching a crystal flare between two short ribbed power hoses bolted to the brass mouthpiece at the top and locked into brass sockets on the upper chest at the bottom, its head two times the height of the safety railing below and its broad upper body filling three quarters of the frame. A turquoise glow from the crystal spreads across the porous stone as amber light falls on the shoulders, outlining the spikes on the left and the round shield on the right, catching the chipped limestone edges and brass joints above the assembly line.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216251602,
+      "fine_seed": 1216281602,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216251602,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216281602,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "깎이고 갈라진 회색 석재와 황동 단자, 청록색 가슴 결정의 대비가 선명하고 가로 홈의 외눈도 하나다. 얼굴과 목을 3배 확대하면 입 양옆 황동 고리에서 나온 굵은 두 관은 얼굴 옆을 따라 위로 휜다. 목 아래에는 별도의 가는 선만 보이고 흉부의 황동 소켓은 비어 있어 요청한 양 끝 고정이 확인되지 않는다. 양쪽 어깨에도 모두 가시가 솟았다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "깎이고 갈라진 회색 석재와 황동 단자, 청록색 가슴 결정의 대비가 선명하고 가로 홈의 외눈도 하나다. 얼굴과 목을 3배 확대하면 입 양옆 황동 고리에서 나온 굵은 두 관은 얼굴 옆을 따라 위로 휜다. 목 아래에는 별도의 가는 선만 보이고 흉부의 황동 소켓은 비어 있어 요청한 양 끝 고정이 확인되지 않는다. 양쪽 어깨에도 모두 가시가 솟았다."
+      },
+      "second": {
+        "verdict": "reject",
+        "reason": "갈라지고 패인 회색 석재와 황동 테, 청록빛 가슴 결정이 선명하다. 둥근 투구를 숙인 자세와 검은 가로 홈 오른쪽의 외눈 하나가 읽힌다. 상체가 화면 높이의 80% 이상을 채우지만 작업 난간이 보이지 않아 머리와 난간의 크기 비교가 어렵다. 2배 확대하면 입 양쪽 황동 부품에 달린 주름관이 위로 휘어 얼굴 옆으로 사라진다. 흉부 위 황동 소켓들은 빈 채로 남아 입과 가슴 사이의 연결이 보이지 않는다. 양쪽 어깨에 모두 가시가 솟아 반대쪽 원형 방패가 구별되지 않는다. 양손은 화면 밖이다."
+      },
+      "sha256": "bc30c74d9e5a83b3a65825d37fa5ea8293190570c895b94758f19845ec696576",
+      "api_sha256": "69d25611cd75b41fe91c428e164083757d073c880e9626b44775105820fabfe3",
+      "prompt_id": "d51a260d-b71d-4052-8313-2db9ddd25423"
+    },
+    {
+      "slot": "V04k",
+      "prior": "V04h",
+      "batch": "5",
+      "category": "빌런·인공 위협",
+      "label_ko": "마공학 골렘 · 정비교 위에 드리운 석회암 어깨",
+      "concept_ko": "낮은 시점의 정비교. 승강기 문 옆을 내려다보며 몸을 돌리는 외눈 골렘을 본다. 한쪽 어깨에만 석재 가시가 있고 반대쪽은 황동 테를 두른 매끈한 원형 석재 방패다. 짧은 동력관이 입과 가슴 위의 단자를 잇는다.",
+      "notes_ko": "V04h의 두 단계 시드와 정비교, 노란 승강기, 청록빛 노심을 유지한다. 양쪽 어깨에 복제된 가시는 한쪽에만 한정하고 맞은편은 둥근 황동 테와 석회암 방패로 분리한다. 녹색 철판 대신 석재의 질감을 먼저 명시하고 관의 양 끝을 황동 단자에 연결한다.",
+      "tags": "safe, no humans, solo, stone statue, carved limestone, craggy stone, cracked stone texture, brass joints, domed head, dark horizontal visor slot, single round cyan eye, twin ribbed power hoses, asymmetrical shoulders, round shoulder shield, turquoise chest core, turning, looking down, upper body, low angle, three-quarter view, industrial catwalk, yellow elevator door, amber rim light, turquoise glow",
+      "sentence": "A colossal automaton hewn from rough grey limestone turns toward the low camera beside the yellow elevator door on a factory catwalk, its broad upper body filling three quarters of the frame with a domed helmet three times the height of the door and a single round cyan eye looking down through a dark horizontal visor slot. The turquoise glow from its chest crystal spills across the railing and lights two short ribbed power hoses firmly linking the brass mouthpiece to the sockets on the upper chest, while amber light falls on the shoulders revealing stone spikes on the left and a smooth round shield of solid limestone with a brass rim on the right.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216760201,
+      "fine_seed": 1216790201,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216760201,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216790201,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "금이 간 회색 외장과 황동색 하관, 청록빛 외눈과 가슴 핵이 선명하다. 그러나 얼굴을 3배 확대하면 하관 양쪽의 두 주름관 끝이 가슴판 위 허공에서 정면을 향해 열려 있다. 오른쪽 원형 방패 위에도 가시가 솟았고, 뒤의 노란 승강기 문이 머리보다 크게 보여 요청한 규모가 사라졌다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "금이 간 회색 외장과 황동색 하관, 청록빛 외눈과 가슴 핵이 선명하다. 그러나 얼굴을 3배 확대하면 하관 양쪽의 두 주름관 끝이 가슴판 위 허공에서 정면을 향해 열려 있다. 오른쪽 원형 방패 위에도 가시가 솟았고, 뒤의 노란 승강기 문이 머리보다 크게 보여 요청한 규모가 사라졌다."
+      },
+      "second": {
+        "verdict": "reject",
+        "reason": "몸을 비스듬히 돌려 아래를 보는 자세와 둥근 투구의 검은 가로 홈 속 청록색 외눈 하나가 분명하다. 금이 간 회색 석재와 황동, 밝은 가슴 핵도 구별된다. 2.5배 확대하면 입 양옆의 두 주름관이 흉부 위에서 모두 뚫린 채 끝나고 가슴 단자에 연결되지 않는다. 화면 오른쪽 황동 테의 둥근 방패 뒤에도 가시가 두 개 솟아 양쪽 모두 가시 견갑이다. 상체가 화면 절반 이상이지만 뒤의 노란 승강기 문이 화면 아래까지 이어져 머리 높이 약 400px를 훨씬 넘는다. 정비교 난간은 보이지 않으며 양손은 화면 밖이다."
+      },
+      "sha256": "6de5770109ffbe38c7d857ff1fda4d570cfb05301f55ea49df0e70f9bdd5318a",
+      "api_sha256": "705453bd898dfd35a87210396ece5609d201ab3101ce8b4b053c559a4ed358d7",
+      "prompt_id": "272218d5-104f-45aa-8fc2-165fdef10993"
+    },
+    {
+      "slot": "V04l",
+      "prior": "V04i",
+      "batch": "6",
+      "category": "빌런·인공 위협",
+      "label_ko": "마공학 골렘 · 출고문 외눈 형상 비교",
+      "concept_ko": "지게차와 출고문, 금빛 역광 속 첫걸음은 유지한다. 거칠고 옅은 석회암 덩어리와 황동 연결 부위, 입 중앙에서 바로 내려가 청록 결정 양옆으로 들어가는 주름관 두 줄, 외눈, 비대칭 양어깨를 확인한다.",
+      "notes_ko": "V04i에서 눈이 둘로 나왔다. 2-5-2절에 따라 외눈을 유도하는 zaku ii 태그 하나만 더한다. 이전 컷의 긍정 두 문장과 나머지 태그, 부정, 두 단계 시드와 모든 샘플링 설정을 그대로 둔다. 석재와 황동을 여러 번 쓴 기존 지시를 유지하고 녹색 도장으로 바뀌는지 살핀다.",
+      "tags": "safe, no humans, solo, zaku ii, stone construct, carved limestone, rough stone texture, ochre brass joints, monoeye, domed head, dark horizontal visor slot, single round cyan eye, ribbed power hoses, spiked shoulder, round shoulder shield, asymmetrical shoulders, turquoise chest core, broad torso, thick legs, stepping forward, full body, from below, foreshortening, factory gate, yellow forklift, dust in the light, golden backlight, turquoise glow",
+      "sentence": "A towering industrial stone construct carved from massive blocks of pale chipped limestone takes its first step through the factory gate toward the low camera, its broad torso and thick legs filling the frame at six times the height of the yellow forklift in the foreground, both fists and feet in view. Golden light from behind traces a domed helmet with a single round cyan eye in a dark horizontal visor slot and two thick ribbed power hoses hanging straight down from the mouthpiece into the chest on either side of a glowing turquoise crystal, lighting up the rough limestone grain, brass joints, shoulder spikes on the left of the image and a round shield on the opposite shoulder to the right.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, text",
+      "seed": 1216251601,
+      "fine_seed": 1216281601,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216251601,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216281601,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "가로 홈의 청록색 눈이 하나로 바뀌었고 양어깨도 한쪽에만 가시가 있는 비대칭이다. 그러나 양 주먹을 각각 5배 확대하니 검은 주름이 중앙 한 점으로 모이며 네 손가락의 뿌리가 한 덩어리로 뭉쳤다. 입 부품에 연결된 두 주름관은 가슴 결정 양옆을 지나 몸통 외곽 뒤로 굽어 흉부 단자와 만나는 지점이 보이지 않는다. 전신은 석회암보다 진녹색 도장 금속으로 읽힌다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "가로 홈의 청록색 눈이 하나로 바뀌었고 양어깨도 한쪽에만 가시가 있는 비대칭이다. 그러나 양 주먹을 각각 5배 확대하니 검은 주름이 중앙 한 점으로 모이며 네 손가락의 뿌리가 한 덩어리로 뭉쳤다. 입 부품에 연결된 두 주름관은 가슴 결정 양옆을 지나 몸통 외곽 뒤로 굽어 흉부 단자와 만나는 지점이 보이지 않는다. 전신은 석회암보다 진녹색 도장 금속으로 읽힌다."
+      },
+      "second": {
+        "verdict": "reject",
+        "reason": "둥근 투구의 가로 홈 오른쪽에 청록색 외눈 하나가 보인다. 강한 역광 속에서 굵은 몸통과 다리로 출고문을 내딛는 전신은 화면 높이의 약 82%이며 지게차의 약 3.8배다. 2배 확대하면 입 양쪽에서 황동색 주름관 두 줄이 내려오지만 가슴 결정 옆을 지나 몸통 뒤로 감겨 흉부 접속점은 확인되지 않는다. 화면 오른쪽에만 가시가 있고 왼쪽은 휘어진 덮개로 둥근 방패 모양은 약하다. 청록색 핵은 남았으나 외장은 녹색 도장과 리벳이 덮고 석회암 질감은 사라졌다. 특히 양 주먹을 5배 확대하면 검은 장갑의 주름이 한 점으로 뭉치고 손가락이 붙어 엄지와 네 손가락을 각각 구분할 수 없다."
+      },
+      "sha256": "ac81851ba41c16f1184198a72859e2cc6ee470cd182a72694d19b0203e67a785",
+      "api_sha256": "2b15d836b3e751c16198f911ef1a432c6775d13ff7ca629051742bc122e7889d",
+      "prompt_id": "c91df99b-d16f-45db-b716-e6a6b33dbe93"
     }
   ],
   "guide_sha256_by_batch": {
     "G": "8bd08aa0766b9e3eb9df46a8bf8ac358f92052d1091fd5cdcededf231aef1e6b",
     "Z": "8aeb178de23c3aaa69059f9944dcbd4131b1f1f88dd7916f0f0117aad26c99f6",
-    "B": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197"
+    "B": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197",
+    "2": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197",
+    "3": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197",
+    "4": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197",
+    "5": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197",
+    "6": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197"
   }
 }

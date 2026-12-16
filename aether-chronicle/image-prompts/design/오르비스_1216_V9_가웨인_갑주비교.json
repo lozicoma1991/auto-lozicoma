@@ -6,7 +6,7 @@
   "source_plan": "designs_15칸.json",
   "source_plan_sha256": "e0df0ca01c44ea26caf729905b0289cc13c999ee66c064bd1cc9fdce9be41dce",
   "guide_sha256": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197",
-  "comment": "가웨인 N01 외형을 참고했다. 시드 쌍마다 외장 묘사만 바꿨다. 흰 바탕 전신은 작가 지정이다. 비교용 표본과 두 시점 통과본을 구분한다. 나노 단독도 2-5-1절의 제작 기준으로 검수했다. C는 2-5-2 추가로 사전 대조 때 멈춰 미접수. E부터는 첫 시드를 고정한 후속 시안이다.",
+  "comment": "가웨인 N01 외형을 참고했다. 시드 쌍마다 외장 묘사만 바꿨다. 흰 바탕 전신은 작가 지정이다. 비교용 표본과 두 시점 통과본을 구분한다. 나노 단독도 2-5-1절의 제작 기준으로 검수했다. C는 2-5-2 추가로 사전 대조 때 멈춰 미접수. E부터는 첫 시드를 고정한 후속 시안이다. 8은 K21f와 시드·부정문·샘플러를 고정한 가웨인 복장 시안이다. 근위 정복, 출동 제복, 장교 코트의 재단과 외장 배치를 비교했다.",
   "designs": [
     {
       "slot": "K21a",
@@ -301,11 +301,159 @@
       "sha256": "bfac2c5f81bed6f755adae8ec63e473871b422d3cef260e3c4ab32672a5004cb",
       "api_sha256": "c19cd58dbf16c6fee718447426dd308a3ef61df70eff28a35e4de9015b3ba896",
       "prompt_id": "640963d0-7811-40b4-8de0-158da29dd453"
+    },
+    {
+      "slot": "K21g",
+      "prior": "K21f",
+      "batch": "8",
+      "category": "인물·기사 갑옷",
+      "label_ko": "가웨인 · 아이보리 근위 정복",
+      "concept_ko": "가웨인 흰 배경 전신. 금발·푸른 눈·넓은 어깨·은빛 외장·금빛 노심을 유지한다. 허리를 잡은 아이보리 재킷과 짙은 남색 정장 바지. 은빛 쇄골 장식 사이의 금빛 노심이 제복의 여밈을 겸한다.",
+      "notes_ko": "K21f의 두 시드와 실행값, 흰색 배경을 고정했다. 라운즈와 극장판 의상의 좁은 허리, 긴 선, 절제된 배색을 가웨인의 복장에 적용했다. 허리를 잡은 아이보리 재킷과 짙은 남색 정장 바지. 은빛 쇄골 장식 사이의 금빛 노심이 제복의 여밈을 겸한다.",
+      "tags": "safe, 1boy, adult, solo, handsome, tall, broad shoulders, short blonde hair, blue eyes, slight smile, bare neck, ivory officer jacket, open standing collar, silver chest clasp, glowing golden core on chest, fine panel lines, navy pressed trousers, gold piping, short white gloves, silver-capped dress boots, relaxed stance, looking at viewer, full body, from front, white background, studio lighting",
+      "sentence": "An adult man with short blonde hair and blue eyes wears a fitted ivory officer jacket with a low standing collar, long tailored sleeves and small brushed silver yokes that meet at a glowing golden core fitted into the chest clasp, with fine panel lines traced across the silver. Bright studio light shows the pressed creases of his dark navy trousers and narrow gold piping following the jacket seams as his right hand hangs beside his thigh and his left hand touches the jacket at his waist, white background full body view from his hair to the soles of his boots.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple boys, crowd, beard, text",
+      "seed": 1216862101,
+      "fine_seed": 1216892101,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216862101,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216892101,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "아이보리 재킷의 허리선과 금빛 여밈은 유지할 요소다. 원본 확대에서 내린 오른손의 엄지와 몸쪽 손가락 뿌리가 겹쳐 붙고 손끝도 구분되지 않아 전달 기준 미달이다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "아이보리 정복과 금빛 노심, 흰 바탕 전신은 읽히나 화면 왼쪽 아래로 내린 장갑 손의 손가락 뿌리가 뭉개지고 엄지가 분명히 분리되지 않는다."
+      },
+      "second": {
+        "verdict": "pass",
+        "reason": "아이보리 정복의 넓은 어깨선과 두 줄 단추가 허리로 좁아지고, 긴 옆자락과 감색 바지·은빛 장화가 다리선을 살린다. K21f보다 상체는 날렵하다. 드러난 목과 깃, 팔꿈치의 천 주름이 자연스럽다. 금빛 노심은 어깨에서 내려온 금색 끈을 고정하는 해 모양 여밈으로 읽히고 은빛 쇄골 외장은 약하다. 확대하면 허리에 댄 왼손은 엄지와 네 손가락이 선명하다. 내린 오른손은 엄지 뒤로 손끝이 겹쳐 전부 셀 수 없다. 흰 바탕에 머리와 양 발끝이 모두 들어오고 큰 문자나 잡티가 없다."
+      },
+      "sha256": "150a991aa37201874d5afeab26d43f2dda1cb075b5f024cb666992a54ffdc9a7",
+      "api_sha256": "109095a4157ad9c94a3fd215a6e0b1c9632f1dafa34b1205a09f657bc7c90edb",
+      "prompt_id": "da22c536-9eef-4d4d-a737-c812f4c5115f"
+    },
+    {
+      "slot": "K21h",
+      "prior": "K21f",
+      "batch": "8",
+      "category": "인물·기사 갑옷",
+      "label_ko": "가웨인 · 먹남색 출동 제복",
+      "concept_ko": "가웨인 흰 배경 전신. 금발·푸른 눈·넓은 어깨·은빛 외장·금빛 노심을 유지한다. 사선으로 여미는 먹남색 능직 제복. 은빛 흉부 외장과 장갑은 직물 위에 얹고 팔꿈치와 허리의 주름이 보이게 둔다.",
+      "notes_ko": "K21f의 두 시드와 실행값, 흰색 배경을 고정했다. 라운즈와 극장판 의상의 좁은 허리, 긴 선, 절제된 배색을 가웨인의 복장에 적용했다. 사선으로 여미는 먹남색 능직 제복. 은빛 흉부 외장과 장갑은 직물 위에 얹고 팔꿈치와 허리의 주름이 보이게 둔다.",
+      "tags": "safe, 1boy, adult, solo, handsome, tall, broad shoulders, short blonde hair, blue eyes, slight smile, bare neck, ink navy field uniform, tailored short jacket, diagonal closure, standing collar, brushed silver chest shell, glowing golden core on chest, fine panel lines, gray straight trousers, black gloves, silver-capped boots, relaxed stance, looking at viewer, full body, from front, white background, studio lighting",
+      "sentence": "An adult man with short blonde hair and blue eyes wears an ink navy twill jacket cut close at the waist with a diagonal closure, one compact brushed silver shoulder shell and a detachable silver breastpiece fitted high on his chest with fine panel lines converging on a glowing golden core. Bright studio light shows folds at the elbows and the side of the jacket, pressed slate trousers and a pair of tall silver capped boots as his right hand hangs beside his thigh and his left hand touches the fabric at his waist, white background full body view from his hair to the soles of his boots.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple boys, crowd, beard, text",
+      "seed": 1216862101,
+      "fine_seed": 1216892101,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216862101,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216892101,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "먹남색 제복과 은색 어깨 외장 및 금빛 노심은 선명하나 화면 왼쪽 아래로 내린 장갑 손은 손가락 뿌리가 뒤엉켜 엄지와 손가락 구분이 어렵다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "먹남색 제복과 은색 어깨 외장 및 금빛 노심은 선명하나 화면 왼쪽 아래로 내린 장갑 손은 손가락 뿌리가 뒤엉켜 엄지와 손가락 구분이 어렵다."
+      },
+      "second": {
+        "verdict": "reject",
+        "reason": "먹남색 재킷과 회색 바지의 곧은 선, 넓은 어깨에서 허리로 좁아지는 재단에 K21f의 체격이 살아 있다. 금빛 노심을 두른 은빛 흉판과 양쪽 견갑이 직물 위에 얹히고 목과 손목, 팔꿈치 주름이 보여 착용 경계가 분명하다. 사선 여밈은 약하다. 흰 바탕 전신에 큰 문자나 잡티는 없다. 왼손은 다섯 손가락이 구분되지만 내린 오른손을 10배 확대하면 세로로 뻗은 엄지 뒤로 둥근 손끝 네 개가 겹겹이 돌출되고 그 밑에 긴 손끝 하나가 더 있어 여섯 손가락으로 읽힌다."
+      },
+      "sha256": "b67001351bda763c20fb541ad2f313b41c2dcb47b172b3939c9e3d2b358e09eb",
+      "api_sha256": "75b55a5250466586f69d2a9f7cbfb9e096dd1e8a9569e4c96ba5e5453be46bd7",
+      "prompt_id": "bdafaadf-9ffc-43f6-8fcd-a74ea47a4cb9"
+    },
+    {
+      "slot": "K21i",
+      "prior": "K21f",
+      "batch": "8",
+      "category": "인물·기사 갑옷",
+      "label_ko": "가웨인 · 와인색 장교 코트",
+      "concept_ko": "가웨인 흰 배경 전신. 금발·푸른 눈·넓은 어깨·은빛 외장·금빛 노심을 유지한다. 허리를 잡은 와인색 장교 코트. 흉부의 금빛 노심과 어깨·팔뚝의 두터운 유은 외장에서도 코트의 재단이 읽히게 한다.",
+      "notes_ko": "K21f의 두 시드와 실행값, 흰색 배경을 고정했다. 라운즈와 극장판 의상의 좁은 허리, 긴 선, 절제된 배색을 가웨인의 복장에 적용했다. 허리를 잡은 와인색 장교 코트. 흉부의 금빛 노심과 어깨·팔뚝의 두터운 유은 외장에서도 코트의 재단이 읽히게 한다.",
+      "tags": "safe, 1boy, adult, solo, handsome, tall, broad shoulders, short blonde hair, blue eyes, slight smile, bare neck, wine red officer coat, tailored long coat, knee length, charcoal trousers, open standing collar, flowing silver grain, solid silver shoulder shells, silver forearm shells, glowing golden core on chest, fine panel lines, black gloves, silver-capped boots, relaxed stance, looking at viewer, full body, from front, white background, studio lighting",
+      "sentence": "An adult man with short blonde hair and blue eyes wears a fitted wine red coat with two long front hems falling to the knees and a broad silver breastpiece inset with a glowing golden core and fine panel lines at the opening of the coat. Bright studio light picks out long metal striations sweeping across his thick silver shoulder and forearm shells and the folds of wool between them as his right hand hangs beside his thigh and his left hand touches the coat at his waist, white background full body view from his hair to the soles of his boots.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple boys, crowd, beard, text",
+      "seed": 1216862101,
+      "fine_seed": 1216892101,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1216862101,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1216892101,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "긴 코트 자락과 은빛 외장의 착용 경계가 분명하다. 내린 오른손의 엄지 아래로 나머지 손가락 끝이 한 덩어리로 이어져 손 형태가 확인되지 않아 전달 기준 미달이다. 전투용 유은 표면의 긴 결도 약하다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "와인색 장교 코트와 금빛 노심, 은색 외장이 보이나 화면 왼쪽 아래 장갑 손의 손가락이 한 덩어리처럼 붙어 구분되지 않는다. 별도 소견: 은빛 어깨와 가슴 외장은 옷 위에 착용한 판으로 읽히나 전투용 유은의 흐르다 굳은 긴 결과 두께는 이 코트 시안만으로 충분히 확인되지 않는다."
+      },
+      "second": {
+        "verdict": "pass",
+        "reason": "세운 깃과 넓은 어깨에서 허리를 조이고 종아리까지 양쪽 자락이 벌어지는 와인색 코트다. 긴 재단선과 검은 바지, 은빛 장화가 전신 비례를 살린다. 금빛 가슴 노심과 은빛 외장이 열린 깃의 맨살 및 팔꿈치 직물과 구별된다. 어깨와 팔뚝에는 곡선으로 겹친 판과 홈이 확인되지만 유은갑의 무거운 두께나 판 표면에 흐른 긴 은빛 결은 약하다. 복장 시안으로 통과한다. 확대하면 내린 오른손은 엄지가 분리되고 다른 손끝이 겹친다. 허리에 쥔 왼손은 굽힌 네 손가락이 보이고 엄지는 안쪽에 가려졌다. 흰 바탕에 머리와 두 장화가 온전히 담기고 큰 문자나 잡티가 없다."
+      },
+      "sha256": "66c343da9ceffce0bf0defb6d2e9bc6e487161ac1f6a438d9531809bf6d950e1",
+      "api_sha256": "121f281d7092457ee97f63697e1ab3499e373fc7a7f3f7c3e2df3a5eecde206c",
+      "prompt_id": "29df848f-c904-4825-8957-53d5c6511d43"
     }
   ],
   "guide_sha256_by_batch": {
     "A": "8aeb178de23c3aaa69059f9944dcbd4131b1f1f88dd7916f0f0117aad26c99f6",
     "E": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197",
-    "M": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197"
+    "M": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197",
+    "8": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197"
   }
 }

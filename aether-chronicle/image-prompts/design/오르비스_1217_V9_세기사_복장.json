@@ -1,0 +1,212 @@
+{
+  "project": "에테르 크로니클 오르비스",
+  "status": "아서·랜슬롯·코넬리아 복장 · 두 시점 검수 〔12월 17일 시안〕",
+  "model": "DeltaMix 3.8B V9.safetensors",
+  "local_model_sha256": "506485DEE51B54F103491C05B273BBACDEC759285E132DE62B0FDFCDC6A50CD2",
+  "source_plan": "designs_15칸.json",
+  "source_plan_sha256": "e0df0ca01c44ea26caf729905b0289cc13c999ee66c064bd1cc9fdce9be41dce",
+  "guide_sha256": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197",
+  "comment": "기존 N01 기준 외형과 첫 시드를 사용했다. 둘째 시드는 새로 정했다. 왕실 의전 예복, 국경 호송 재킷, 선봉 지휘복을 제작했다. 아서는 첫 예복의 전통 기사 실루엣을 의전 코트드레스로 한 번 수정했다. 접수 입력은 Astra 연출과 Sol 조립을 검증했다.",
+  "designs": [
+    {
+      "slot": "K20g",
+      "prior": "D20_N01",
+      "batch": "9",
+      "category": "인물·복장",
+      "label_ko": "아서 · 청색 왕실 의전 예복",
+      "concept_ko": "의전 행렬을 맞아 가슴에 손을 얹고 한 걸음 비켜서는 근위기사단장. 허리에서 넓게 펴지는 청색 맞주름이 은빛 흉갑 아래로 이어진다.",
+      "notes_ko": "N01의 땋은 번과 푸른 리본, 솟은 한 가닥과 녹안을 유지한다. 허벅지의 넓은 외장을 걷어 내고 흉갑은 짧게 끝낸다. 오른손은 노심 왼쪽에 대고 왼손은 옆 주름을 조금 들어 구두 앞을 비운다.",
+      "tags": "safe, 1girl, adult, solo, mature female, blonde hair, braided bun, blue ribbon, ahoge, sidelocks, green eyes, fair skin, slender, serious, royal blue dress, high collar, long sleeves, pleated skirt, silver breastplate, silver forearm guards, white gloves, navy ankle boots, glowing blue chest core, hand on chest, standing, full body, white background, soft studio lighting",
+      "sentence": "In an eye-level full body view, a slender adult woman with fair skin, green eyes, blonde sidelocks and a blonde braided bun tied with a blue ribbon, one fine strand curling upright, meets the viewer with quiet gravity as her white-gloved right hand rests flat against the left side of her chest beside the core and her left hand lifts one side fold of her royal blue dress just clear of her forward boot. Against a white background, soft studio light from the left reveals the high collar and fitted cloth sleeves, deep box pleats opening from the waist to a narrow ivory hem above navy ankle boots, and long flowing silver grain on the short silver breastplate and silver forearm guards, with fine panel lines spreading from a small sapphire blue core at the center of her chest.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "seed": 1208102001,
+      "fine_seed": 1208132001,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208102001,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208132001,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "금발과 녹안, 청색 긴 의복과 흰 배경 전신은 보이나 짧은 흉갑·팔 외장이 매끈한 판과 리벳으로 읽혀 옛 기사 판금 인상이 강하고 노심은 손에 가려져 있다. 가슴 손은 엄지와 편 손가락이 보이고 치맛자락 손은 쥔 부분이 가려진다. N01 원본은 찾지 못해 직접 대조하지 못했다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "금발과 녹안, 청색 긴 의복과 흰 배경 전신은 보이나 짧은 흉갑·팔 외장이 매끈한 판과 리벳으로 읽혀 옛 기사 판금 인상이 강하고 노심은 손에 가려져 있다. 가슴 손은 엄지와 편 손가락이 보이고 치맛자락 손은 쥔 부분이 가려진다. N01 원본은 찾지 못해 직접 대조하지 못했다."
+      },
+      "second": {
+        "verdict": "reject",
+        "reason": "아서의 땋아 올린 금발과 솟은 한 가닥, 푸른 리본과 녹안이 보인다. 높은 깃과 잘록한 허리 아래 청색 치마가 넓게 펴지고 한쪽 자락을 살짝 들어 발을 비키는 의전 동작이 분명하다. 확대하면 가슴에 댄 오른손은 엄지와 네 손가락이 구분되고 왼손은 엄지와 굽힌 손가락 일부가 치맛자락을 집어 나머지가 가려진다. 푸른 노심은 손끝 아래 일부 보이지만 흉갑과 팔뚝은 리벳으로 고정한 매끈한 은판이고 허리 양쪽에는 검은 가죽 고정끈과 버클이 달렸다. 흉갑의 푸른 무늬는 장식으로 읽히며 노심에서 뻗는 발광 이음선과 흐르다 굳은 은빛 결이 없어 2-5-1절의 중세 판금 반려 조건에 해당한다. 흰 바탕에 전신이 들어오고 큰 문자나 잡티는 없다."
+      },
+      "sha256": "21e6ed6e0213be603bd5337b51c22b287ebd69f714314df498164e6bb8a8ce02",
+      "api_sha256": "09369e5bf415635f1caa6a1bbe690bc7e39fa3b0b27951cdc1eac494b7103c1c",
+      "prompt_id": "5b598469-d9af-4a53-b01e-8a468faacf06"
+    },
+    {
+      "slot": "K22g",
+      "prior": "D22_N01",
+      "batch": "9",
+      "category": "인물·복장",
+      "label_ko": "랜슬롯 · 국경 경비대 호송 재킷",
+      "concept_ko": "호송 대열 반 발 앞에서 측면을 살피며 잠시 정지를 알리는 백기사. 엉덩이까지 오는 푸른 방풍 재킷과 좁아지는 바짓단으로 빠르게 방향을 바꿀 다리를 드러낸다.",
+      "notes_ko": "설정집의 짧은 짙은 보라 머리와 푸른 겉옷을 기준으로 N01의 웨이브와 쓸어 넘긴 앞머리, 보라 눈과 우수 어린 인상을 남긴다. 은백 외장은 어깨와 가슴 윗선에서 끊고 팔꿈치는 천으로 접힌다. 오른손은 정지 신호, 왼손은 옷깃의 송신 버튼을 맡는다.",
+      "tags": "safe, 1boy, adult, solo, male focus, mature male, tall, lean, dark purple hair, short hair, wavy hair, swept bangs, purple eyes, straight eyebrows, handsome, melancholic, cobalt blue patrol jacket, high collar, silver shoulder guards, glowing cyan chest core, black gloves, charcoal cargo pants, black boots, stop gesture, looking to the side, three-quarter view, full body, white background, studio lighting",
+      "sentence": "Seen from head to toe at eye level in three-quarter view, a tall lean adult man with short wavy dark purple hair swept off his brow, straight eyebrows and pensive purple eyes glances sharply to his right, his right hand raised palm outward at shoulder height to signal a halt and his left hand pressing the radio switch on his high collar. Against a white background, cool studio light from above catches the swept layers of his silver shoulder guards and fine panel lines running from a cyan core at mid-chest along the narrow silver yoke, while his hip-length cobalt blue patrol jacket creases at the elbows above black gloves and splits at the sides over tapered charcoal cargo pants tucked into black boots.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple boys, crowd, beard, text",
+      "seed": 1208102201,
+      "fine_seed": 1208132201,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208102201,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208132201,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "통과",
+      "reason": "짙은 보라색 머리와 청색 재킷, 은색 어깨 외장과 청록 노심이 보이며 전신이 담겼다. 정지 손은 엄지와 네 손가락이 분리되고 다른 손은 송신기를 쥐어 일부 가려진다. N01 원본 직접 대조는 못했다.",
+      "first": {
+        "verdict": "pass",
+        "reason": "짙은 보라색 머리와 청색 재킷, 은색 어깨 외장과 청록 노심이 보이며 전신이 담겼다. 정지 손은 엄지와 네 손가락이 분리되고 다른 손은 송신기를 쥐어 일부 가려진다. N01 원본 직접 대조는 못했다."
+      },
+      "second": {
+        "verdict": "pass",
+        "reason": "랜슬롯의 짧고 짙은 보라색 웨이브와 날카로운 시선, 키가 크고 날렵한 체격이 살아 있다. 올린 오른손은 확대하면 엄지와 네 손가락이 분리된다. 왼손은 굽힌 네 손가락으로 옷깃의 무전기를 쥐고 엄지는 기기 뒤로 가려진다. 정지 신호와 무전 동작이 함께 읽힌다. 허리까지 오는 코발트 재킷과 팔꿈치 주름, 폭을 좁혀 장화에 넣은 카고 바지가 호송복에 어울린다. 은빛 견갑과 푸른 가슴 노심, 양옆의 청록색 발광선이 천 위에서 구별된다. 견갑은 매끈해 유은갑의 두꺼운 결은 약하다. 호송복 시안으로 통과한다. 어깨 표장은 작고 흰 배경에 머리와 두 장화까지 담겼으며 큰 문자나 잡티가 없다."
+      },
+      "sha256": "3715acf3f0ee6ebfcc1165eeb753994eab6e6d73e80f3b58d731e00f65574afb",
+      "api_sha256": "a91005ed752be6868460a8e8f0bab358f8830e7d817e6e117de3c5d453882812",
+      "prompt_id": "a2642145-7649-4c05-821e-6718ce4bc9cc"
+    },
+    {
+      "slot": "K05g",
+      "prior": "D05_N01",
+      "batch": "9",
+      "category": "인물·복장",
+      "label_ko": "코넬리아 · 심홍색 선봉 지휘복",
+      "concept_ko": "선두에서 진출 방향을 짚는 사령관. 짙은 붉은 군복의 사선 여밈과 뒤로 길게 갈라진 자락을 흰 망토 안쪽에 또렷이 드러낸다.",
+      "notes_ko": "N01의 긴 자홍 직모와 날카로운 보라 눈, 흰 바지와 검은 장화를 유지한다. 군복 색은 설정집을 따라 짙은 붉은색으로 두고 금장은 가장자리로 좁혔다. A01R2의 푸른 노심과 유은갑 결은 상체 일부에 남긴다. 왼손은 허리를 받치고 오른팔은 화면 옆으로 뻗어 얼굴과 겹치지 않는다.",
+      "tags": "safe, 1girl, adult, solo, mature female, tall female, long straight magenta hair, parted bangs, sidelocks, sharp purple eyes, eyeliner, stern, dark crimson military jacket, gold piping, long coattails, high collar, white cape, white gloves, white trousers, black thigh boots, silver shoulder guards, glowing blue chest core, hand on hip, pointing sideways, full body, white background, studio lighting",
+      "sentence": "In a full body view from slightly below eye level, a tall adult woman with waist-length straight magenta hair, parted bangs and sharp purple eyes lined in black plants her boots apart and looks firmly along her outstretched right arm, her white-gloved right hand pointing to the side at shoulder height and her left hand braced on her hip. On a white background, strong light from the upper right picks out the gold piping along the diagonal closure of her dark crimson military jacket, its long split tails framing white trousers and black thigh boots beneath a single white cape falling behind her shoulders, while a small blue core centered on her chest lights fine panel lines in the thick silver shoulder guards streaked with long backward sweeps of polished metal.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "seed": 1208100501,
+      "fine_seed": 1208130501,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208100501,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208130501,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "반려",
+      "reason": "긴 자홍 머리와 흰 망토·청색 노심은 보이나 옆을 가리킨 장갑 손에서 접힌 손가락 뿌리가 뭉개져 구분되지 않는다. 상의는 요청한 심홍색보다 짙은 남색으로 보인다. N01 원본 직접 대조는 못했다.",
+      "first": {
+        "verdict": "reject",
+        "reason": "긴 자홍 머리와 흰 망토·청색 노심은 보이나 옆을 가리킨 장갑 손에서 접힌 손가락 뿌리가 뭉개져 구분되지 않는다. 상의는 요청한 심홍색보다 짙은 남색으로 보인다. N01 원본 직접 대조는 못했다."
+      },
+      "second": {
+        "verdict": "reject",
+        "reason": "코넬리아의 긴 자홍색 머리와 날카로운 보라색 눈, 흰 망토와 바지, 검은 긴 장화가 분명하다. 5배 확대하면 방향을 짚는 오른손은 검지와 엄지, 굽힌 세 손가락이 보인다. 허리를 받친 왼손은 네 손가락이 보이고 엄지는 몸 뒤에 가려진다. 좁은 허리에서 긴 자락이 갈라지고 푸른 가슴 노심과 은빛 팔 보호대의 곡선은 선명하다. 그러나 주문의 핵심인 심홍색 사선 여밈 지휘복이 짙은 남색의 두 줄 단추 군복으로 바뀌어 붉은색은 자락 안감에만 남았다. 어깨도 금색 견장과 망토가 덮어 두꺼운 은빛 외장과 노심에서 이어지는 패널 선을 확인할 수 없다. 흰 바탕에 전신이 들어오며 뒷발은 앞 장화에 일부 가려진다. 큰 문자나 잡티는 없다."
+      },
+      "sha256": "0e32cbe627432aeffded1ea4d4ef146ddbcbfae6b44106bf2dd16f4d3e561ddd",
+      "api_sha256": "7903e3be476b1939be030a61fe1bc010317bf12ae14162cb619f019fcea5ab73",
+      "prompt_id": "61c1134e-4194-4ebb-b9eb-a6963d8df63e"
+    },
+    {
+      "slot": "K20h",
+      "prior": "K20g",
+      "batch": "0",
+      "category": "인물·복장",
+      "label_ko": "아서 · 왕청색 왕실 의전 코트드레스",
+      "concept_ko": "왕실 접견 직전, 오른손에 얇은 남색 클러치를 쥐고 내빈을 차분히 맞는다. 왕청색 울의 긴 재단선과 왼쪽 옷깃의 작은 사파이어 빛이 먼저 보인다.",
+      "notes_ko": "K20g 실물에서는 흉갑이 앞섶을 덮고 오른손이 노심과 겹쳤다. 치맛자락을 드는 동작도 겹치마의 폭을 강조했다. 흉갑과 팔 외장, 주름과 배색 밑단, 장화 지시를 빼고 어깨에서 무릎 아래까지 이어지는 재단선과 낮은 굽 구두로 바꿨다. 은빛 CAD는 왼쪽 옷깃의 핀 한 점으로 한정한다. 오른손은 허벅지 옆에서 클러치 윗단을 쥐고 왼손은 허리에 둔다. K20g와 동일 시드 및 부정문으로 비교한다.",
+      "tags": "safe, 1girl, adult, solo, mature female, blonde hair, braided bun, blue ribbon, ahoge, sidelocks, green eyes, fair skin, slender, calm expression, modern royal blue coatdress, fitted waist, narrow lapels, long sleeves, straight skirt, small silver lapel pin, sapphire, navy pumps, holding a navy clutch bag, hand on hip, standing, looking at viewer, full body, white background, soft studio lighting",
+      "sentence": "In an eye-level full body view, a slender adult woman with fair skin, green eyes, blonde sidelocks and a braided blonde bun tied with a blue ribbon, a single strand curving upward, looks calmly at the viewer as her right hand grips the top edge of a slim navy clutch bag beside her right thigh and her left hand rests on her hip. Against a white background, soft studio light from the left reveals the fine wool texture of her modern royal blue coatdress, its smooth natural shoulders, slim sleeves and vertical seams shaping the waist before falling straight to a clean hem just below the knees above plain low-heeled navy pumps, with a tiny glowing sapphire core set in a thin silver CAD pin the size of a shirt button on her narrow left lapel.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "seed": 1208102001,
+      "fine_seed": 1208132001,
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208102001,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208132001,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "review": "통과",
+      "reason": "N01의 금발 땋은 머리와 푸른 리본, 녹안이 유지되고 흰 바탕에 전신이 담겼다. 왕청색 재킷과 치마의 현대 의전복이며 옷깃에 작은 푸른 장식이 보인다. 손은 맨손이고 좌우가 주문과 바뀌었으며 허리 손 엄지와 클러치 손가락 일부는 포즈에 가려진다. 밑단은 직선이 아닌 갈라진 주름형이고 핀의 발광은 뚜렷하지 않다.",
+      "first": {
+        "verdict": "pass",
+        "reason": "N01의 금발 땋은 머리와 푸른 리본, 녹안이 유지되고 흰 바탕에 전신이 담겼다. 왕청색 재킷과 치마의 현대 의전복이며 옷깃에 작은 푸른 장식이 보인다. 손은 맨손이고 좌우가 주문과 바뀌었으며 허리 손 엄지와 클러치 손가락 일부는 포즈에 가려진다. 밑단은 직선이 아닌 갈라진 주름형이고 핀의 발광은 뚜렷하지 않다."
+      },
+      "second": {
+        "verdict": "pass",
+        "reason": "N01의 땋아 올린 금발과 솟은 한 가닥, 긴 옆머리와 푸른 리본, 녹안이 유지된다. 부드러운 미소로 내빈을 맞는 인상이다. 왕청색 두 줄 단추 재킷의 세로 절개가 허리를 잡고 무릎 아래까지 좁아지는 치마와 남색 구두로 이어진다. 일체형 코트드레스보다 재킷과 치마를 맞춘 정장에 가깝고 모직 결은 약하다. 왼쪽 옷깃의 은테 사파이어는 실제 단추와 비슷한 크기이며 발광은 약하다. 양손 역할은 주문과 반대다. 5배 확대하면 허리에 댄 오른손은 네 손가락이 분리되고 엄지는 허리 뒤로 가려진다. 4배 확대하면 남색 클러치 윗단을 쥔 왼손은 엄지가 앞에 보이고 나머지는 가방 뒤에 가려진다. 흰 배경에 머리부터 구두 끝까지 담기며 눈에 띄는 문자나 잡티가 없다."
+      },
+      "sha256": "f0734f3a2efdadabab4ae564b3ea35014a47b411a8547e221b498453228ff6e2",
+      "api_sha256": "217ead39cbacb97f5a07deeb38398fcf999a90583baddda9f743dfbc9d7ea3e8",
+      "prompt_id": "5568f262-7631-4cef-9381-6a4065697b0d"
+    }
+  ],
+  "guide_sha256_by_batch": {
+    "9": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197",
+    "0": "08ab9fa01470c5f60d27a6c28c1dd99ead3068a531e03342f3085bb2060a6197"
+  }
+}

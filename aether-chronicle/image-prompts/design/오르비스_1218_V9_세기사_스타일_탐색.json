@@ -1,0 +1,457 @@
+{
+  "project": "에테르 크로니클",
+  "date": "2026-12-18",
+  "local_model_sha256": "506485DEE51B54F103491C05B273BBACDEC759285E132DE62B0FDFCDC6A50CD2",
+  "candidates": [
+    {
+      "code": "K20i",
+      "character": "아서",
+      "label": "아서 · 새벽 사열의 근위기사단장",
+      "batch": "A18",
+      "prior": "K20h",
+      "original_sha256": "506c28dc07c07fe7ad8fb0452e349dd4dd64d024caabbc08cc5794b9e35c2d60",
+      "prompt_id": "ae724dd5-a70a-44d0-8484-a668f679eed6",
+      "api_sha256": "b9ac9f29a8cc7a4deee49b1f76667ad2d70f9e233f7146769bb32ee815bc4bd3",
+      "seed": 1208102001,
+      "fine_seed": 1208132001,
+      "hair": "흑발 · 옆을 짧게 친 올백",
+      "outfit": "상아색 더블 재킷과 먹색 통바지",
+      "palette": "상아색·먹색·황동",
+      "positive": "safe, 1boy, adult, solo, mature male, male focus, broad shoulders, square jaw, slicked back black hair, undercut, gray eyes, ivory double-breasted jacket, charcoal wide-leg trousers, brass buttons, black dress shoes, holding peaked cap, standing at attention, front view, full body, white background, studio lighting . In a frontal full body view, a broad-shouldered adult male captain of the royal guard with a square jaw, gray eyes and slicked back black hair cut close at the sides looks straight ahead, his left hand cradling an ivory peaked cap at his waist and his right hand curled loosely against the outer trouser seam. Warm dawn light from the right picks out twin rows of brass buttons and three narrow brass cuff stripes on his ivory double-breasted jacket, the cropped hem meeting charcoal wide-leg trousers pressed into sharp creases above polished black dress shoes against a white background.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple boys, crowd, beard, text",
+      "model": "DeltaMix 3.8B V9.safetensors",
+      "resolution": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208102001,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208132001,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "verdict": "pass",
+      "first": "흑발 올백의 각진 얼굴과 넓은 어깨, 상아색 더블 재킷·먹색 통바지가 정모와 함께 선명하다. 정모를 든 손과 늘어뜨린 손은 굽거나 가려져 다섯 손가락 전체는 확인되지 않는다. 전신 여백이 있고 몸의 흰 액체 자국은 보이지 않는다. 세 안 중 유일한 남성형이며 밝은 재킷과 넓은 바지가 다른 두 안과 뚜렷이 구분된다.",
+      "second": "K20h의 금발을 올린 여성과 왕청색 치마 정장에서, 옆머리를 짧게 친 흑발 올백과 각진 턱·넓은 어깨의 성인 남성으로 바뀌었다. 상아색 더블 재킷에 두 줄 황동 단추와 소매 줄이 있고 먹색 통바지가 검은 구두까지 곧게 떨어진다. 정면에서 정모를 받쳐 든 사열 자세가 선명하다. 확대하면 왼손 네 손가락은 구분되고 엄지는 모자챙에, 느슨하게 굽힌 오른손은 엄지 외 일부 손끝이 바지 옆에서 겹쳐 가려진다. 흰 배경에 전신이 온전히 담겼고 큰 글자나 흰 액체 자국은 없다.",
+      "resolution_note": null,
+      "drive": "10PGZiHdO0oDjvxvWysTFvy-iowTIjlGg"
+    },
+    {
+      "code": "K20j",
+      "character": "아서",
+      "label": "아서 · 국빈 영접의 비취색 의전복",
+      "batch": "A18",
+      "prior": "K20h",
+      "original_sha256": "c26356c80e1db0d68b7c85250b932ffb6de7fac75fc9875e358a3d2113eb5581",
+      "prompt_id": "8a197b6c-73b3-4ace-a5ec-ddd4aa2f27f6",
+      "api_sha256": "53b88a44ebf2d28263812a16e8e77a5d13435a40b553fb3ec41f96847cf648cb",
+      "seed": 1208102001,
+      "fine_seed": 1208132001,
+      "hair": "구릿빛 적갈색 · 턱선 비대칭 웨이브",
+      "outfit": "비취색 사선 여밈 원피스와 검정 펌프스",
+      "palette": "비취색·검정·진주색",
+      "positive": "safe, 1girl, adult, solo, mature female, round face, freckles, amber eyes, copper red hair, asymmetric wavy bob, jade green wrap dress, long sleeves, pearl brooch, black pumps, welcoming gesture, three-quarter view, full body, white background, studio lighting . In an eye-level three-quarter view, an adult female captain of the royal guard with a round freckled face, amber eyes and a chin-length asymmetric copper red bob in soft waves steps aside to welcome a guest, meeting the viewer with a warm smile as her left hand gestures to the side at waist height and her right hand holds a closed black folio against her hip. Soft light from above traces the diagonal closure of her jade green wrap dress from a small pearl brooch shaped like a crown past a fitted waist to a straight knee-length hem, with narrow sleeves, twin black cuff bands and plain black pumps visible in full body against a white background.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "model": "DeltaMix 3.8B V9.safetensors",
+      "resolution": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208102001,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208132001,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "verdict": "reject",
+      "first": "구릿빛 짧은 물결머리와 주근깨, 비취색 사선 원피스가 읽히며 내민 손은 엄지와 네 손가락이 보인다. 서류를 쥔 손은 일부 가려진다. 직선 무릎 길이 대신 발목 가까이 퍼지는 밑단으로 나왔고 전신·여백은 있다. 흰 액체 자국은 보이지 않는다. 금발·푸른 리본·청은 갑주가 보이지 않아 기존 금발 청은 왕검형의 연상은 약하다. 상아색 통바지의 1안 및 은발 어두운 작업복의 3안과 구별된다.",
+      "second": "K20h의 금발 번과 왕청색 투피스 대신 적갈색 물결 단발, 호박색 눈과 주근깨, 어깨부터 허리로 사선 주름이 모이는 비취색 원피스로 구별된다. 치맛단은 종아리에서 넓게 퍼진다. 미소로 영접하며 왼손에 검은 서류철을 들고 오른손으로 안내해 주문과 좌우가 바뀌었다. 서류철을 쥔 손은 표지 위 네 손가락과 뒤의 엄지 끝이 보인다. 안내하는 오른손을 5배 확대하면 엄지 하나와 아래로 길게 편 세 손가락 옆에 짧게 굽은 손끝이 두 개 더 있어 총 여섯 개로 읽힌다. 흰 배경 전신이며 큰 글자나 흰 액체 자국은 없다.",
+      "resolution_note": "오른 손바닥을 5배로 확대하니 엄지, 펴진 손끝 셋, 접힌 손끝 둘이 따로 보여 총 여섯 갈래입니다. 단발과 비취색 드레스는 비교 시안으로 확인했습니다.",
+      "drive": null
+    },
+    {
+      "code": "K20k",
+      "character": "아서",
+      "label": "아서 · 해협 야간 지휘의 자주색 점프수트",
+      "batch": "A18",
+      "prior": "K20h",
+      "original_sha256": "8056334005185f6ce7fc74786f05c26ecf8371ffc83db51174236a45e1f79cbd",
+      "prompt_id": "d81b9647-ee12-47bf-84f7-937ffb579d33",
+      "api_sha256": "6dd061219184604ca73eecd4e5382e7562e7851450793a2a61dd5399f11e54e6",
+      "seed": 1208102001,
+      "fine_seed": 1208132001,
+      "hair": "백은색 · 두피부터 땋아 등으로 내린 긴 브레이드",
+      "outfit": "짙은 자주색 점프수트와 짧은 검정 케이프 재킷",
+      "palette": "짙은 자주색·검정·청록",
+      "positive": "safe, 1girl, adult, solo, mature female, dark skin, high cheekbones, brown eyes, silver hair, long braids, cornrows, dark mulberry jumpsuit, black cape jacket, turquoise pin, black boots, earpiece, wide stance, low angle, full body, white background, studio lighting . From a slightly low angle, a tall adult female commander of the royal guard with deep brown skin, a long face, high cheekbones and silver cornrows flowing into long braids down her back watches the horizon with dark brown eyes, her right hand pressing her earpiece and her left hand planted on her hip. Cool side light against a white background defines the squared shoulders of a waist-length black cape jacket fastened with a tiny turquoise crown pin over a dark mulberry jumpsuit with a raised collar and a single concealed front zip, the tapered legs ending in black boots set firmly apart in full body view.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "model": "DeltaMix 3.8B V9.safetensors",
+      "resolution": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208102001,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208132001,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "verdict": "pass",
+      "first": "짙은 피부와 은빛 긴 땋은 머리, 짙은 남색에 가까운 점프수트와 검은 상의가 선명하다. 귀의 수신기를 짚는 손과 허리 손은 일부 겹치거나 가려져 다섯 손가락 전체 확인은 어렵다. 자주색보다 남색에 가깝고 짧은 케이프 재킷은 분명하지 않다. 전신·여백이 있고 흰 액체 자국은 없다. 기존 금발·푸른 리본·청은 갑주가 없어 왕검형 연상은 약하다. 2안의 짧은 적갈 머리·초록 드레스 및 1안의 검은 머리·상아색 제복과 뚜렷이 다르다.",
+      "second": "K20h의 금발 번과 밝은 피부, 치마 정장에서 짙은 갈색 피부와 높은 광대, 두피부터 길게 땋아 내린 은발, 일체형 바지와 검은 부츠로 바뀌었다. 두 발을 벌리고 먼 곳을 보며 수신기를 누르는 지휘 동작이 분명하다. 확대하면 귀에 댄 왼손은 엄지와 나머지 네 손가락이 구별되고, 허리에 댄 오른손은 네 손가락이 보이며 엄지는 허리 뒤에 가려진다. 좌우가 주문과 바뀌었다. 청록색 표장과 검은 짧은 재킷은 보이지만 점프수트는 주문한 자주색보다 짙은 남색으로 읽히고 케이프 자락은 뚜렷하지 않다. 흰 배경에 전신이 담겼고 큰 글자나 흰 액체 자국은 없다.",
+      "resolution_note": null,
+      "drive": "15QbeLwQPNgeQaw8CxnyM1utMUAtto80e"
+    },
+    {
+      "code": "K22h",
+      "character": "랜슬롯",
+      "label": "랜슬롯 · 국경 검문대의 방풍복",
+      "batch": "L18",
+      "prior": "K22g",
+      "original_sha256": "1650f42d2ef2142db9e49cc3f5c6ea9eb39a5d56fac3dd835051950b3100088c",
+      "prompt_id": "79584f50-0c99-4402-a5e9-2ca539cf8f56",
+      "api_sha256": "1871d46d1c41a34bb144fee2cbfecf8f3b50b157e2a8216561a10fbd557b18f4",
+      "seed": 1208102201,
+      "fine_seed": 1208132201,
+      "hair": "잿빛 갈색 · 짧은 곱슬 크롭",
+      "outfit": "빙백색 방풍 아노락과 남색 카고 팬츠",
+      "palette": "빙백색·남색·주황",
+      "positive": "safe, 1boy, adult, solo, mature male, male focus, tall male, thick eyebrows, hazel eyes, short curly ash brown hair, ice white anorak, orange zipper, navy cargo pants, black hiking boots, handheld scanner, stop gesture, front view, full body, white background, studio lighting . Seen in full body from the front, a tall athletic adult male border guard with short curly ash brown hair, thick eyebrows and hazel eyes looks directly at the viewer as his right hand signals a halt at shoulder height and his left hand grips a compact black scanner at his waist. Bright overhead light catches the orange zipper and broad horizontal pocket of his ice white anorak, its hood lying flat behind his neck and its drawcord hem gathered above roomy navy cargo pants and black hiking boots against a white background.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple boys, crowd, beard, text",
+      "model": "DeltaMix 3.8B V9.safetensors",
+      "resolution": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208102201,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208132201,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "verdict": "reject",
+      "first": "짧은 갈색 곱슬과 흰색·청색 방풍복, 주황 지퍼가 잘 구분되나 올린 손을 확대하면 위로 편 손가락 셋 외에 접힌 손가락 둘과 엄지가 함께 그려져 여섯 개로 읽힌다. 손바닥을 펴 정지시키는 주문도 두 손가락 이상을 접은 자세로 달라졌다. 단말 손은 쥐어 일부 가려진다. 흰 액체 자국은 보이지 않는다.",
+      "second": "K22h는 진갈색 짧은 곱슬과 굵은 눈썹, 파란 소매가 달린 흰 후드 방풍복, 주황 지퍼와 남색 카고 바지로 검문대 경비원 인상이 선명하다. 5배 확대하면 화면 왼쪽에 든 오른손은 곧게 편 세 손가락 아래에 접힌 손끝 두 개와 별도 엄지가 있어 총 여섯 개다. 정지 신호도 세 손가락 경례처럼 보인다. 왼손의 검은 스캐너와 흰 배경 전신은 온전하고 소매에는 작은 가짜 글자만 있다. 흰 액체 자국은 없다.",
+      "resolution_note": null,
+      "drive": null
+    },
+    {
+      "code": "K22i",
+      "character": "랜슬롯",
+      "label": "랜슬롯 · 철도 호송의 긴 제복",
+      "batch": "L18",
+      "prior": "K22g",
+      "original_sha256": "23d61d1b731055876155387fd6e7067c99c81193154c9bb16c7f753b06c93cdc",
+      "prompt_id": "b48cf8c6-c833-45ac-9e2a-9fac8eecc24b",
+      "api_sha256": "2ce594b110e14c16f87201b8ece421d75822ed98ccb87657e7e299d50a1e4154",
+      "seed": 1208102201,
+      "fine_seed": 1208132201,
+      "hair": "청흑색 · 귀 뒤로 넘긴 매끈한 단발",
+      "outfit": "청록색 긴 트렌치코트와 회색 정장 바지",
+      "palette": "진청록·회색·백색",
+      "positive": "safe, 1boy, adult, solo, mature male, male focus, slender male, blue black hair, straight bob, gray eyes, deep teal trench coat, white armband, gray trousers, black shoes, walking, looking back, side view, full body, white background, studio lighting . In a full body side view, a lean adult male escort officer with a narrow face, gray eyes and a straight blue black bob tucked behind his ears looks back over his left shoulder in mid-stride, his left hand lifting his coat lapel toward his mouth to speak into a concealed microphone and his right hand carrying a slim black briefcase by its handle. Soft afternoon light from behind outlines a white armband on the near sleeve of his deep teal trench coat, the open calf-length hem swinging away from gray trousers and black walking shoes against a white background.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple boys, crowd, beard, text",
+      "model": "DeltaMix 3.8B V9.safetensors",
+      "resolution": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208102201,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208132201,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "verdict": "pass",
+      "first": "청흑색 짧은 머리와 긴 청록 코트, 흰 완장, 걷는 전신이 선명하다. 서류가방과 마이크를 잡아 손가락 일부는 겹쳐 보이나 명백한 추가 손가락은 없다. 옷깃 속 마이크 대신 손에 든 마이크가 나타나며 시선은 옆을 향한다. 흰 액체 자국은 보이지 않는다. 1안의 흰 짧은 방풍복, 3안의 주황 바이커 재킷과 실루엣과 색이 분명히 다르다.",
+      "second": "K22i는 청흑색 직모를 가르마 타고 귀와 목덜미가 드러나게 짧게 쳐서 긴 단발보다 짧다. 흰 완장을 두른 진청록 더블 트렌치코트 자락이 걸음 뒤로 벌어지고 회색 정장 바지와 구두까지 흰 배경 안에 온전히 들어온다. 뒤돌아보는 각도는 약하나 걸으며 말하는 동작은 분명하다. 옷깃 속 마이크가 오른손의 유선 마이크로 바뀌고 검은 서류 가방은 왼손에 들었다. 양손 모두 확대하면 엄지와 감아 쥔 네 손가락이 구분된다. 큰 오자나 흰 액체 자국은 없다.",
+      "resolution_note": null,
+      "drive": "1EqqxtdaUIRQuduBeMo0fYZLhTrNJLI0d"
+    },
+    {
+      "code": "K22j",
+      "character": "랜슬롯",
+      "label": "랜슬롯 · 야간 순찰의 기동 재킷",
+      "batch": "L18",
+      "prior": "K22g",
+      "original_sha256": "6421bff1c93c95d20d1d32e5556edc3bf1e14773ee4812c92d641475e80a8013",
+      "prompt_id": "243ef806-6456-47ea-8a41-28aa7374b59b",
+      "api_sha256": "7067a20ae5b090e8ec565bc578380953e4e80b5bbdb74949310ee87b76f200c0",
+      "seed": 1208102201,
+      "fine_seed": 1208132201,
+      "hair": "적갈색 · 높게 묶은 긴 포니테일",
+      "outfit": "녹슨 주황색 바이커 재킷과 검정 기동 바지",
+      "palette": "녹슨 주황·검정·백색",
+      "positive": "safe, 1boy, adult, solo, mature male, male focus, athletic male, auburn hair, high ponytail, blue eyes, burnt orange biker jacket, black riding trousers, black boots, holding white helmet, looking sideways, three-quarter view, full body, white background, studio lighting . Framed head to toe at eye level, an athletic adult male border patrol rider with a broad forehead, arched brows, blue eyes and long auburn hair in a high ponytail turns slightly to watch his left flank, his left hand supporting a white motorcycle helmet against his hip and his right hand pulling up the zipper of his jacket. A cool rim light separates the padded elbows of his burnt orange biker jacket from a white background, revealing a short stand collar, a white reflective stripe along each sleeve and black riding trousers with articulated knees tucked into black boots.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple boys, crowd, beard, text",
+      "model": "DeltaMix 3.8B V9.safetensors",
+      "resolution": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208102201,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208132201,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "verdict": "reject",
+      "first": "적갈색 높은 포니테일과 주황 짧은 재킷, 검정 바지·흰 헬멧으로 다른 두 안과 구별되나 재킷 가슴과 팔에 크게 반복된 읽히는 엉터리 글자들이 있다. 양손은 헬멧 아래와 주머니에 가려진다. 지퍼를 올리는 동작은 보이지 않으며 흰 액체 자국은 보이지 않는다.",
+      "second": "K22j는 높은 적갈색 장발 포니테일과 푸른 눈, 선명한 주황색 짧은 바이커 재킷, 무릎 보호대가 달린 검은 바지와 긴 부츠가 뚜렷하다. 흰 배경 전신에서 옆을 살피며 흰 헬멧을 옆구리에 받친 자세가 읽힌다. 헬멧은 오른손에 있고 왼손은 지퍼를 올리는 대신 주머니에 넣었다. 확대해도 검은 장갑과 헬멧 밑, 주머니에 손가락이 가려져 개수를 확인할 수 없다. 가슴과 소매에 가짜 글자 패치가 여럿 있으나 작은 로고 크기다. 팔다리 단절이나 흰 액체 자국은 없다.",
+      "resolution_note": "원본에서 양쪽 가슴 띠와 팔뚝 패치에 굵은 문자 모양이 반복되어 전신 크기에서도 눈에 띕니다. 지퍼를 올리는 손도 주머니에 있습니다. 포니테일과 주황 기동복은 비교 시안으로 남깁니다.",
+      "drive": null
+    },
+    {
+      "code": "K05h",
+      "character": "코넬리아",
+      "label": "코넬리아 · 선봉 돌파의 야전 지휘복",
+      "batch": "C18",
+      "prior": "K05g",
+      "original_sha256": "0559193bde320bb4749a705405f0c20ec7b5cf3409df876e22db9131451496dd",
+      "prompt_id": "953c5f24-d138-47c1-a8e0-1d474bfb5fca",
+      "api_sha256": "dc238460bb8196ac9aa725b9801cd5ec5797071d1dc08bee9a56739ff4444c4d",
+      "seed": 1208100501,
+      "fine_seed": 1208130501,
+      "hair": "진한 흑갈색 · 짧고 각진 픽시컷",
+      "outfit": "올리브색 야전 재킷과 모래색 기동 바지",
+      "palette": "올리브·모래색·검정",
+      "positive": "safe, 1girl, adult, solo, mature female, tall female, angular jaw, dark brown pixie cut, sharp gray eyes, olive field jacket, black shoulder boards, sand cargo trousers, black combat boots, pointing, radio, low angle, full body, white background, studio lighting . Viewed from slightly below in full body, a tall adult female vanguard commander with an angular jaw, a short dark brown pixie cut and sharp gray eyes follows the direction of her right hand pointing firmly to the side while her left hand presses the radio button clipped to her left shoulder. Hard light from the upper left reveals three ivory bars on each black shoulder board of her olive field jacket, square pockets and rolled sleeves above sand cargo trousers and black combat boots planted wide against a white background.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "model": "DeltaMix 3.8B V9.safetensors",
+      "resolution": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208100501,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208130501,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "verdict": "reject",
+      "first": "흑갈색 짧은 머리와 올리브 재킷·모래색 카고 바지, 지시 동작은 보이나 넓고 평평한 상체와 각진 얼굴로 남성처럼 읽혀 여성 사령관 발주와 크게 어긋난다. 가리키는 손은 접힌 손가락이 겹치고 무전기 손도 일부 가려진다. 흰 액체 자국은 보이지 않는다. 2안의 은회색 단발·검정 정장, 3안의 보라 곱슬·구조복과 구분된다.",
+      "second": "K05h는 흑갈색 짧은 머리의 앞머리가 이마를 덮는다. 각진 턱과 넉넉한 직선형 군복 탓에 첫인상은 남성 쪽으로 기울지만, 가는 눈매와 목선에 주문한 각진 턱이 어우러져 성인 여성도 가능한 중성적 묘사다. 올리브 재킷에 소매를 걷고 모래색 카고 바지와 검은 군화를 신었다. 견장의 상아색 세 줄은 가슴의 두 줄 표식으로 바뀌었다. 오른손이 가리키는 쪽을 보며 왼손으로 어깨 버튼 대신 가슴 높이의 무전기를 쥔다. 확대 시 오른손은 검지와 엄지, 접은 세 손가락이, 왼손은 네 손가락과 반대쪽 엄지 일부가 구분된다. 흰 바탕 전신에 큰 글자나 흰 액체 자국은 없다.",
+      "resolution_note": "전체에서 각진 얼굴과 평평한 몸통, 넓은 어깨가 겹쳐 성인 여성 사령관이라는 발주 특징이 분명하지 않습니다. 올리브 야전복과 지휘 행동은 비교판에 남깁니다.",
+      "drive": null
+    },
+    {
+      "code": "K05i",
+      "character": "코넬리아",
+      "label": "코넬리아 · 출정 브리핑의 장교 정장",
+      "batch": "C18",
+      "prior": "K05g",
+      "original_sha256": "3f2631720d8c5639b3dbcd7ee428f54ba39d595bccd7d3197625d00ce5f8c117",
+      "prompt_id": "036eea9f-4fc6-48b8-8132-f9c3ff0fbbbd",
+      "api_sha256": "dad6b3891f89b7a1611fc878a473b74cb8906cf2dc075d1fa3607eb25cdf0d71",
+      "seed": 1208100501,
+      "fine_seed": 1208130501,
+      "hair": "은회색 · 턱 아래 일자 보브와 짧은 앞머리",
+      "outfit": "검붉은색 비대칭 롱 베스트와 검정 와이드 팬츠",
+      "palette": "검붉은색·검정·황동",
+      "positive": "safe, 1girl, adult, solo, mature female, mature face, silver gray hair, blunt bob, short bangs, amber eyes, dark lipstick, oxblood long vest, black turtleneck, black wide-leg trousers, brass clasp, black heels, holding folder, front view, full body, white background, studio lighting . In a straight-on full body portrait, an adult female field commander with a tapered jaw, dark lipstick, amber eyes and a blunt silver gray bob with short bangs fixes a stern gaze on the viewer, her left hand supporting the lower edge of a closed black folder at waist level and her right hand gripping its upper corner. Warm side light grazes the brushed brass rank bars at the shoulder and the single brass clasp of her asymmetric oxblood long vest, one pointed panel reaching the knee over a black turtleneck, black wide-leg trousers and black heels against a white background.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "model": "DeltaMix 3.8B V9.safetensors",
+      "resolution": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208100501,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208130501,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "verdict": "reject",
+      "first": "은회색 일자 단발과 검정 재킷·통바지는 선명하나 아래로 내린 맨손의 접힌 손가락 뿌리가 뒤엉켜 엄지와 손가락의 연결이 분명하지 않다. 서류를 든 손은 일부 가려진다. 발주의 검붉은 롱 베스트 대신 검정 짧은 소매 재킷으로 나왔고 서류를 한 손에 들었다. 흰 액체 자국은 없다. 다른 두 안의 짧은 흑갈 머리·올리브색과 보라 곱슬·구조복에 비해 머리와 재단이 구분된다.",
+      "second": "K05i는 은회색 일자 단발과 짧은 앞머리, 호박색 눈과 검은 입술로 정면을 응시한다. 핵심 의상인 무릎 길이 검붉은 비대칭 롱 베스트와 황동 여밈 하나가 모두 사라졌다. 실제로는 허리에서 끝나는 검정 금테 더블 재킷에 무릎 아래만 크게 퍼지는 검정 바지라 발주한 색과 재단이 함께 달라졌다. 검은 서류철은 왼손만 옆면을 쥐고 오른손은 허벅지 옆으로 내렸다. 확대하면 왼손 네 손가락과 서류철 뒤 엄지 끝이 보이고 오른손은 안으로 굽은 손가락끼리 겹친다. 흰 배경에 구두까지 온전하고 큰 글자나 흰 액체 자국은 없다.",
+      "resolution_note": null,
+      "drive": null
+    },
+    {
+      "code": "K05j",
+      "character": "코넬리아",
+      "label": "코넬리아 · 회랑 구출대의 항공 지휘복",
+      "batch": "C18",
+      "prior": "K05g",
+      "original_sha256": "51795f5648e8265c055d0a42ceb6550c333e41ab3d9564b1f267c7707039e86b",
+      "prompt_id": "0d9796d9-6f2a-4e0c-adde-49efe3afc4c1",
+      "api_sha256": "469c3945c73dcffd6a784f182f4c05e06a732a35a687cfed86794b145011c999",
+      "seed": 1208100501,
+      "fine_seed": 1208130501,
+      "hair": "짙은 남보라색 · 굵은 컬을 높게 모은 퍼프",
+      "outfit": "황토색 비행복과 검정 구조 조끼",
+      "palette": "황토색·검정·형광 연두",
+      "positive": "safe, 1girl, adult, solo, mature female, brown skin, high cheekbones, green eyes, deep violet hair, high curly puff, ochre flight suit, black rescue vest, lime reflective stripes, black boots, raised fist, three-quarter view, full body, white background, studio lighting . In a three-quarter full body view, a strong adult female rescue commander with brown skin, high cheekbones and deep violet curls gathered into a high puff looks sharply to the right with green eyes as her left hand forms a raised fist above shoulder height to signal a hold and her right hand grips the vest strap just below her collarbone. Crisp light from above catches three lime reflective stripes on the upper arm of her ochre flight suit, its roomy sleeves and zippered thighs framing a short black rescue vest, with the trouser cuffs tucked into black boots against a white background.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "model": "DeltaMix 3.8B V9.safetensors",
+      "resolution": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208100501,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208130501,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "verdict": "reject",
+      "first": "짙은 보라색 곱슬머리와 갈색 피부, 구조 조끼와 형광 띠는 보이나 가슴에 큰 엉터리 영문 RUCE가 박혀 있다. 주먹을 쥐어 두 손의 손가락 일부는 가려진다. 비행복은 황토색보다 올리브색에 가깝고 어깨 끈을 잡기보다 주먹을 가슴 앞에 뒀다. 흰 액체 자국은 보이지 않는다. 머리와 구조복 형태는 다른 두 안과 다르나 1안과 옷의 올리브 계열은 비슷하다.",
+      "second": "K05j는 갈색 피부와 녹색 눈, 뒤로 높여 묶은 짙은 보라색 곱슬과 이마 옆에 늘어진 굵은 컬이 선명하다. 황토색 대신 올리브색 비행복에 짧은 검정 구조 조끼와 무릎 보호대를 착용했다. 형광 연두색 반사띠는 팔과 허벅지에 두 줄씩이다. 옆을 보며 왼주먹을 어깨 위로 든 신호가 읽히며 오른손은 조끼 끈 앞에서 주먹을 쥐어 끈을 잡았는지는 불분명하다. 양쪽 모두 확대 시 장갑의 네 손가락과 엄지가 구분된다. 흰 바탕 전신에 흰 액체 자국은 없으며 가슴의 ‘RUCE’는 선명하나 조끼 주머니 폭의 작은 로고다.",
+      "resolution_note": "가슴의 형광 영문 RUCE가 전신 보기에서도 먼저 눈에 들어오며 황토색 비행복이 야전복과 같은 올리브로 나왔습니다. 보라색 컬과 구조복 재단은 비교 시안으로 보존합니다.",
+      "drive": null
+    },
+    {
+      "code": "K05k",
+      "character": "코넬리아",
+      "label": "코넬리아 · 황금 노란색 항공 지휘복",
+      "batch": "C19",
+      "prior": "K05j",
+      "original_sha256": "ea56ccb29d8763935deb3702479454ad86c7a695e17cd0553de0a5ebb9ce085a",
+      "prompt_id": "d7afdd6a-d307-452b-a4df-01ccdf528933",
+      "api_sha256": "e5242314a50c81d2daf90ec9edebf0f81281c7c37fb3ad82ff06f9cb685ea5e4",
+      "seed": 1208100501,
+      "fine_seed": 1208130501,
+      "hair": "쪽빛 보라색 · 굵은 컬을 높게 모은 퍼프",
+      "outfit": "황금 노란색 비행복과 짧은 검정 조끼",
+      "palette": "밝은 황금 노란색·검정·형광 연두",
+      "positive": "safe, 1girl, adult, solo, mature female, blue violet curly puff, brown skin, high cheekbones, green eyes, athletic build, golden yellow flight suit, bright golden yellow long sleeves, golden yellow trousers, small cropped black vest, thin lime reflective stripes, black boots, raised fist, three-quarter view, full body, white background, studio lighting . In a three-quarter full body view, a strong adult female rescue commander with a high blue violet curly puff, brown skin, high cheekbones and green eyes looks sharply to the right as her left hand forms a raised fist above shoulder height to signal a hold and her right hand grips the vest strap just below her collarbone. Bright neutral studio light against a white background reveals the soft woven fabric of her golden yellow flight suit in broad areas of bright golden yellow across the shoulders, long sleeves, torso and both trouser legs down to her black boots, with a small cropped black vest forming a smooth narrow panel high on her chest and three thin fluorescent lime reflective stripes circling one upper sleeve.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "model": "DeltaMix 3.8B V9.safetensors",
+      "resolution": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208100501,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208130501,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "verdict": "pass",
+      "first": "비행복의 소매와 몸통·바지가 선명한 노란색으로 보여 앞선 올리브색 안과 구분된다. 갈색 피부와 녹안, 풍성한 곱슬머리와 검정 조끼, 흰 바탕 전신이 보인다. 양손은 장갑 낀 주먹이라 접힌 손가락 일부가 가려지며, 가슴 쪽 손은 끈을 잡기보다 주먹을 쥔 모습이다. 머리는 높은 퍼프보다 어깨까지 퍼진 청색에 가깝고, 비행복은 부드러운 천보다 광택이 강하다. 몸의 흰 액체 자국과 큰 엉터리 글자는 보이지 않는다.",
+      "second": "K05k는 어깨와 양 소매, 허리에서 검은 부츠 위까지 양쪽 바짓단이 밝은 황금 노란색으로 이어져 K05j의 올리브색과 확실히 구별된다. 직물보다 광택이 강하며 흰 선은 옷의 반사광이다. 검은 조끼 앞 양쪽에 연두색 반사띠가 세 줄씩 있고 왼팔에는 적백색 띠가 있다. 머리는 높게 묶은 남보라색 퍼프에서 어깨까지 풀어 내린 푸른 웨이브로 바뀌었다. 오른주먹을 어깨 높이로 들어 신호하는 자세는 읽히지만 왼손은 조끼 끈을 잡지 않고 가슴 앞에서 주먹을 쥔다. 양손을 5배 확대해 각각 접은 네 손가락과 엄지를 확인했다. 흰 배경에 머리부터 양쪽 부츠 끝까지 온전하며 소매 별 문양 외에 글자나 흰 액체 자국은 없다.",
+      "resolution_note": null,
+      "drive": "1Svr2XiYSOwwj3k0lz2ECkp4cPiIHY55_"
+    }
+  ]
+}

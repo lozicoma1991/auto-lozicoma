@@ -1,0 +1,125 @@
+{
+  "project": "에테르 크로니클",
+  "candidates": [
+    {
+      "code": "K20l",
+      "batch": "A19",
+      "label": "아서 · 심홍색 근위대장 정복",
+      "prior": "K20j",
+      "model": "DeltaMix 3.8B V9.safetensors",
+      "model_sha256": "506485DEE51B54F103491C05B273BBACDEC759285E132DE62B0FDFCDC6A50CD2",
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208102001,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208132001,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "prompt_id": "6901a537-f65e-45e2-af5f-c16c6a54ae4b",
+      "original_sha256": "f77f496e1c4c4549bdf878c2d7ac61b85295af7c59676c4a6caf0aad99301704",
+      "api_sha256": "59dc9bd02040ba6ebc1b9850b4312e11ab3f5c37b33892b4d446315351f4cb56",
+      "positive": "safe, 1girl, adult, solo, mature female, beautiful anime heroine, luminous amber eyes, upturned eyes, long eyelashes, delicate jawline, long dark aubergine hair, half updo, parted bangs, direct gaze, slight smile, fitted crimson military jacket, black standing collar, structured shoulders, black straight-leg trousers, black ankle boots, black gloves, fist over heart, hand on hip, full body, white background, soft frontal lighting . Filling the frame from head to heels in a full body view, a beautiful adult woman in her twenties with a delicate tapered jawline and waist-length dark aubergine hair swept into a half updo meets the viewer with luminous amber eyes, sharply lifted outer lashes and a small confident smile, her black-gloved right hand curled into a loose fist over her heart and her left hand resting on her hip. Against a white background, soft frontal light catches both irises between parted bangs and traces the royal guard captain's fitted crimson military jacket with short squared shoulders, a tapered waist, a concealed diagonal closure and a single glowing amber CAD pin centered on the black standing collar, above sharply pressed black straight-leg trousers and sleek black ankle boots.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "first": "긴 짙은 갈색에 가까운 머리, 호박색 눈과 작은 미소, 심홍 재킷·검정 바지 및 깃의 밝은 장식이 보인다. 흰 바탕 전신과 발 여백이 있으며 흰 액체 자국은 보이지 않는다. 가슴 쪽 장갑 손은 주먹으로 접혀 엄지와 손가락 일부가 겹치고 허리 손은 몸 뒤에 가려 전체 손가락 수는 확인되지 않는다. 발주와 달리 주먹은 가슴에 닿지 않고 어깨 앞에 떠 있다. 편집 주관: 축소해도 정면의 밝은 눈과 옅은 미소가 인물의 중심을 잡고 젊고 단정한 인상을 준다. 견장·소매 문장·금장과 계급장 같은 장식은 지휘관의 제복으로 읽히지만 근위대장이라는 구체 직책까지 그림만으로 확정되지는 않는다.",
+      "second": "K20l은 흰 배경에 머리부터 양 부츠까지 들어온다. 긴 반묶음은 가지색보다 흑갈색이다. 양쪽 호박색 눈을 드러낸 가르마와 갸름한 턱, 살짝 올라간 입꼬리가 선명하다. 390×570에서는 눈맞춤과 옅은 미소가 보이고 260×380에서도 치켜뜬 눈매는 남지만 미소와 홍채색이 약해진다. 검은 깃 바로 아래 호박색 보석은 지름 약 15픽셀이고 금색 별 테두리까지 합쳐 얼굴 폭의 절반가량이다. 심홍색 정복의 각진 어깨와 견장, 금테와 두 줄 단추, 허리에 댄 왼손이 근위대장의 자신감을 살린다. 오른주먹은 심장 위보다 오른쪽 어깨에 가까워 경례보다는 결의를 보이는 자세다. 확대하면 오른손의 굽힌 네 손가락과 뒤쪽 엄지 일부가 구분되고 왼손은 재킷 자락과 장갑에 가려 전부 셀 수 없다. 큰 글자나 흰 액체 자국은 없다.",
+      "verdict": "pass",
+      "resolution": null,
+      "drive": "1IuthBGHylZ5xVBGbcjcegezCa5wsy946"
+    },
+    {
+      "code": "K20m",
+      "batch": "A20",
+      "label": "아서 · 심청록 장교 롱코트",
+      "prior": "K20j",
+      "model": "DeltaMix 3.8B V9.safetensors",
+      "model_sha256": "506485DEE51B54F103491C05B273BBACDEC759285E132DE62B0FDFCDC6A50CD2",
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208102001,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208132001,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "prompt_id": "9c7d00ff-5c91-4426-a06d-e0c9edc07c44",
+      "original_sha256": "df4ebf95ede628dd8ab7b956016ccecdf8c145e30a55018cc09df69ec35bb718",
+      "api_sha256": "3e6b3cb49834e416f23d80623919653c7510e96759410c63a6704db2cf8ceef7",
+      "positive": "safe, 1girl, adult, solo, mature female, beautiful middle-aged woman, silver white hair, chin-length bob, deep side part, dark brown eyes, arched eyebrows, fine smile lines, high cheekbones, subtle smile, looking to the side, dark teal tailored overcoat, ivory blouse, charcoal trousers, black pumps, hand in pocket, holding gloves, three-quarter view, full body, white background, soft studio lighting . Filling the frame from head to heels in a three-quarter full body view, a beautiful adult woman of fifty-seven with high cheekbones and a glossy silver white bob cut to the jaw glances to her right with one eyebrow slightly raised, fine smile lines gathering around her expressive dark brown eyes as her left hand rests inside her coat pocket and her right hand loosely holds a pair of folded black gloves beside her thigh. Against a white background, soft light from the upper left illuminates her warm half-smile and the deep side part sweeping her hair clear of both brows, then skims the crisp shoulders and three brass rank bars on one cuff of the royal guard captain's dark teal tailored overcoat, fitted at the waist and falling to mid-calf over an ivory blouse, pressed charcoal trousers and low black pumps.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "first": "은백색 턱선 단발과 짙은 청록색 롱코트, 상아색 깃과 먹색 바지가 흰 바탕 전신으로 보인다. 한 손은 주머니에 가려지고 다른 손은 검은 장갑과 소품이 겹쳐 손가락 전체를 확인할 수 없다. 장갑 한 쌍을 맨손으로 쥔 주문과 달리 손에 검은 장갑을 낀 듯 보인다. 흰 액체 자국은 없고 머리·발 여백이 있다. 편집 주관: 축소하면 측면 시선과 부드러운 미소는 읽히지만 눈매가 작아 강한 시선 집중은 약하다. 견장과 소매의 금색 줄은 장교 단서이나 근위대장 직책 자체를 확정할 수는 없다. 은발과 여유로운 표정은 성숙함을 보태지만 매끈한 얼굴에 눈가 잔선이 거의 보이지 않아 57세의 중년 인상은 약하고 더 젊게 읽힌다.",
+      "second": "K20m은 턱선 은발과 여유 있는 곁눈질, 화면 오른쪽만 살짝 치켜 올라간 눈썹과 미소에서 성숙한 지휘관의 인상은 난다. 다만 5배 확대해도 눈꼬리 옆 가는 선은 옆머리로 이어지고, 웃을 때 접히는 눈가 잔선은 보이지 않는다. 눈 밑과 뺨, 입가까지 매끈해 은발을 빼면 젊은 성인으로 읽힌다. 이번 핵심인 57세의 얼굴 표현이 부족해 반려한다. 허리를 벨트로 잡은 심청록 더블 롱코트와 양 소매의 금색 세 줄, 상아색 블라우스는 분명하다. 왼손은 주머니 안에 있고 오른손은 검정 장갑을 낀 채 접힌 검은 장갑을 쥐어 손가락이 일부 가려진다. 전신과 양 구두가 흰 배경 안에 온전하며 큰 글자나 흰 액체 자국은 없다.",
+      "verdict": "reject",
+      "resolution": "은백 단발과 심청록 롱코트, 지휘관의 여유 있는 곁눈질은 분명하다. 눈가와 입가를 확대하니 아래 눈꺼풀과 볼이 매끈하고 57세의 얼굴 단서가 부족하다. 중년안을 위해 재작업하므로 보낼준비에서 제외한다.",
+      "drive": null
+    },
+    {
+      "code": "K20n",
+      "batch": "A21",
+      "label": "아서 · 심청록 장교 롱코트",
+      "prior": "K20m",
+      "model": "DeltaMix 3.8B V9.safetensors",
+      "model_sha256": "506485DEE51B54F103491C05B273BBACDEC759285E132DE62B0FDFCDC6A50CD2",
+      "size": [
+        1040,
+        1520
+      ],
+      "samplers": [
+        {
+          "seed": 1208102001,
+          "steps": 40,
+          "cfg": 5.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "simple",
+          "denoise": 1.0
+        },
+        {
+          "seed": 1208132001,
+          "steps": 20,
+          "cfg": 3.0,
+          "sampler_name": "euler_ancestral",
+          "scheduler": "normal",
+          "denoise": 0.3
+        }
+      ],
+      "prompt_id": "15b518a2-f1fa-4ca1-9122-4c3f69d5a39f",
+      "original_sha256": "58e9e4b89be6907d4cc5d73bb7759b128cb9f44afa37b5ed96a71cdc65045c72",
+      "api_sha256": "8d2f5ad03ec673efc24b2fd79decd0d5520ed25ec04e24c8dca88ed0725169fa",
+      "positive": "safe, 1girl, adult, solo, older adult woman, mature face, crow's feet, defined nasolabial folds, mature female, silver white hair, chin-length bob, deep side part, dark brown eyes, arched eyebrows, high cheekbones, subtle smile, looking to the side, dark teal tailored overcoat, ivory blouse, charcoal trousers, black pumps, hand in pocket, holding gloves, three-quarter view, full body, white background, soft studio lighting . Filling the frame from head to heels in a three-quarter full body view, a beautiful adult woman aged 57 with a long oval face, high cheekbones and a glossy silver white bob cut to the jaw glances to her right with one eyebrow slightly raised, fine crow's feet framing her expressive dark brown eyes, creased lower eyelids and defined folds from nostrils to mouth corners as her left hand rests inside her coat pocket and her right hand loosely holds a pair of folded black gloves beside her thigh. Against a white background, soft light from the upper left illuminates her warm half-smile and the deep side part sweeping her hair clear of both brows, then skims the crisp shoulders and three brass rank bars on one cuff of the royal guard captain's dark teal tailored overcoat, fitted at the waist and falling to mid-calf over an ivory blouse, pressed charcoal trousers and low black pumps.",
+      "negative": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, signature, artist name, bad hands, fused hands, animal ears, child, teen, childish face, transparent clothing, underwear focus, bare breasts, multiple girls, crowd, cleavage, text",
+      "first": "은백색 단발과 짙은 청록 코트, 상아색 블라우스와 먹색 바지가 흰 바탕 전신으로 보인다. 주머니 손은 가려지고 내린 손은 검은 장갑과 접힌 소품이 겹쳐 손가락을 셀 수 없다. 맨손으로 장갑을 드는 주문과 달리 손에 장갑을 낀 듯 보인다. 얼굴·몸의 흰 액체 자국과 큰 엉터리 글자는 보이지 않는다. 편집 주관: 축소해도 옆을 보는 눈매와 편안한 미소는 보이나 인물이 작아 눈이 강하게 시선을 붙잡는 편은 아니다. 견장과 금색 소매 줄은 장교의 단서이며 근위대장이라는 직책은 그림만으로 특정하기 어렵다. 눈가·입가의 뚜렷한 선과 은발이 중년 이상의 인상을 주어 57세 설정과 양립하지만 정확한 나이는 그림만으로 판정할 수 없다.",
+      "second": "K20n은 전신에서도 긴 얼굴과 입가의 굴곡, 한쪽 눈썹을 높인 곁눈질과 미소가 어우러져 50대 후반 지휘관으로 읽힌다. 5배 확대하면 눈꼬리에서 바깥으로 퍼지는 잔선과 아래 눈꺼풀의 얕은 접힘, 양 콧방울에서 입꼬리 쪽으로 이어지는 주름이 분명하다. 은발 외에도 얼굴에 연륜이 드러나며 260×380 축소본에서도 눈웃음과 입가 선이 남는다. 심청록 더블 롱코트의 각진 어깨와 허리띠, 양 소매의 금색 계급선이 꼿꼿한 자세를 살린다. 왼손은 주머니에 들어가고 오른손은 검정 장갑을 낀 채 접힌 검은 장갑을 쥔다. 확대 시 오른손 엄지는 구분되며 나머지 손가락은 소품 뒤에 가려진다. 흰 배경에 머리부터 구두 끝까지 온전하며 큰 글자나 흰 액체 자국은 없다.",
+      "verdict": "pass",
+      "resolution": null,
+      "drive": "1C50mmNffp8cJzVRCDy0zb8a3FDxcRHPw"
+    }
+  ]
+}
